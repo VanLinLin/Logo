@@ -4,8 +4,10 @@ __pycache__/
 
 # Local generated share files
 logo_readme_share.docx
+logo_v1_readme_share.docx
 
 # Local env / editor residue inside vendored projects
 crawl4ai/.env.txt
 crawl4ai/.context/
 crawl4ai/.claude/
+firecrawl/.env

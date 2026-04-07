@@ -1,7 +1,7 @@
 [
   {
     "schema_version": "logo_schema_v1_brand_core",
-    "fetch_timestamp_utc": "2026-04-03T16:43:08.549989+00:00",
+    "fetch_timestamp_utc": "2026-04-07T07:11:02.871845+00:00",
     "mode": "discovery",
     "query": "Apple",
     "brand_entity": {
@@ -58,7 +58,7 @@
         ]
       },
       "history": {
-        "brand_summary": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California , in Silicon Valley , best known for its consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs , Steve Wozniak and Ronald Wayne , the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. It was renamed to its current name in 2007 as the company had expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies. The company was founded in 1976 to market Wozniak's Apple I personal computer. Its successor, the Apple II , also designed by Wozniak, became one of the first successful mass-produced microcomputers . Apple introduced the Lisa in 1983 and the Macintosh in 1984 as some of the first computers to use a graphical user interface and a mouse . By 1985, internal conflicts led to Jobs leaving the company to form NeXT and Wozniak withdrawing to other ventures; John Sculley served as CEO for over a decade. In the 1990s, Apple lost considerable market share in the PC industry to the lower-priced Wintel duopoly of Intel -powered PC clones running Microsoft Windows , and neared bankruptcy by 1997. To overhaul its market strategy, Apple acquired NeXT, bringing Jobs back to the company. Under his leadership, Apple returned to profitability by introducing the iMac , iPod , iPhone , and iPad devices; creating the iTunes Store ; launching the \" Think different \" advertising campaign; and opening the Apple Store retail chain. Jobs resigned in 2011 for health reasons, and died two months later; he was succeeded as CEO by Tim Cook .",
+        "brand_summary": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California , in Silicon Valley , best known for its consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs , Steve Wozniak and Ronald Wayne , the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. It was renamed to its current name in 2007 as the company had expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies. The company was founded in 1976 to market Wozniak's Apple I personal computer. Its successor, the Apple II , became one of the first successful mass-produced microcomputers . Apple introduced the Lisa in 1983 and the Macintosh in 1984 as some of the first computers to use a graphical user interface and a mouse . By 1985, internal conflicts led to Jobs leaving the company to form NeXT and Wozniak withdrawing to other ventures; John Sculley served as CEO for over a decade. In the 1990s, Apple lost considerable market share in the PC industry to the lower-priced Wintel duopoly of Intel -powered PC clones running Windows , and neared bankruptcy by 1997. To overhaul its market strategy, Apple acquired NeXT, bringing Jobs back to the company. Under his leadership, Apple returned to profitability by introducing the iMac , iPod , iPhone , and iPad devices; creating the iTunes Store ; launching the \" Think different \" advertising campaign; and opening the Apple Store retail chain. Jobs resigned in 2011 for health reasons, and died the same year; he was succeeded as CEO by Tim Cook .",
         "growth_story_summary": "Apple Computer Company was founded on April 1, 1976, by Steve Jobs , Steve Wozniak , and Ronald Wayne as a partnership . The company's first product was the Apple I , a computer designed and hand-built entirely by Wozniak. To finance its creation, Jobs sold his Volkswagen Bus , and Wozniak sold his HP-65 calculator. Neither received the full selling price, but together they earned $1,300 (equivalent to $7,400 in 2025). Wozniak debuted the first prototype Apple I at the Homebrew Computer Club in July 1976. The Apple I was sold as a motherboard with CPU , RAM , and basic textual-video chips—a base kit concept which was not yet marketed as a complete personal computer. It was priced soon after debut for $666.66 (equivalent to $3,800 in 2025). Wozniak later said he was unaware of the coincidental mark of the beast in the number 666, and that he came up with the price because he liked \"repeating digits\". In November and December 1979, Steve Jobs and Apple employees, including Jef Raskin , visited Xerox PARC , where they observed the Xerox Alto , featuring a graphical user interface (GUI) and a mouse . Jobs had negotiated with Xerox in advance to gain access to PARC's technology, in exchange for the right to purchase $1 million worth of Apple's pre-IPO shares. This visit influenced Jobs to implement a GUI in Apple's products starting with the Apple Lisa in 1983, though he was forced out of the Lisa project during the early development. Despite being pioneering as a mass-marketed GUI computer, the Lisa suffered from high costs and limited software options, leading to commercial failure. The company pivoted its strategy and, in October 1990, introduced three lower-cost models: the Macintosh Classic , the Macintosh LC , and the Macintosh IIsi , all of which generated significant sales due to pent-up demand. In 1991, Apple introduced the PowerBook , a commercially successful laptop whose clamshell design influenced later notebook computers. The same year, Apple introduced System 7 , a major upgrade to the Macintosh operating system, adding color to the interface and introducing new networking capabilities. The NeXT acquisition was finalized on February 9, 1997, and the board brought Jobs back to Apple as an advisor. On July 9, 1997, Jobs staged a boardroom coup, which resulted in Amelio's resignation after overseeing a three-year record-low stock price and crippling financial losses. The board named Jobs as interim CEO and he immediately reviewed the product lineup. Jobs canceled 70% of models, ending 3,000 jobs and paring to the core of its computer offerings.",
         "key_milestones": [
           {
@@ -136,10 +136,10 @@
         "wikidata_id": "Q312",
         "wikipedia_title": "Apple_Inc.",
         "mode": "discovery",
-        "brand_root": "/mnt/disk8t/Logo/data/brands/apple",
-        "schema_dir": "/mnt/disk8t/Logo/data/brands/apple/schema",
-        "logo_variants_dir": "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants",
-        "support_dir": "/mnt/disk8t/Logo/data/brands/apple/assets/support",
+        "brand_root": "/mnt/disk8t/Logo_v1/data/brands/apple",
+        "schema_dir": "/mnt/disk8t/Logo_v1/data/brands/apple/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo_v1/data/brands/apple/assets/support",
         "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Apple_Inc.",
         "selected_logo_history_url": "https://1000logos.net/apple-logo/",
         "logo_history_extraction_backend": "heuristic",
@@ -172,6 +172,53 @@
             "score": 8.0
           }
         ],
+        "selected_secondary_urls": [
+          "https://apple.com/supply-chain/",
+          "https://apple.com/newsroom/"
+        ],
+        "secondary_candidate_results": [
+          {
+            "url": "https://apple.com/supply-chain/",
+            "anchor_text": "Supply Chain Innovation",
+            "score": 2.0,
+            "parent_url": "https://apple.com"
+          },
+          {
+            "url": "https://apple.com/newsroom/",
+            "anchor_text": "Newsroom",
+            "score": 2.0,
+            "parent_url": "https://apple.com"
+          }
+        ],
+        "secondary_page_summaries": [
+          {
+            "url": "https://apple.com/supply-chain/",
+            "title": "Supply Chain Innovation - Apple",
+            "summary": "Business can and should be a force for good. Apple products are designed in California and built by people all over the world. We strive to uphold our high standards everywhere we operate, supporting the people and communities across our global supply chain, and working to protect the planet we all share. Professional development, United States",
+            "page_type": "products",
+            "headings": [
+              "Supply Chain Innovation",
+              "Innovation for all.",
+              "A world of learning.",
+              "Feature",
+              "Accountability from day one.",
+              "Labor and human rights at the foundation."
+            ]
+          },
+          {
+            "url": "https://apple.com/newsroom/",
+            "title": "Newsroom - Apple",
+            "summary": "",
+            "page_type": "newsroom",
+            "headings": [
+              "Newsroom",
+              "Apple 50",
+              "Latest News",
+              "Apple Stories",
+              "Apple Footer"
+            ]
+          }
+        ],
         "logo_history_image_urls": [
           "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo.png",
           "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo-history.png",
@@ -191,19 +238,19 @@
           "https://1000logos.net/wp-content/uploads/2019/06/Apple-Logo.jpg"
         ],
         "downloaded_asset_files": [
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_newton_illustration_1976/reference_01.png",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_01.png",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_02.png",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_01.png",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_02.jpg",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_03.png",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_04.png",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_05.png",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_06.jpg",
-          "/mnt/disk8t/Logo/data/brands/apple/assets/support/logo_history_overview_01.png"
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_newton_illustration_1976/reference_01.png",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_01.png",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_02.png",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_01.png",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_02.jpg",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_03.png",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_04.png",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_05.png",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_06.jpg",
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/support/logo_history_overview_01.png"
         ],
         "support_files": [
-          "/mnt/disk8t/Logo/data/brands/apple/assets/support/logo_history_overview_01.png"
+          "/mnt/disk8t/Logo_v1/data/brands/apple/assets/support/logo_history_overview_01.png"
         ],
         "sources": [
           {
@@ -221,11 +268,36 @@
             "markdown_preview": "[ ![](https://1000logos.net/apple-logo/) ![](https://1000logos.net/apple-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/apple-logo/) ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/apple-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/apple-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000logos.net/flag-quiz/)\n\n\n[ ![](https://1000log",
             "markdown_length": 18704,
             "error": null
+          },
+          {
+            "url": "https://apple.com/supply-chain/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "選擇另一個國家或地區，以查看適用於你所在位置的內容並於線上購物。\n台灣\n  * 台灣\n  * 選擇你的國家或地區\n\n\n[繼續](https://www.apple.com/tw/supply-chain/)\n  * [Apple](https://www.apple.com/)\n  *     * [Store](https://www.apple.com/us/shop/goto/store)\n## Shop\n    * [Shop the Latest](https://www.apple.com/us/shop/goto/store)\n    * [Mac](https://www.apple.com/us/shop/goto/buy_mac)\n    * [iPad](https://www.apple.com/us/shop/goto/buy_ipad)\n    * [iPhone](https://www.apple.com/us/shop/goto/buy_iphone)\n    * [Apple Watch](https://www.apple.com/us/shop/goto/buy_watch)\n    * [Apple Vision Pro](https://www.apple.com/us/shop/goto/buy_vision)\n    * [AirPods](https://www.apple.com/us/shop/goto/airpods/accessories)\n    * [Accessories](https://www.apple.com/us/shop/goto/buy_accessories)\n## Quick Links\n    * [Find a Store](https://www.apple.com/retail/)\n    * [Order Status](https://www.apple.com/us/shop/goto/order/list)\n    * [Apple Trade In](https://www.apple.com/us/shop/goto/trade_in)\n    * [Financing](https://www.apple.com/us/shop/goto/payment_plan)\n    * [Personal Setup](https://www.apple.com/us/shop/goto/personal_setup)\n## Shop Special Stores\n    * [Certified Refurbished](https://www.apple.com/us/shop/goto/special_deals)\n    * [Education](htt",
+            "markdown_length": 75107,
+            "error": null
+          },
+          {
+            "url": "https://apple.com/newsroom/",
+            "success": false,
+            "title": null,
+            "markdown_preview": "",
+            "markdown_length": 0,
+            "error": ""
+          },
+          {
+            "url": "https://apple.com",
+            "success": false,
+            "title": null,
+            "markdown_preview": "",
+            "markdown_length": 0,
+            "error": ""
           }
         ],
         "source_urls": [
           "https://en.wikipedia.org/wiki/Apple_Inc.",
-          "https://1000logos.net/apple-logo/"
+          "https://1000logos.net/apple-logo/",
+          "https://apple.com/supply-chain/"
         ]
       },
       "review": {
@@ -267,7 +339,7 @@
             "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo-1976.png"
           ],
           "reference_logo_files": [
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_newton_illustration_1976/reference_01.png"
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_newton_illustration_1976/reference_01.png"
           ]
         },
         "relations": {
@@ -320,8 +392,8 @@
             "https://1000logos.net/wp-content/uploads/2016/10/colors-Apple-Logo.png"
           ],
           "reference_logo_files": [
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_01.png",
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_02.png"
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_01.png",
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_02.png"
           ]
         },
         "relations": {
@@ -374,12 +446,12 @@
             "https://1000logos.net/wp-content/uploads/2019/06/Apple-Logo.jpg"
           ],
           "reference_logo_files": [
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_01.png",
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_02.jpg",
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_03.png",
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_04.png",
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_05.png",
-            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_06.jpg"
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_01.png",
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_02.jpg",
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_03.png",
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_04.png",
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_05.png",
+            "/mnt/disk8t/Logo_v1/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_06.jpg"
           ]
         },
         "relations": {

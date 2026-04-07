@@ -32,11 +32,12 @@ import asyncio
 import json
 import re
 import sys
+import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
-from urllib.parse import parse_qs, quote, unquote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup, Tag
@@ -123,6 +124,8 @@ class DiscoveryPlan:
     crawl_urls: List[str]
     search_queries: List[str]
     candidate_results: List[Dict[str, Any]]
+    secondary_urls: List[str]
+    secondary_candidate_results: List[Dict[str, Any]]
 
 
 @dataclass
@@ -196,6 +199,50 @@ def clean_text(value: str) -> str:
     return value
 
 
+def request_with_retries(
+    session: requests.Session,
+    method: str,
+    url: str,
+    *,
+    attempts: int = 4,
+    timeout: int = 30,
+    backoff_seconds: float = 1.5,
+    retry_statuses: Tuple[int, ...] = (429, 500, 502, 503, 504),
+    **kwargs: Any,
+) -> requests.Response:
+    last_exc: Optional[Exception] = None
+    for attempt in range(1, attempts + 1):
+        try:
+            response = session.request(method, url, timeout=timeout, **kwargs)
+            if response.status_code in retry_statuses:
+                if attempt == attempts:
+                    response.raise_for_status()
+                wait_seconds = backoff_seconds * (2 ** (attempt - 1))
+                print(
+                    f"[warn] retryable HTTP {response.status_code} for {url} "
+                    f"(attempt {attempt}/{attempts}, sleep {wait_seconds:.1f}s)",
+                    file=sys.stderr,
+                )
+                time.sleep(wait_seconds)
+                continue
+            response.raise_for_status()
+            return response
+        except requests.RequestException as exc:
+            last_exc = exc
+            if attempt == attempts:
+                raise
+            wait_seconds = backoff_seconds * (2 ** (attempt - 1))
+            print(
+                f"[warn] request failed for {url} "
+                f"(attempt {attempt}/{attempts}, sleep {wait_seconds:.1f}s): {exc}",
+                file=sys.stderr,
+            )
+            time.sleep(wait_seconds)
+    if last_exc is not None:
+        raise last_exc
+    raise RuntimeError(f"request failed for {url}")
+
+
 def normalize_heading_text(tag: Tag) -> str:
     return clean_text(tag.get_text(" ", strip=True))
 
@@ -241,6 +288,46 @@ def first_sentence(text: str) -> str:
     return parts[0] if parts else clean_text(text)
 
 
+def classify_secondary_page(url: str, title: str, summary: str) -> str:
+    blob = f"{url} {title} {summary}".lower()
+    if any(token in blob for token in ("history", "heritage", "timeline", "our story", "story")):
+        return "history"
+    if any(token in blob for token in ("newsroom", "press", "news", "announcement")):
+        return "newsroom"
+    if any(token in blob for token in ("product", "service", "offerings", "innovation", "portfolio")):
+        return "products"
+    if any(token in blob for token in ("about", "company", "mission", "values")):
+        return "company"
+    return "secondary"
+
+
+def parse_secondary_page(url: str, html: str) -> Dict[str, Any]:
+    soup = BeautifulSoup(html, "html.parser")
+    title = clean_text(soup.title.get_text(" ", strip=True) if soup.title else "")
+    paragraphs: List[str] = []
+    for node in soup.select("main p, article p, p"):
+        text = clean_text(node.get_text(" ", strip=True))
+        if text:
+            paragraphs.append(text)
+        if len(paragraphs) >= 3:
+            break
+    headings: List[str] = []
+    for node in soup.select("main h1, main h2, article h1, article h2, h1, h2"):
+        text = clean_text(node.get_text(" ", strip=True))
+        if text and text not in headings:
+            headings.append(text)
+        if len(headings) >= 6:
+            break
+    summary = summarize_paragraphs(paragraphs, limit=2)
+    return {
+        "url": url,
+        "title": title or netloc(url),
+        "summary": summary,
+        "page_type": classify_secondary_page(url, title, summary),
+        "headings": headings,
+    }
+
+
 def build_storage_layout(brand_id: str, data_root: Path) -> StorageLayout:
     brand_root = data_root / brand_id
     layout = StorageLayout(
@@ -261,13 +348,53 @@ def build_storage_layout(brand_id: str, data_root: Path) -> StorageLayout:
     return layout
 
 
+def extract_wikidata_like_cache(record: Dict[str, Any]) -> Dict[str, Any]:
+    brand_entity = record.get("brand_entity", {})
+    founding = brand_entity.get("founding", {})
+    headquarters = brand_entity.get("headquarters", {})
+    ownership = brand_entity.get("ownership", {})
+    business_profile = brand_entity.get("business_profile", {})
+    brand_identity = brand_entity.get("brand_identity", {})
+    return {
+        "label": brand_entity.get("canonical_name") or brand_entity.get("display_name"),
+        "description": brand_entity.get("history", {}).get("brand_summary"),
+        "founded": founding.get("year"),
+        "founders": founding.get("founders", []),
+        "headquarters": headquarters.get("location_text"),
+        "country": founding.get("location_country") or headquarters.get("country"),
+        "parent_company": ownership.get("parent_company"),
+        "industries": business_profile.get("industries", []),
+        "aliases": brand_entity.get("aliases", []),
+        "official_websites": brand_identity.get("official_websites", []),
+    }
+
+
+def load_cached_brand_record(layout: StorageLayout) -> Optional[Dict[str, Any]]:
+    for path in (
+        layout.schema_dir / "brand_schema_discovery.json",
+        layout.schema_dir / "brand_schema_strict.json",
+    ):
+        if not path.exists():
+            continue
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(payload, list) and payload:
+                record = payload[0]
+                if record.get("matched"):
+                    return record
+        except Exception:
+            continue
+    return None
+
+
 def search_web(session: requests.Session, query: str) -> List[Dict[str, Any]]:
-    response = session.get(
+    response = request_with_retries(
+        session,
+        "GET",
         "https://html.duckduckgo.com/html/",
         params={"q": query},
         timeout=20,
     )
-    response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
 
     results: List[Dict[str, Any]] = []
@@ -301,6 +428,107 @@ def build_search_queries(brand_name: str) -> List[str]:
         f"{brand_name} logo history evolution branding",
         f"{brand_name} old new logo history",
     ]
+
+
+SECOND_LEVEL_KEYWORDS: Tuple[str, ...] = (
+    "about",
+    "history",
+    "heritage",
+    "timeline",
+    "story",
+    "our-story",
+    "company",
+    "brand",
+    "founder",
+    "origins",
+    "products",
+    "services",
+    "innovation",
+    "newsroom",
+    "press",
+)
+
+SECOND_LEVEL_EXCLUDE_KEYWORDS: Tuple[str, ...] = (
+    "login",
+    "signup",
+    "sign-in",
+    "privacy",
+    "terms",
+    "cookie",
+    "cart",
+    "checkout",
+    "account",
+    "support",
+    "contact",
+    "investor",
+    "career",
+)
+
+
+def score_secondary_link(url: str, anchor_text: str) -> float:
+    blob = f"{url} {anchor_text}".lower()
+    score = 0.0
+    for token in SECOND_LEVEL_KEYWORDS:
+        if token in blob:
+            score += 2.0
+    if any(token in blob for token in ("history", "heritage", "timeline", "our-story")):
+        score += 2.5
+    if any(token in blob for token in SECOND_LEVEL_EXCLUDE_KEYWORDS):
+        score -= 4.0
+    if re.search(r"\.(pdf|jpg|jpeg|png|svg|webp|mp4|mov|pptx?)$", url.lower()):
+        score += 1.0
+    return score
+
+
+def discover_secondary_pages(
+    session: requests.Session,
+    seed_url: str,
+    *,
+    max_results: int = 4,
+) -> List[Dict[str, Any]]:
+    try:
+        html = get_html(session, seed_url)
+    except requests.RequestException as exc:
+        print(f"[warn] secondary discovery failed for {seed_url}: {exc}", file=sys.stderr)
+        return []
+
+    base_domain = netloc(seed_url)
+    soup = BeautifulSoup(html, "html.parser")
+    candidates: List[Dict[str, Any]] = []
+    seen_urls = set()
+
+    for link in soup.find_all("a", href=True):
+        href = normalize_candidate_url(link.get("href") or "")
+        if not href or href.startswith("#"):
+            continue
+        absolute_url = urljoin(seed_url, href)
+        parsed = urlparse(absolute_url)
+        if parsed.scheme not in {"http", "https"}:
+            continue
+        if netloc(absolute_url) != base_domain:
+            continue
+        if absolute_url == seed_url:
+            continue
+        absolute_url = absolute_url.split("#", 1)[0]
+        if absolute_url in seen_urls:
+            continue
+        seen_urls.add(absolute_url)
+
+        anchor_text = clean_text(link.get_text(" ", strip=True))
+        score = score_secondary_link(absolute_url, anchor_text)
+        if score <= 0:
+            continue
+        candidates.append(
+            {
+                "url": absolute_url,
+                "anchor_text": anchor_text,
+                "score": score,
+                "parent_url": seed_url,
+            }
+        )
+
+    candidates.sort(key=lambda item: item["score"], reverse=True)
+    return candidates[: max_results * 3]
 
 
 def candidate_score(candidate: Dict[str, Any], official_domains: List[str]) -> float:
@@ -344,7 +572,12 @@ def choose_best_candidate(
     required_tokens: List[str],
     preferred_domains: List[str],
     allowed_domains: Optional[List[str]] = None,
+    exact_url: Optional[str] = None,
 ) -> Optional[str]:
+    if exact_url:
+        for candidate in candidates:
+            if candidate["url"] == exact_url:
+                return exact_url
     best_url: Optional[str] = None
     best_score = float("-inf")
     for candidate in candidates:
@@ -420,6 +653,7 @@ def discover_brand_sources(
         required_tokens=["wikipedia.org/wiki/", brand_slug],
         preferred_domains=["wikipedia.org"],
         allowed_domains=["wikipedia.org"],
+        exact_url=fallback_wikipedia_url,
     ) or fallback_wikipedia_url
 
     logo_history_url_selected = choose_best_candidate(
@@ -429,14 +663,25 @@ def discover_brand_sources(
         allowed_domains=["1000logos.net", "logos-world.net", "wikipedia.org"],
     ) or fallback_logo_url
 
+    official_secondary_candidates: List[Dict[str, Any]] = []
+    if wikidata.get("official_websites"):
+        official_secondary_candidates = discover_secondary_pages(
+            session,
+            wikidata["official_websites"][0],
+            max_results=4,
+        )
+    selected_secondary_urls = dedupe_preserve_order(
+        [item["url"] for item in official_secondary_candidates[:4]]
+    )
+
     crawl_urls = dedupe_preserve_order(
         [
             wikipedia_url_selected,
             logo_history_url_selected,
+            *selected_secondary_urls,
             *[
                 item["url"]
                 for item in deduped_candidates[:4]
-                if "apple.com" not in netloc(item["url"])
             ],
         ]
     )
@@ -447,6 +692,8 @@ def discover_brand_sources(
         crawl_urls=crawl_urls,
         search_queries=search_queries,
         candidate_results=deduped_candidates[:12],
+        secondary_urls=selected_secondary_urls,
+        secondary_candidate_results=official_secondary_candidates[:12],
     )
 
 
@@ -470,12 +717,15 @@ WHERE {{
 }}
 """
     session = make_session()
-    response = session.get(
+    response = request_with_retries(
+        session,
+        "GET",
         WIKIDATA_SPARQL_URL,
         params={"query": query, "format": "json"},
         timeout=30,
+        attempts=5,
+        backoff_seconds=2.0,
     )
-    response.raise_for_status()
     bindings = response.json()["results"]["bindings"]
 
     result: Dict[str, Any] = {
@@ -564,8 +814,7 @@ async def crawl_urls(urls: List[str]) -> List[Dict[str, Any]]:
 
 
 def get_html(session: requests.Session, url: str) -> str:
-    response = session.get(url, timeout=30)
-    response.raise_for_status()
+    response = request_with_retries(session, "GET", url, timeout=30)
     return response.text
 
 
@@ -916,8 +1165,7 @@ def assign_logo_asset_urls(
 
 
 def download_file(session: requests.Session, url: str, output_path: Path) -> None:
-    response = session.get(url, timeout=60, stream=True)
-    response.raise_for_status()
+    response = request_with_retries(session, "GET", url, timeout=60, stream=True)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with output_path.open("wb") as handle:
         for chunk in response.iter_content(chunk_size=1024 * 64):
@@ -972,6 +1220,29 @@ def download_logo_assets(
 
     downloaded_summary["support_files"] = support_files
     return downloaded_summary
+
+
+def fetch_secondary_page_summaries(
+    session: requests.Session,
+    urls: List[str],
+) -> List[Dict[str, Any]]:
+    summaries: List[Dict[str, Any]] = []
+    for url in urls:
+        try:
+            html = get_html(session, url)
+            summaries.append(parse_secondary_page(url, html))
+        except requests.RequestException as exc:
+            summaries.append(
+                {
+                    "url": url,
+                    "title": netloc(url),
+                    "summary": "",
+                    "page_type": "secondary",
+                    "headings": [],
+                    "error": str(exc),
+                }
+            )
+    return summaries
 
 
 def article_outline_text(article: Tag) -> str:
@@ -1173,6 +1444,7 @@ def build_brand_record(
     discovery_plan: Optional[DiscoveryPlan],
     layout: StorageLayout,
     asset_summary: Dict[str, Any],
+    secondary_page_summaries: List[Dict[str, Any]],
 ) -> Dict[str, Any]:
     brand_name = entry["brand"]
     brand_id = slugify(brand_name)
@@ -1265,6 +1537,9 @@ def build_brand_record(
             "logo_history_extraction_backend": logo_history.get("extraction_backend", "unknown"),
             "search_queries": discovery_plan.search_queries if discovery_plan else [],
             "candidate_results": discovery_plan.candidate_results if discovery_plan else [],
+            "selected_secondary_urls": discovery_plan.secondary_urls if discovery_plan else [],
+            "secondary_candidate_results": discovery_plan.secondary_candidate_results if discovery_plan else [],
+            "secondary_page_summaries": secondary_page_summaries,
             "logo_history_image_urls": asset_summary.get("logo_history_image_urls", []),
             "downloaded_asset_files": asset_summary.get("downloaded_files", []),
             "support_files": asset_summary.get("support_files", []),
@@ -1300,9 +1575,20 @@ async def fetch_brand_async(
     brand_id = slugify(brand_name)
     print(f"[info] researching brand: {brand_name}", file=sys.stderr)
     layout = build_storage_layout(brand_id, data_root)
+    cached_record = load_cached_brand_record(layout)
 
     session = make_session()
-    wikidata = wikidata_lookup(entry["wikidata_id"])
+    try:
+        wikidata = wikidata_lookup(entry["wikidata_id"])
+    except requests.RequestException as exc:
+        if cached_record:
+            print(
+                f"[warn] using cached brand schema as Wikidata fallback for {brand_name}: {exc}",
+                file=sys.stderr,
+            )
+            wikidata = extract_wikidata_like_cache(cached_record)
+        else:
+            raise
     discovery_plan: Optional[DiscoveryPlan] = None
 
     if mode == "discovery":
@@ -1329,6 +1615,10 @@ async def fetch_brand_async(
         source_url=logo_url,
         parser_mode=logo_parser_mode,
     )
+    secondary_page_summaries = fetch_secondary_page_summaries(
+        session,
+        discovery_plan.secondary_urls if discovery_plan else [],
+    )
     asset_summary = download_logo_assets(
         session=session,
         brand_id=brand_id,
@@ -1347,6 +1637,7 @@ async def fetch_brand_async(
         discovery_plan=discovery_plan,
         layout=layout,
         asset_summary=asset_summary,
+        secondary_page_summaries=secondary_page_summaries,
     )
     print(f"[info] ✓ {brand_name} done", file=sys.stderr)
     return record

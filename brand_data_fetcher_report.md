@@ -84,6 +84,43 @@
 
 這樣做的原因是：現階段學長更在意 schema 規範，而不是完全自由探索的爬蟲能力。
 
+### 近期升級
+
+根據後續討論，目前已先做第一波 workflow 升級，重點有兩個：
+
+1. `retry / backoff`
+   針對 Wikidata 與主要 HTTP 請求補上 retry 與 backoff，降低 `429`、timeout 等暫時性失敗對整體流程的影響。
+
+2. `二級頁面 discovery`
+   目前 discovery mode 已開始從官方 seed page 抽取站內高相關連結，選出部分二級頁面加入 crawl 流程，並把結果寫回 `source_trace`。
+
+目前這一版的二級頁面探索還是基礎版，但已經能做到：
+
+- 從官方首頁抽內部連結
+- 對連結做基本 relevance ranking
+- 把選中的二級頁面記錄成 `selected_secondary_urls`
+- 把候選結果記錄成 `secondary_candidate_results`
+- 把選中頁面的摘要、標題與 page type 記錄成 `secondary_page_summaries`
+
+Apple 的測試結果中，目前已能看到像：
+
+- `https://apple.com/supply-chain/`
+- `https://apple.com/newsroom/`
+
+這類官方二級頁面被納入 `source_trace`。
+
+另外，目前也已補上一個獨立的 `Firecrawl Agent` 實驗入口：
+
+- [`firecrawl_agent_experiment.py`](/mnt/disk8t/Logo_v1/firecrawl_agent_experiment.py)
+
+這個腳本的定位是：
+
+- 不改動目前 `crawl4ai + ollama` 的 baseline
+- 讓後續可以用 Firecrawl Agent 做 A/B test
+- 驗證新的 agent-style pipeline 是否更適合 source discovery 與 schema extraction
+
+目前本機尚未配置 `FIRECRAWL_API_KEY`，因此這一段已完成接入與文件化，但還沒有正式跑出實驗結果。
+
 ## 工具選型與動機
 
 目前這版抓取流程主要用了兩個工具層：
@@ -166,6 +203,14 @@
 
 `Discovery / fixed source selection`
 -> `crawl4ai page fetch`
+-> `heuristic extraction or ollama LLM extraction`
+-> `normalize into brand schema`
+
+在第一波升級之後，更精確的描述可以改成：
+
+`Discovery / seed selection`
+-> `crawl4ai page fetch`
+-> `secondary-page expansion`
 -> `heuristic extraction or ollama LLM extraction`
 -> `normalize into brand schema`
 

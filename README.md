@@ -2,17 +2,13 @@
 
 ## 專案定位
 
-`Logo` 是目前這個專案的原始 baseline 版本。
+`Logo_v1` 是目前依照學長回饋持續升級中的版本。
 
-它的目標不是只做 logo 圖蒐集，而是先建立一套以 `company / brand` 為基本單位的品牌知識資料 workflow，讓品牌歷史、logo 演進、產品線與來源追蹤都能被結構化整理，並驗證這套 brand-core schema 是否可重用。
-
-如果要一句話描述目前的 `Logo`：
-
-`已完成 brand-core schema 與基本抓取流程的 baseline，但還不是完整 agent discovery 或多模態版本。`
+它的目標不是只做 logo 圖蒐集，而是建立一套以 `company / brand` 為基本單位的品牌知識資料 workflow，讓品牌歷史、logo 演進、產品線與來源追蹤都能被結構化整理，並逐步往多模態與 agent-based discovery 擴展。
 
 ## 專案目前重點
 
-目前 `Logo` 資料夾的主軸，已經不是單純的產品圖抓取，而是先把「品牌核心知識 schema」與「可執行的品牌資料 workflow」建立起來。
+目前 `Logo_v1` 的主軸，已經不是單純的產品圖抓取，而是先把「品牌核心知識 schema」與「可執行的品牌資料 workflow」建立起來。
 
 目前優先處理的是：
 
@@ -36,15 +32,17 @@
 - 已可輸出 `brand_entity`、`logo_variants`、`timeline_events`、`product_lines`、`source_trace`
 - 已可下載 logo 參考圖並生成簡易 demo
 - 已用 Apple、Samsung、Nike 驗證流程可重用
-- 已把 schema、report、demo 基本串起來
+- 已補上 retry / backoff / cache fallback
+- 已有二級頁面 discovery 基礎版與 `secondary_page_summaries`
+- 已加入 `Firecrawl` 實驗入口與候選 pipeline 評估方向
 
 ### 目前尚未完成
 
 - 目前 discovery 還不是完整的 schema-guided agent discovery
-- 二級頁面探索還沒有正式接入穩定流程
 - 多模態來源仍未正式接入品牌資料流程
 - 非白名單與多語言來源仍未完整展開
 - `image_asset`、`logo_instance`、`qa_item`、`edit_triplet` 還沒有正式接上資料生產流程
+- `Firecrawl self-host` 尚未完成本機端到端驗證
 - 新舊 pipeline 還未做正式 A/B 測試
 
 ## 目前的 schema 範圍
@@ -74,7 +72,7 @@
 
 ## 目前採用的 workflow
 
-這一段是目前 `Logo` baseline 的主要 workflow 細節。
+這一段是目前專案的主要 workflow 細節。
 
 ### Workflow 總覽
 
@@ -148,6 +146,7 @@
 
 - 由品牌 seed 產生少量候選來源
 - 選出較可信的 Wikipedia / official site / logo history 頁
+- 從 official site 擴展少量二級頁面
 - 把選到的頁面抓下來，再依 schema 回填欄位
 
 目前還沒做到的是：
@@ -156,7 +155,6 @@
 - 對每個欄位主動找不同來源補全
 - 多輪 agent 式追查與跨來源驗證
 - 對網路上分散資訊做 evidence-aware field filling
-- 穩定地從二級頁面補欄位
 
 因此目前的 `discovery` 比較接近：
 
@@ -190,7 +188,9 @@
 
 - 抓取 Wikipedia、logo history、official site 等頁面
 - 產生可後續處理的內容
-- 支援目前 baseline 的 discovery flow
+- 支援 discovery flow
+- 支援目前的二級頁面基礎探索
+- 提供本地可控的抓取層
 
 它在目前專案中的角色是：
 
@@ -246,6 +246,20 @@
 - 保持 schema 穩定
 - 方便後續 demo、擴展與人工 review
 
+### Step 6.5. 保留來源追蹤與二級頁摘要
+
+目前 `source_trace` 不只保留原始來源，也會逐步納入：
+
+- `selected_secondary_urls`
+- `secondary_candidate_results`
+- `secondary_page_summaries`
+- 後續預計新增：
+  - `page_depth`
+  - `parent_url`
+  - `selection_reason`
+  - `source_language`
+  - `source_modality`
+
 ### Step 7. 下載 logo 參考資產
 
 目前會把 logo history 頁中的參考圖下載到品牌目錄中，供：
@@ -291,11 +305,11 @@
 
 ## 目前 workflow 與學長期待的對應關係
 
-| 學長提出的方向 | `Logo` 目前狀態 | 下一步 |
+| 學長提出的方向 | `Logo_v1` 目前狀態 | 下一步 |
 |---|---|---|
 | 多模態爬蟲 | 尚未正式接入 | 先做 PDF / 文件型來源，再擴到圖片與影片 |
-| 從二級頁面找更多資訊 | 尚未形成穩定流程 | 從站內次頁與 page ranking 開始補 |
-| 評估更好的 pipeline / agent | 尚未正式比較 | 把 `crawl4ai + ollama` 當 baseline，再比較新方案 |
+| 從二級頁面找更多資訊 | 已有基礎版 discovery 與 secondary summaries | 進一步做欄位補全與遞迴探索 |
+| 評估更好的 pipeline / agent | 已保留 `crawl4ai + ollama` baseline，並加入 Firecrawl 實驗入口 | 做正式 A/B test |
 | 白名單外與多語言來源 | 尚未完整展開 | 擴 query、加 source trust 與 language 標記 |
 
 ## 其他可行方案與目前取捨
@@ -401,9 +415,9 @@
 
 缺點：
 
-- 目前尚未接入 `Logo` baseline
+- self-host 與本地模型整合仍需額外驗證
 - 若直接使用其 extract/agent 生成最終 schema，可控性會下降
-- 自架與本地模型整合仍需額外驗證
+- 目前仍是候選方案，不是穩定主線
 
 目前不直接取代主方案的原因：
 
@@ -421,110 +435,112 @@
 
 目前判斷：
 
-- `crawl4ai + ollama` 繼續作為 baseline
-- `Firecrawl` 適合列為後續升級與對照方案
+- `crawl4ai + ollama` 繼續作為 v1 baseline
+- `Firecrawl` 優先拿來補 discovery、二級頁面與文件來源探索
 
 ## 目前資料夾與輸出
 
 ### 主要文件
 
-- [`logo_schema_v1.md`](/mnt/disk8t/Logo/logo_schema_v1.md)
-- [`logo_schema_definitions_v1.md`](/mnt/disk8t/Logo/logo_schema_definitions_v1.md)
-- [`brand_data_fetcher_report.md`](/mnt/disk8t/Logo/brand_data_fetcher_report.md)
-- [`logo_project_report_integrated.md`](/mnt/disk8t/Logo/logo_project_report_integrated.md)
+- [`logo_schema_v1.md`](/mnt/disk8t/Logo_v1/logo_schema_v1.md)
+- [`logo_schema_definitions_v1.md`](/mnt/disk8t/Logo_v1/logo_schema_definitions_v1.md)
+- [`brand_data_fetcher_report.md`](/mnt/disk8t/Logo_v1/brand_data_fetcher_report.md)
+- [`logo_project_report_integrated.md`](/mnt/disk8t/Logo_v1/logo_project_report_integrated.md)
 
 ### 核心程式
 
-- [`brand_data_fetcher.py`](/mnt/disk8t/Logo/brand_data_fetcher.py)
-- [`demo/build_brand_demo.py`](/mnt/disk8t/Logo/demo/build_brand_demo.py)
+- [`brand_data_fetcher.py`](/mnt/disk8t/Logo_v1/brand_data_fetcher.py)
+- [`demo/build_brand_demo.py`](/mnt/disk8t/Logo_v1/demo/build_brand_demo.py)
+- [`firecrawl_agent_experiment.py`](/mnt/disk8t/Logo_v1/firecrawl_agent_experiment.py)
 
 ### 參考文件
 
-- [`reference/logo_acvlab_recruit.pdf`](/mnt/disk8t/Logo/reference/logo_acvlab_recruit.pdf)
-- [`reference/logo数据集建设方案.docx`](/mnt/disk8t/Logo/reference/logo数据集建设方案.docx)
+- [`reference/logo_acvlab_recruit.pdf`](/mnt/disk8t/Logo_v1/reference/logo_acvlab_recruit.pdf)
+- [`reference/logo数据集建设方案.docx`](/mnt/disk8t/Logo_v1/reference/logo数据集建设方案.docx)
 
 ### 品牌輸出
 
 - Apple
-  - [`apple/schema/brand_schema_strict.json`](/mnt/disk8t/Logo/data/brands/apple/schema/brand_schema_strict.json)
-  - [`apple/schema/brand_schema_discovery.json`](/mnt/disk8t/Logo/data/brands/apple/schema/brand_schema_discovery.json)
-  - [`apple/demo/index.html`](/mnt/disk8t/Logo/data/brands/apple/demo/index.html)
+  - [`apple/schema/brand_schema_strict.json`](/mnt/disk8t/Logo_v1/data/brands/apple/schema/brand_schema_strict.json)
+  - [`apple/schema/brand_schema_discovery.json`](/mnt/disk8t/Logo_v1/data/brands/apple/schema/brand_schema_discovery.json)
+  - [`apple/demo/index.html`](/mnt/disk8t/Logo_v1/data/brands/apple/demo/index.html)
 - Samsung
-  - [`samsung/schema/brand_schema_discovery.json`](/mnt/disk8t/Logo/data/brands/samsung/schema/brand_schema_discovery.json)
-  - [`samsung/demo/index.html`](/mnt/disk8t/Logo/data/brands/samsung/demo/index.html)
+  - [`samsung/schema/brand_schema_discovery.json`](/mnt/disk8t/Logo_v1/data/brands/samsung/schema/brand_schema_discovery.json)
+  - [`samsung/demo/index.html`](/mnt/disk8t/Logo_v1/data/brands/samsung/demo/index.html)
 - Nike
-  - [`nike/schema/brand_schema_discovery.json`](/mnt/disk8t/Logo/data/brands/nike/schema/brand_schema_discovery.json)
-  - [`nike/demo/index.html`](/mnt/disk8t/Logo/data/brands/nike/demo/index.html)
+  - [`nike/schema/brand_schema_discovery.json`](/mnt/disk8t/Logo_v1/data/brands/nike/schema/brand_schema_discovery.json)
+  - [`nike/demo/index.html`](/mnt/disk8t/Logo_v1/data/brands/nike/demo/index.html)
 
 ### 品牌 demo 入口
 
-- [`data/brands/index.html`](/mnt/disk8t/Logo/data/brands/index.html)
+- [`data/brands/index.html`](/mnt/disk8t/Logo_v1/data/brands/index.html)
 
 ## 常用指令
 
 ### 0. 語法檢查
 
 ```bash
-python -m py_compile /mnt/disk8t/Logo/brand_data_fetcher.py \
-  /mnt/disk8t/Logo/demo/build_brand_demo.py
+python -m py_compile /mnt/disk8t/Logo_v1/brand_data_fetcher.py \
+  /mnt/disk8t/Logo_v1/demo/build_brand_demo.py \
+  /mnt/disk8t/Logo_v1/firecrawl_agent_experiment.py
 ```
 
 ### 1. 跑 Apple strict
 
 ```bash
-/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo/brand_data_fetcher.py \
+/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo_v1/brand_data_fetcher.py \
   --brand Apple \
   --wikidata-id Q312 \
   --wikipedia-title Apple_Inc. \
   --mode strict \
   --logo-parser auto \
-  --data-root /mnt/disk8t/Logo/data/brands \
-  --output /mnt/disk8t/Logo/apple_brand_schema_strict.json
+  --data-root /mnt/disk8t/Logo_v1/data/brands \
+  --output /mnt/disk8t/Logo_v1/apple_brand_schema_strict.json
 ```
 
 ### 2. 跑 Apple discovery
 
 ```bash
-/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo/brand_data_fetcher.py \
+/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo_v1/brand_data_fetcher.py \
   --brand Apple \
   --wikidata-id Q312 \
   --wikipedia-title Apple_Inc. \
   --mode discovery \
   --logo-parser auto \
-  --data-root /mnt/disk8t/Logo/data/brands \
-  --output /mnt/disk8t/Logo/apple_brand_schema_discovery.json
+  --data-root /mnt/disk8t/Logo_v1/data/brands \
+  --output /mnt/disk8t/Logo_v1/apple_brand_schema_discovery.json
 ```
 
 ### 3. 跑 Samsung discovery
 
 ```bash
-/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo/brand_data_fetcher.py \
+/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo_v1/brand_data_fetcher.py \
   --brand Samsung \
   --wikidata-id Q20716 \
   --wikipedia-title Samsung \
   --mode discovery \
   --logo-parser auto \
-  --data-root /mnt/disk8t/Logo/data/brands \
-  --output /mnt/disk8t/Logo/samsung_brand_schema_discovery.json
+  --data-root /mnt/disk8t/Logo_v1/data/brands \
+  --output /mnt/disk8t/Logo_v1/samsung_brand_schema_discovery.json
 ```
 
 ### 4. 跑 Nike discovery
 
 ```bash
-/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo/brand_data_fetcher.py \
+/mnt/disk8t/conda-envs/logo/bin/python /mnt/disk8t/Logo_v1/brand_data_fetcher.py \
   --brand Nike \
   --wikidata-id Q483915 \
   --wikipedia-title Nike,_Inc. \
   --mode discovery \
   --logo-parser auto \
-  --data-root /mnt/disk8t/Logo/data/brands \
-  --output /mnt/disk8t/Logo/nike_brand_schema_discovery.json
+  --data-root /mnt/disk8t/Logo_v1/data/brands \
+  --output /mnt/disk8t/Logo_v1/nike_brand_schema_discovery.json
 ```
 
 ### 5. 開品牌 demo 入口
 
 ```bash
-cd /mnt/disk8t/Logo/data/brands
+cd /mnt/disk8t/Logo_v1/data/brands
 python -m http.server 8000
 ```
 
@@ -533,6 +549,29 @@ python -m http.server 8000
 ```text
 http://127.0.0.1:8000/index.html
 ```
+
+### 6. 試跑 Firecrawl Agent 實驗
+
+這個腳本是用來評估新的 agent-style pipeline，不會直接取代目前的 `crawl4ai + ollama` baseline。
+
+前提：
+
+- 需要設定 `FIRECRAWL_API_KEY`
+
+```bash
+export FIRECRAWL_API_KEY=fc-xxxx
+python /mnt/disk8t/Logo_v1/firecrawl_agent_experiment.py \
+  --prompt "Find the official historical logo variants, founding details, and major milestones for Apple Inc." \
+  --url "https://www.apple.com/" \
+  --url "https://en.wikipedia.org/wiki/Apple_Inc." \
+  --output /tmp/firecrawl_apple_agent.json
+```
+
+這份腳本的用途是：
+
+- 驗證 Firecrawl Agent 是否比目前 baseline 更適合 discovery
+- 測試 agent 在多來源搜尋與 schema extraction 上的能力
+- 作為後續 A/B test 的實驗入口
 
 ## 目前限制
 
@@ -543,14 +582,15 @@ http://127.0.0.1:8000/index.html
 3. `product_lines` 目前還比較接近品牌摘要層，不是完整產品 ontology。
 4. `image_asset`、`logo_instance`、`qa_item`、`edit_triplet` 尚未接入正式資料流程。
 5. 目前 workflow 仍以 HTML / 單頁文字內容為主，尚未正式支援圖片、影片、PDF、PPTX 等多模態來源。
-6. 目前 discovery 主要還是以一級頁面與少量候選頁為主，尚未形成穩定的二級頁面遞迴探索策略。
-7. 目前 pipeline 仍以 `crawl4ai + ollama` 作為 baseline，尚未和更新的 agent pipeline 做正式比較。
+6. 目前 discovery 主要還是以一級頁面為主，尚未形成穩定的二級頁面遞迴探索策略。
+7. 目前 pipeline 仍以 `crawl4ai + ollama` 作為 v1 baseline，尚未和 2026 年更新的 agent pipeline 做正式比較。
 8. 目前來源仍偏向白名單與英文主頁，尚未完整擴展到多語言與非白名單來源。
-9. `Firecrawl` 目前尚未接入 `Logo` 這條 baseline，只停留在候選升級方向。
+9. `Firecrawl Agent` 已加入實驗入口，但目前尚未在本機完成正式測試，因為還沒有配置 `FIRECRAWL_API_KEY`。
+10. `Firecrawl self-host` 與本地 `ollama` 的整合仍待環境與流程驗證。
 
 ## 根據討論的升級規劃
 
-以下規劃是根據目前 workflow 的限制，以及學長回饋的四個方向整理出的下一步 roadmap。
+以下規劃是根據目前 workflow 的限制，以及學長回饋的四個方向整理出的 v1 升級 roadmap。
 
 ### 升級方向 1：多模態品牌知識抓取
 
@@ -600,12 +640,12 @@ http://127.0.0.1:8000/index.html
 目標：
 
 - 不把 `crawl4ai + ollama` 當成唯一方案
-- 把它視為 baseline，並與新的 pipeline / agent 做比較
+- 把它視為 v1 baseline，並與新的 pipeline / agent 做比較
 
 目前規劃：
 
 1. 保留 `crawl4ai + ollama` 當 baseline
-2. 補做更新的 agent / extraction pipeline 調研
+2. 補做 2026 年較新的 agent / extraction pipeline 調研
 3. 至少選 1 到 2 個候選方案做 A/B 測試
 
 比較維度：
@@ -620,7 +660,6 @@ http://127.0.0.1:8000/index.html
 
 - 是否有比現有 `crawl4ai + ollama` 更適合 discovery 與 schema extraction 的 agent framework
 - 是否需要改成更強的 browser agent 或 retrieval agent
-- `Firecrawl` 是否適合作為 discovery / crawl layer
 
 ### 升級方向 4：白名單以外與多語言來源
 
@@ -643,13 +682,13 @@ http://127.0.0.1:8000/index.html
 
 ## 分階段 roadmap
 
-### Phase 1：穩定目前 baseline
+### Phase 1：穩定目前 v1 baseline
 
 重點：
 
+- 補強 retry / backoff / cache fallback
 - 穩定 `logo_variants` 抽取
 - 明確記錄 `crawl4ai + ollama` 的欄位覆蓋情況
-- 整理現有 discovery 的成功與失敗案例
 
 ### Phase 2：二級頁面 discovery
 
@@ -687,10 +726,10 @@ http://127.0.0.1:8000/index.html
 
 下一步最自然的事情是：
 
-1. 先把 `crawl4ai + ollama` 的 baseline 穩定下來
+1. 先把 `crawl4ai + ollama` 的 v1 baseline 稳定下來
 2. 補上二級頁面 discovery 的 workflow
 3. 先做 PDF / 文件型來源的多模態試驗
-4. 整理可比較的 agent / pipeline 候選
+4. 整理 2026 年可比較的 agent / pipeline 候選
 5. 開始設計多語言來源策略與評估方式
 
 ## 建議閱讀順序
@@ -698,7 +737,7 @@ http://127.0.0.1:8000/index.html
 如果是第一次看這個專案，建議依序閱讀：
 
 1. 先看本 README，理解 workflow 與升級規劃
-2. 再看 [`logo_schema_v1.md`](/mnt/disk8t/Logo/logo_schema_v1.md)
-3. 接著看 [`logo_schema_definitions_v1.md`](/mnt/disk8t/Logo/logo_schema_definitions_v1.md)
-4. 想看目前驗證結果時，再看 [`brand_data_fetcher_report.md`](/mnt/disk8t/Logo/brand_data_fetcher_report.md)
-5. 想直接看輸出效果時，再打開 [`data/brands/index.html`](/mnt/disk8t/Logo/data/brands/index.html)
+2. 再看 [`logo_schema_v1.md`](/mnt/disk8t/Logo_v1/logo_schema_v1.md)
+3. 接著看 [`logo_schema_definitions_v1.md`](/mnt/disk8t/Logo_v1/logo_schema_definitions_v1.md)
+4. 想看目前驗證結果時，再看 [`brand_data_fetcher_report.md`](/mnt/disk8t/Logo_v1/brand_data_fetcher_report.md)
+5. 想直接看輸出效果時，再打開 [`data/brands/index.html`](/mnt/disk8t/Logo_v1/data/brands/index.html)
