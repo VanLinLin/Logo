@@ -1,0 +1,574 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-03T16:43:37.068837+00:00",
+    "mode": "discovery",
+    "query": "Samsung",
+    "brand_entity": {
+      "brand_id": "samsung",
+      "canonical_name": "Samsung Group",
+      "display_name": "Samsung",
+      "aliases": [],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1938,
+        "date": null,
+        "location_text": null,
+        "location_country": "South Korea",
+        "founders": [
+          "Lee Byung-chul"
+        ]
+      },
+      "headquarters": {
+        "location_text": "Samsung Town",
+        "country": "South Korea"
+      },
+      "ownership": {
+        "parent_company": null,
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [
+          "conglomerate"
+        ],
+        "product_categories": [],
+        "target_markets": [],
+        "main_products_or_services": []
+      },
+      "history": {
+        "brand_summary": "Samsung Group ⓘ ( Korean : 삼성 ; pronounced [sʰamsɔŋ] ; stylised as SΛMSUNG ) is a South Korean multinational manufacturing conglomerate headquartered in the Samsung Town office complex in Seoul . The group consists of numerous affiliated businesses, most of which operate under the Samsung brand, and is the largest chaebol (business conglomerate) in South Korea. As of 2024, [update] Samsung has the world's fifth-highest brand value . Founded in 1938 by Lee Byung-chul as a trading company , Samsung diversified into various sectors, including food processing, textiles, insurance, securities, and retail, over the next three decades. In the late 1960s, Samsung entered the electronics industry, followed by the construction and shipbuilding sectors in the mid-1970s—areas that would fuel its future growth. After Lee died in 1987, Samsung was divided into five business groups: Samsung Group, Shinsegae Group, CJ Group , Hansol Group, and JoongAng Group.",
+        "growth_story_summary": "In 1938, during the Japanese era , Lee Byung-chul (1910–1987), a member of a large landowning family in Ginei moved to nearby Taikyu and founded Mitsuboshi Trading Company (株式会社三星商会 ( Kabushiki gaisha Mitsuboshi Shōkai ) ), or Samsung Sanghoe ( 주식회사 삼성상회 ). Samsung started out as a small trading company with forty employees located in Su-dong (now Ingyo-dong). It dealt in dried fish, locally-grown groceries and noodles. The company prospered and Lee moved its head office to Seoul in 1947. When the Korean War broke out, he was forced to leave Seoul. He started a sugar refinery in Pusan named Cheil Jedang . In 1954, Lee founded Cheil Mojik , a textiles company, and built the first plant in Chimsan-dong, Taegu . It was the largest woollen mill in the country at the time of construction. In 1980, Samsung acquired the Kumi -based Hanguk Jeonja Tongsin and entered telecommunications hardware. Its early products were switchboards. The facility was developed into the telephone and fax manufacturing systems and became the center of Samsung's mobile phone manufacturing. They have produced over 800 million mobile phones to date. The company grouped them together under Samsung Electronics in the 1980s. Since 1990, Samsung has increasingly globalised its activities and electronics; in particular, its mobile phones and semiconductors have become its most important source of income. It was in this period that Samsung started to rise as an international corporation in the 1990s. Samsung's construction branch was awarded contracts to build one of the two Petronas Towers in Malaysia, Taipei 101 in Taiwan and the Burj Khalifa in United Arab Emirates. In 1993, Lee Kun-hee sold off ten of Samsung Group's subsidiaries, downsized the company, and merged other operations to concentrate on three industries: electronics, engineering and chemicals. In 1996, the Samsung Group reacquired the Sungkyunkwan University foundation. In 2000, Samsung R&D opened a development center in Warsaw , Poland . Its work began with set-top-box technology before moving into digital TV and smartphones . The smartphone platform was developed with partners, officially launched with the original Samsung Solstice line of devices and other derivatives in 2008, which was later developed into Samsung Galaxy line of devices including Notes, Edge and other products.",
+        "key_milestones": [
+          {
+            "year": 1938,
+            "event_type": "milestone",
+            "title": "1938–1970",
+            "description": "In 1938, during the Japanese era , Lee Byung-chul (1910–1987), a member of a large landowning family in Ginei moved to nearby Taikyu and founded Mitsuboshi Trading Company (株式会社三星商会 ( Kabushiki gaisha Mitsuboshi Shōkai ) ), or Samsung Sanghoe ( 주식회사 삼성상회 ). Samsung started out as a small trading company with forty employees located in Su-dong (now Ingyo-dong). It dealt in dried fish, locally-grown groceries and noodles. The company prospered and Lee moved its head office to Seoul in 1947. When the Korean War broke out, he was forced to leave Seoul. He started a sugar refinery in Pusan named Cheil Jedang . In 1954, Lee founded Cheil Mojik , a textiles company, and built the first plant in Chimsan-dong, Taegu . It was the largest woollen mill in the country at the time of construction."
+          },
+          {
+            "year": 1970,
+            "event_type": "milestone",
+            "title": "1970–1990",
+            "description": "In 1980, Samsung acquired the Kumi -based Hanguk Jeonja Tongsin and entered telecommunications hardware. Its early products were switchboards. The facility was developed into the telephone and fax manufacturing systems and became the center of Samsung's mobile phone manufacturing. They have produced over 800 million mobile phones to date. The company grouped them together under Samsung Electronics in the 1980s."
+          },
+          {
+            "year": 1990,
+            "event_type": "milestone",
+            "title": "1990–2000",
+            "description": "Since 1990, Samsung has increasingly globalised its activities and electronics; in particular, its mobile phones and semiconductors have become its most important source of income. It was in this period that Samsung started to rise as an international corporation in the 1990s. Samsung's construction branch was awarded contracts to build one of the two Petronas Towers in Malaysia, Taipei 101 in Taiwan and the Burj Khalifa in United Arab Emirates. In 1993, Lee Kun-hee sold off ten of Samsung Group's subsidiaries, downsized the company, and merged other operations to concentrate on three industries: electronics, engineering and chemicals. In 1996, the Samsung Group reacquired the Sungkyunkwan University foundation."
+          },
+          {
+            "year": 2000,
+            "event_type": "milestone",
+            "title": "2000–present",
+            "description": "In 2000, Samsung R&D opened a development center in Warsaw , Poland . Its work began with set-top-box technology before moving into digital TV and smartphones . The smartphone platform was developed with partners, officially launched with the original Samsung Solstice line of devices and other derivatives in 2008, which was later developed into Samsung Galaxy line of devices including Notes, Edge and other products."
+          }
+        ]
+      },
+      "brand_identity": {
+        "official_colors": [],
+        "slogans": [],
+        "official_websites": [
+          "https://www.samsung.com/"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q20716",
+        "wikipedia_title": "Samsung",
+        "mode": "discovery",
+        "brand_root": "/mnt/disk8t/Logo/data/brands/samsung",
+        "schema_dir": "/mnt/disk8t/Logo/data/brands/samsung/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo/data/brands/samsung/assets/support",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Samsung",
+        "selected_logo_history_url": "https://1000logos.net/samsung-logo/",
+        "logo_history_extraction_backend": "llm",
+        "search_queries": [
+          "Samsung company history founding headquarters",
+          "Samsung official company history about",
+          "Samsung logo history evolution branding",
+          "Samsung old new logo history"
+        ],
+        "candidate_results": [
+          {
+            "query": "seed:logo_history",
+            "url": "https://1000logos.net/samsung-logo/",
+            "title": "Samsung logo history",
+            "snippet": "Seed candidate from default logo history source.",
+            "score": 11.0
+          },
+          {
+            "query": "seed:wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Samsung",
+            "title": "Samsung - Wikipedia",
+            "snippet": "Seed candidate from configured or inferred Wikipedia page.",
+            "score": 8.0
+          },
+          {
+            "query": "seed:official",
+            "url": "https://www.samsung.com/",
+            "title": "Samsung official website",
+            "snippet": "Seed candidate from Wikidata official website.",
+            "score": 8.0
+          }
+        ],
+        "logo_history_image_urls": [
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-2.png",
+          "https://1000logos.net/wp-content/uploads/2019/08/Samsung-Logo-history.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1938.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1969.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1979.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1979_2.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1980.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1993.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung_Galaxy_Logo.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-emblem.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Font-Samsung-Logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-icon.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-icon-2.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-icon-3.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-icon-4.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Font.png",
+          "https://1000logos.net/wp-content/uploads/2017/06/gray-samsung-logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/06/samsung-tumb.jpg"
+        ],
+        "downloaded_asset_files": [
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1938_logo_1938/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1969_logo_1969/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1979_logo_1979/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1979_logo_1979/reference_02.png",
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1980_logo_1980/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1993_logo_1993/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/support/logo_history_overview_01.jpg"
+        ],
+        "support_files": [
+          "/mnt/disk8t/Logo/data/brands/samsung/assets/support/logo_history_overview_01.jpg"
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Samsung",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Samsung#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](https://en.wikipe",
+            "markdown_length": 267295,
+            "error": null
+          },
+          {
+            "url": "https://1000logos.net/samsung-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![](https://1000logos.net/samsung-logo/) ![](https://1000logos.net/samsung-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/samsung-logo/) ![](https://1000logos.net/samsung-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/samsung-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/samsung-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/samsung-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/samsung-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/samsung-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000logos.net/flag-quiz/)\n\n\n[ !",
+            "markdown_length": 21490,
+            "error": null
+          },
+          {
+            "url": "https://www.samsung.com/",
+            "success": false,
+            "title": null,
+            "markdown_preview": "",
+            "markdown_length": 0,
+            "error": ""
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Samsung",
+          "https://1000logos.net/samsung-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "samsung_1938_logo_1938",
+        "brand_id": "samsung",
+        "variant_name": "1938 Logo",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1938,
+          "end_year": 1968,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Cluttered, circular design with three stars, three stripes, and wheat plants.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Cluttered, circular design with three stars, three stripes, and wheat plants."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1938.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1938_logo_1938/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": "samsung_1969_logo_1969"
+        },
+        "review": {
+          "status": "llm_extracted",
+          "confidence": 0.68
+        }
+      },
+      {
+        "logo_variant_id": "samsung_1969_logo_1969",
+        "brand_id": "samsung",
+        "variant_name": "1969 Logo",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1969,
+          "end_year": 1978,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Abstract design with three stars and black text.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Abstract design with three stars and black text."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1969.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1969_logo_1969/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "samsung_1938_logo_1938",
+          "next_variant_id": "samsung_1979_logo_1979"
+        },
+        "review": {
+          "status": "llm_extracted",
+          "confidence": 0.68
+        }
+      },
+      {
+        "logo_variant_id": "samsung_1979_logo_1979",
+        "brand_id": "samsung",
+        "variant_name": "1979 Logo",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1979,
+          "end_year": 1979,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1979.png",
+            "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1979_2.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1979_logo_1979/reference_01.png",
+            "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1979_logo_1979/reference_02.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "samsung_1969_logo_1969",
+          "next_variant_id": "samsung_1980_logo_1980"
+        },
+        "review": {
+          "status": "llm_extracted",
+          "confidence": 0.68
+        }
+      },
+      {
+        "logo_variant_id": "samsung_1980_logo_1980",
+        "brand_id": "samsung",
+        "variant_name": "1980 Logo",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1980,
+          "end_year": 1992,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1980.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1980_logo_1980/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "samsung_1979_logo_1979",
+          "next_variant_id": "samsung_1993_logo_1993"
+        },
+        "review": {
+          "status": "llm_extracted",
+          "confidence": 0.68
+        }
+      },
+      {
+        "logo_variant_id": "samsung_1993_logo_1993",
+        "brand_id": "samsung",
+        "variant_name": "1993 Logo",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1993,
+          "end_year": 2004,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "blue"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Bold sans-serif text inside a blue ellipse with an 'A' without the horizontal bar.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Bold sans-serif text inside a blue ellipse with an 'A' without the horizontal bar."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2017/06/Samsung-Logo-1993.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/samsung/assets/logo_variants/samsung_1993_logo_1993/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "samsung_1980_logo_1980",
+          "next_variant_id": "samsung_2005_logo_2005"
+        },
+        "review": {
+          "status": "llm_extracted",
+          "confidence": 0.68
+        }
+      },
+      {
+        "logo_variant_id": "samsung_2005_logo_2005",
+        "brand_id": "samsung",
+        "variant_name": "2005 Logo",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2005,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design. Ellipse removed.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Both ellipse logo and non-ellipse logo are used today as primary and secondary logos respectively."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "samsung_1993_logo_1993",
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "llm_extracted",
+          "confidence": 0.68
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "samsung_1938_1970_1938",
+        "year": 1938,
+        "event_type": "milestone",
+        "title": "1938–1970",
+        "description": "In 1938, during the Japanese era , Lee Byung-chul (1910–1987), a member of a large landowning family in Ginei moved to nearby Taikyu and founded Mitsuboshi Trading Company (株式会社三星商会 ( Kabushiki gaisha Mitsuboshi Shōkai ) ), or Samsung Sanghoe ( 주식회사 삼성상회 ). Samsung started out as a small trading company with forty employees located in Su-dong (now Ingyo-dong). It dealt in dried fish, locally-grown groceries and noodles. The company prospered and Lee moved its head office to Seoul in 1947. When the Korean War broke out, he was forced to leave Seoul. He started a sugar refinery in Pusan named Cheil Jedang . In 1954, Lee founded Cheil Mojik , a textiles company, and built the first plant in Chimsan-dong, Taegu . It was the largest woollen mill in the country at the time of construction.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "samsung_1938_logo_1938_logo_change",
+        "year": 1938,
+        "event_type": "logo_change",
+        "title": "Logo update: 1938 Logo",
+        "description": "Cluttered, circular design with three stars, three stripes, and wheat plants.",
+        "related_logo_variant_id": "samsung_1938_logo_1938",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "samsung_1969_logo_1969_logo_change",
+        "year": 1969,
+        "event_type": "logo_change",
+        "title": "Logo update: 1969 Logo",
+        "description": "Abstract design with three stars and black text.",
+        "related_logo_variant_id": "samsung_1969_logo_1969",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "samsung_1970_1990_1970",
+        "year": 1970,
+        "event_type": "milestone",
+        "title": "1970–1990",
+        "description": "In 1980, Samsung acquired the Kumi -based Hanguk Jeonja Tongsin and entered telecommunications hardware. Its early products were switchboards. The facility was developed into the telephone and fax manufacturing systems and became the center of Samsung's mobile phone manufacturing. They have produced over 800 million mobile phones to date. The company grouped them together under Samsung Electronics in the 1980s.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "samsung_1979_logo_1979_logo_change",
+        "year": 1979,
+        "event_type": "logo_change",
+        "title": "Logo update: 1979 Logo",
+        "description": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design.",
+        "related_logo_variant_id": "samsung_1979_logo_1979",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "samsung_1980_logo_1980_logo_change",
+        "year": 1980,
+        "event_type": "logo_change",
+        "title": "Logo update: 1980 Logo",
+        "description": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design.",
+        "related_logo_variant_id": "samsung_1980_logo_1980",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "samsung_1990_2000_1990",
+        "year": 1990,
+        "event_type": "milestone",
+        "title": "1990–2000",
+        "description": "Since 1990, Samsung has increasingly globalised its activities and electronics; in particular, its mobile phones and semiconductors have become its most important source of income. It was in this period that Samsung started to rise as an international corporation in the 1990s. Samsung's construction branch was awarded contracts to build one of the two Petronas Towers in Malaysia, Taipei 101 in Taiwan and the Burj Khalifa in United Arab Emirates. In 1993, Lee Kun-hee sold off ten of Samsung Group's subsidiaries, downsized the company, and merged other operations to concentrate on three industries: electronics, engineering and chemicals. In 1996, the Samsung Group reacquired the Sungkyunkwan University foundation.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "samsung_1993_logo_1993_logo_change",
+        "year": 1993,
+        "event_type": "logo_change",
+        "title": "Logo update: 1993 Logo",
+        "description": "Bold sans-serif text inside a blue ellipse with an 'A' without the horizontal bar.",
+        "related_logo_variant_id": "samsung_1993_logo_1993",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "samsung_2000_present_2000",
+        "year": 2000,
+        "event_type": "milestone",
+        "title": "2000–present",
+        "description": "In 2000, Samsung R&D opened a development center in Warsaw , Poland . Its work began with set-top-box technology before moving into digital TV and smartphones . The smartphone platform was developed with partners, officially launched with the original Samsung Solstice line of devices and other derivatives in 2008, which was later developed into Samsung Galaxy line of devices including Notes, Edge and other products.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "samsung_2005_logo_2005_logo_change",
+        "year": 2005,
+        "event_type": "logo_change",
+        "title": "Logo update: 2005 Logo",
+        "description": "Stars and text in a sans-serif font, with the stars and text replacing the previous circular design. Ellipse removed.",
+        "related_logo_variant_id": "samsung_2005_logo_2005",
+        "source_refs": [
+          "logo_history"
+        ]
+      }
+    ],
+    "product_lines": [],
+    "matched": true
+  }
+]

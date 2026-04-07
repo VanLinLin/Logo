@@ -1,0 +1,524 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-03T14:42:53.778366+00:00",
+    "mode": "strict",
+    "query": "Apple",
+    "brand_entity": {
+      "brand_id": "apple",
+      "canonical_name": "Apple Inc.",
+      "display_name": "Apple",
+      "aliases": [],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1976,
+        "date": null,
+        "location_text": null,
+        "location_country": "United States",
+        "founders": [
+          "Steve Jobs",
+          "Steve Wozniak",
+          "Ronald Wayne"
+        ]
+      },
+      "headquarters": {
+        "location_text": "Cupertino",
+        "country": "United States"
+      },
+      "ownership": {
+        "parent_company": null,
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [
+          "information technology industry",
+          "consumer electronics industry",
+          "digital distribution",
+          "mobile phone industry",
+          "software industry",
+          "software development",
+          "electronics industry"
+        ],
+        "product_categories": [
+          "Mac",
+          "iPhone",
+          "iPad",
+          "Other products",
+          "Services"
+        ],
+        "target_markets": [],
+        "main_products_or_services": [
+          "Mac",
+          "iPhone",
+          "iPad",
+          "Other products",
+          "Services"
+        ]
+      },
+      "history": {
+        "brand_summary": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California , in Silicon Valley , best known for its consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs , Steve Wozniak and Ronald Wayne , the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. It was renamed to its current name in 2007 as the company had expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies. The company was founded in 1976 to market Wozniak's Apple I personal computer. Its successor, the Apple II , also designed by Wozniak, became one of the first successful mass-produced microcomputers . Apple introduced the Lisa in 1983 and the Macintosh in 1984 as some of the first computers to use a graphical user interface and a mouse . By 1985, internal conflicts led to Jobs leaving the company to form NeXT and Wozniak withdrawing to other ventures; John Sculley served as CEO for over a decade. In the 1990s, Apple lost considerable market share in the PC industry to the lower-priced Wintel duopoly of Intel -powered PC clones running Microsoft Windows , and neared bankruptcy by 1997. To overhaul its market strategy, Apple acquired NeXT, bringing Jobs back to the company. Under his leadership, Apple returned to profitability by introducing the iMac , iPod , iPhone , and iPad devices; creating the iTunes Store ; launching the \" Think different \" advertising campaign; and opening the Apple Store retail chain. Jobs resigned in 2011 for health reasons, and died two months later; he was succeeded as CEO by Tim Cook .",
+        "growth_story_summary": "Apple Computer Company was founded on April 1, 1976, by Steve Jobs , Steve Wozniak , and Ronald Wayne as a partnership . The company's first product was the Apple I , a computer designed and hand-built entirely by Wozniak. To finance its creation, Jobs sold his Volkswagen Bus , and Wozniak sold his HP-65 calculator. Neither received the full selling price, but together they earned $1,300 (equivalent to $7,400 in 2025). Wozniak debuted the first prototype Apple I at the Homebrew Computer Club in July 1976. The Apple I was sold as a motherboard with CPU , RAM , and basic textual-video chips—a base kit concept which was not yet marketed as a complete personal computer. It was priced soon after debut for $666.66 (equivalent to $3,800 in 2025). Wozniak later said he was unaware of the coincidental mark of the beast in the number 666, and that he came up with the price because he liked \"repeating digits\". In November and December 1979, Steve Jobs and Apple employees, including Jef Raskin , visited Xerox PARC , where they observed the Xerox Alto , featuring a graphical user interface (GUI) and a mouse . Jobs had negotiated with Xerox in advance to gain access to PARC's technology, in exchange for the right to purchase $1 million worth of Apple's pre-IPO shares. This visit influenced Jobs to implement a GUI in Apple's products starting with the Apple Lisa in 1983, though he was forced out of the Lisa project during the early development. Despite being pioneering as a mass-marketed GUI computer, the Lisa suffered from high costs and limited software options, leading to commercial failure. The company pivoted its strategy and, in October 1990, introduced three lower-cost models: the Macintosh Classic , the Macintosh LC , and the Macintosh IIsi , all of which generated significant sales due to pent-up demand. In 1991, Apple introduced the PowerBook , a commercially successful laptop whose clamshell design influenced later notebook computers. The same year, Apple introduced System 7 , a major upgrade to the Macintosh operating system, adding color to the interface and introducing new networking capabilities. The NeXT acquisition was finalized on February 9, 1997, and the board brought Jobs back to Apple as an advisor. On July 9, 1997, Jobs staged a boardroom coup, which resulted in Amelio's resignation after overseeing a three-year record-low stock price and crippling financial losses. The board named Jobs as interim CEO and he immediately reviewed the product lineup. Jobs canceled 70% of models, ending 3,000 jobs and paring to the core of its computer offerings.",
+        "key_milestones": [
+          {
+            "year": 1976,
+            "event_type": "founding",
+            "title": "1976–1980: Founding and incorporation",
+            "description": "Apple Computer Company was founded on April 1, 1976, by Steve Jobs , Steve Wozniak , and Ronald Wayne as a partnership . The company's first product was the Apple I , a computer designed and hand-built entirely by Wozniak. To finance its creation, Jobs sold his Volkswagen Bus , and Wozniak sold his HP-65 calculator. Neither received the full selling price, but together they earned $1,300 (equivalent to $7,400 in 2025). Wozniak debuted the first prototype Apple I at the Homebrew Computer Club in July 1976. The Apple I was sold as a motherboard with CPU , RAM , and basic textual-video chips—a base kit concept which was not yet marketed as a complete personal computer. It was priced soon after debut for $666.66 (equivalent to $3,800 in 2025). Wozniak later said he was unaware of the coincidental mark of the beast in the number 666, and that he came up with the price because he liked \"repeating digits\"."
+          },
+          {
+            "year": 1980,
+            "event_type": "growth",
+            "title": "1980–1990: Success with Macintosh",
+            "description": "In November and December 1979, Steve Jobs and Apple employees, including Jef Raskin , visited Xerox PARC , where they observed the Xerox Alto , featuring a graphical user interface (GUI) and a mouse . Jobs had negotiated with Xerox in advance to gain access to PARC's technology, in exchange for the right to purchase $1 million worth of Apple's pre-IPO shares. This visit influenced Jobs to implement a GUI in Apple's products starting with the Apple Lisa in 1983, though he was forced out of the Lisa project during the early development. Despite being pioneering as a mass-marketed GUI computer, the Lisa suffered from high costs and limited software options, leading to commercial failure."
+          },
+          {
+            "year": 1990,
+            "event_type": "restructuring",
+            "title": "1990–1997: Decline and restructuring",
+            "description": "The company pivoted its strategy and, in October 1990, introduced three lower-cost models: the Macintosh Classic , the Macintosh LC , and the Macintosh IIsi , all of which generated significant sales due to pent-up demand. In 1991, Apple introduced the PowerBook , a commercially successful laptop whose clamshell design influenced later notebook computers. The same year, Apple introduced System 7 , a major upgrade to the Macintosh operating system, adding color to the interface and introducing new networking capabilities."
+          },
+          {
+            "year": 1997,
+            "event_type": "turnaround",
+            "title": "1997–2007: Return to profitability",
+            "description": "The NeXT acquisition was finalized on February 9, 1997, and the board brought Jobs back to Apple as an advisor. On July 9, 1997, Jobs staged a boardroom coup, which resulted in Amelio's resignation after overseeing a three-year record-low stock price and crippling financial losses. The board named Jobs as interim CEO and he immediately reviewed the product lineup. Jobs canceled 70% of models, ending 3,000 jobs and paring to the core of its computer offerings."
+          },
+          {
+            "year": 2007,
+            "event_type": "growth",
+            "title": "2007–2011: Success with mobile devices",
+            "description": "During his keynote speech at the Macworld Expo on January 9, 2007, Jobs announced the renaming of Apple Computer, Inc. to Apple Inc., because the company had broadened its focus from computers to consumer electronics. This event also saw the announcement of the iPhone and the Apple TV . The company sold 270,000 first-generation iPhones during the first 30 hours of sales, and some industry commentators described the device as \"a game changer for the industry\"."
+          },
+          {
+            "year": 2011,
+            "event_type": "growth",
+            "title": "2011–2020: Post-Jobs era, new devices",
+            "description": "On October 5, 2011, Steve Jobs died, marking the end of an era for Apple. The next major product announcement by Apple was on January 19, 2012, when Apple's Phil Schiller introduced iBooks Textbooks for iOS and iBooks Author for Mac OS X in New York City. Jobs stated in the biography Steve Jobs that he wanted to reinvent the textbook industry and education."
+          },
+          {
+            "year": 2020,
+            "event_type": "transition",
+            "title": "2020–2024: Transition from Intel CPUs, legal compliance and settlements",
+            "description": "During its annual WWDC keynote speech on June 22, 2020, Apple announced it would move away from Intel processors, and the Mac would transition to processors developed in-house . The announcement was expected by industry analysts, and it has been noted that Macs featuring Apple's processors would allow for big increases in performance over current Intel-based models. On November 10, 2020, the MacBook Air, MacBook Pro, and the Mac Mini became the first Macs powered by an Apple-designed processor, the Apple M1 ."
+          },
+          {
+            "year": 2025,
+            "event_type": "milestone",
+            "title": "2025–present: Domestic investment, integrating AI capabilities into products and challenges",
+            "description": "In 2025, Apple undertook its largest investment initiative to date, announcing a commitment to spend over $500 billion in the United States over the following four years. This extensive strategy includes the opening of a new manufacturing facility in Houston to produce servers supporting Apple Intelligence, expansion of research and development in fields like silicon engineering and AI, and the establishment of a new advanced manufacturing academy in Detroit. The company also pledged to double its US Advanced Manufacturing Fund and increase collaboration with American suppliers, aiming to create tens of thousands of jobs related to R&D, AI, and manufacturing technologies."
+          }
+        ]
+      },
+      "brand_identity": {
+        "official_colors": [
+          "black",
+          "white"
+        ],
+        "slogans": [],
+        "official_websites": [
+          "https://apple.com"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q312",
+        "wikipedia_title": "Apple_Inc.",
+        "mode": "strict",
+        "brand_root": "/mnt/disk8t/Logo/data/brands/apple",
+        "schema_dir": "/mnt/disk8t/Logo/data/brands/apple/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo/data/brands/apple/assets/support",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "selected_logo_history_url": "https://1000logos.net/apple-logo/",
+        "search_queries": [],
+        "candidate_results": [],
+        "logo_history_image_urls": [
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo-history.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo-1976.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo-1977.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/02/Apple-Logo.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-icon-1.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-icon-2.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-icon-3.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-icon-4.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-icon-5.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple_logo_grey.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Aqua-themed-apple-logo.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/colors-Apple-Logo.png",
+          "https://1000logos.net/wp-content/uploads/2016/10/Apple-Font.png",
+          "https://1000logos.net/wp-content/uploads/2019/06/Apple-Logo.jpg"
+        ],
+        "downloaded_asset_files": [
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_newton_illustration_1976/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_02.png",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_01.png",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_02.jpg",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_03.png",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_04.png",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_05.png",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_06.jpg",
+          "/mnt/disk8t/Logo/data/brands/apple/assets/support/logo_history_overview_01.png"
+        ],
+        "support_files": [
+          "/mnt/disk8t/Logo/data/brands/apple/assets/support/logo_history_overview_01.png"
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Apple_Inc.#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](https://en.wik",
+            "markdown_length": 677659,
+            "error": null
+          },
+          {
+            "url": "https://1000logos.net/apple-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![](https://1000logos.net/apple-logo/) ![](https://1000logos.net/apple-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/apple-logo/) ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/apple-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/apple-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/apple-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000logos.net/flag-quiz/)\n\n\n[ ![](https://1000log",
+            "markdown_length": 18704,
+            "error": null
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Apple_Inc.",
+          "https://1000logos.net/apple-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "apple_newton_illustration_1976",
+        "brand_id": "apple",
+        "variant_name": "Newton illustration",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1976,
+          "end_year": 1977,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "illustration",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": [
+            "apple"
+          ]
+        },
+        "semantics": {
+          "description": "Though even such company as Apple started with the trial version of the logo, which was placed on their first computer. It was a classic and elegant badge surrounded by a smooth ribbon, where the “Apple Computer Co” lettering was placed. The inscription was executed in a bold serif typeface, which made its capital letters solid yet sophisticated. The badge itself depicted a very detailed image of Isaak Newton sitting under the apple tree with a book in his hands.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Though even such company as Apple started with the trial version of the logo, which was placed on their first computer."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo-1976.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_newton_illustration_1976/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": "apple_rainbow_bitten_apple_1977"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "apple_rainbow_bitten_apple_1977",
+        "brand_id": "apple",
+        "variant_name": "Rainbow bitten apple",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1977,
+          "end_year": 1998,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "blue",
+            "purple"
+          ],
+          "shape_keywords": [
+            "apple"
+          ]
+        },
+        "semantics": {
+          "description": "The iconic bitten Apple logo was designed by Rob Janoff in 1977. It was a clean and perfectly balanced image, with a horizontal rainbow pattern. The representation of knowledge, diversity, creativity, and inspiration, this logo remained untouched until now and is truly one of the most recognizable visual identities in history. The color palette of the Apple icon stayed rainbow until 1998.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The iconic bitten Apple logo was designed by Rob Janoff in 1977."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo-1977.png",
+            "https://1000logos.net/wp-content/uploads/2016/10/colors-Apple-Logo.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_01.png",
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_rainbow_bitten_apple_1977/reference_02.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "apple_newton_illustration_1976",
+          "next_variant_id": "apple_monochrome_bitten_apple_1998"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "apple_monochrome_bitten_apple_1998",
+        "brand_id": "apple",
+        "variant_name": "Monochrome bitten apple",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1998,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": true,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": [
+            "apple"
+          ]
+        },
+        "semantics": {
+          "description": "The Apple logo was renewed in 1998, and this is when the rainbow version was replaced by its monochrome twin. The black bitten Apple was used by the brand for several years but became official only after the release of iMac. Today the black icon on a white background is a symbol of style and technologies, a synonym for quality and excellence.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The Apple logo was renewed in 1998, and this is when the rainbow version was replaced by its monochrome twin."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo.png",
+            "https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo.jpg",
+            "https://1000logos.net/wp-content/uploads/2017/02/Apple-Logo.png",
+            "https://1000logos.net/wp-content/uploads/2016/10/Apple_logo_grey.png",
+            "https://1000logos.net/wp-content/uploads/2016/10/Aqua-themed-apple-logo.png",
+            "https://1000logos.net/wp-content/uploads/2019/06/Apple-Logo.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_01.png",
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_02.jpg",
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_03.png",
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_04.png",
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_05.png",
+            "/mnt/disk8t/Logo/data/brands/apple/assets/logo_variants/apple_monochrome_bitten_apple_1998/reference_06.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "apple_rainbow_bitten_apple_1977",
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "apple_1976_1980_founding_and_incorporation_1976",
+        "year": 1976,
+        "event_type": "founding",
+        "title": "1976–1980: Founding and incorporation",
+        "description": "Apple Computer Company was founded on April 1, 1976, by Steve Jobs , Steve Wozniak , and Ronald Wayne as a partnership . The company's first product was the Apple I , a computer designed and hand-built entirely by Wozniak. To finance its creation, Jobs sold his Volkswagen Bus , and Wozniak sold his HP-65 calculator. Neither received the full selling price, but together they earned $1,300 (equivalent to $7,400 in 2025). Wozniak debuted the first prototype Apple I at the Homebrew Computer Club in July 1976. The Apple I was sold as a motherboard with CPU , RAM , and basic textual-video chips—a base kit concept which was not yet marketed as a complete personal computer. It was priced soon after debut for $666.66 (equivalent to $3,800 in 2025). Wozniak later said he was unaware of the coincidental mark of the beast in the number 666, and that he came up with the price because he liked \"repeating digits\".",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "apple_newton_illustration_1976_logo_change",
+        "year": 1976,
+        "event_type": "logo_change",
+        "title": "Logo update: Newton illustration",
+        "description": "Though even such company as Apple started with the trial version of the logo, which was placed on their first computer. It was a classic and elegant badge surrounded by a smooth ribbon, where the “Apple Computer Co” lettering was placed. The inscription was executed in a bold serif typeface, which made its capital letters solid yet sophisticated. The badge itself depicted a very detailed image of Isaak Newton sitting under the apple tree with a book in his hands.",
+        "related_logo_variant_id": "apple_newton_illustration_1976",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "apple_rainbow_bitten_apple_1977_logo_change",
+        "year": 1977,
+        "event_type": "logo_change",
+        "title": "Logo update: Rainbow bitten apple",
+        "description": "The iconic bitten Apple logo was designed by Rob Janoff in 1977. It was a clean and perfectly balanced image, with a horizontal rainbow pattern. The representation of knowledge, diversity, creativity, and inspiration, this logo remained untouched until now and is truly one of the most recognizable visual identities in history. The color palette of the Apple icon stayed rainbow until 1998.",
+        "related_logo_variant_id": "apple_rainbow_bitten_apple_1977",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "apple_1980_1990_success_with_macintosh_1980",
+        "year": 1980,
+        "event_type": "growth",
+        "title": "1980–1990: Success with Macintosh",
+        "description": "In November and December 1979, Steve Jobs and Apple employees, including Jef Raskin , visited Xerox PARC , where they observed the Xerox Alto , featuring a graphical user interface (GUI) and a mouse . Jobs had negotiated with Xerox in advance to gain access to PARC's technology, in exchange for the right to purchase $1 million worth of Apple's pre-IPO shares. This visit influenced Jobs to implement a GUI in Apple's products starting with the Apple Lisa in 1983, though he was forced out of the Lisa project during the early development. Despite being pioneering as a mass-marketed GUI computer, the Lisa suffered from high costs and limited software options, leading to commercial failure.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "apple_1990_1997_decline_and_restructuring_1990",
+        "year": 1990,
+        "event_type": "restructuring",
+        "title": "1990–1997: Decline and restructuring",
+        "description": "The company pivoted its strategy and, in October 1990, introduced three lower-cost models: the Macintosh Classic , the Macintosh LC , and the Macintosh IIsi , all of which generated significant sales due to pent-up demand. In 1991, Apple introduced the PowerBook , a commercially successful laptop whose clamshell design influenced later notebook computers. The same year, Apple introduced System 7 , a major upgrade to the Macintosh operating system, adding color to the interface and introducing new networking capabilities.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "apple_1997_2007_return_to_profitability_1997",
+        "year": 1997,
+        "event_type": "turnaround",
+        "title": "1997–2007: Return to profitability",
+        "description": "The NeXT acquisition was finalized on February 9, 1997, and the board brought Jobs back to Apple as an advisor. On July 9, 1997, Jobs staged a boardroom coup, which resulted in Amelio's resignation after overseeing a three-year record-low stock price and crippling financial losses. The board named Jobs as interim CEO and he immediately reviewed the product lineup. Jobs canceled 70% of models, ending 3,000 jobs and paring to the core of its computer offerings.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "apple_monochrome_bitten_apple_1998_logo_change",
+        "year": 1998,
+        "event_type": "logo_change",
+        "title": "Logo update: Monochrome bitten apple",
+        "description": "The Apple logo was renewed in 1998, and this is when the rainbow version was replaced by its monochrome twin. The black bitten Apple was used by the brand for several years but became official only after the release of iMac. Today the black icon on a white background is a symbol of style and technologies, a synonym for quality and excellence.",
+        "related_logo_variant_id": "apple_monochrome_bitten_apple_1998",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "apple_2007_2011_success_with_mobile_devices_2007",
+        "year": 2007,
+        "event_type": "growth",
+        "title": "2007–2011: Success with mobile devices",
+        "description": "During his keynote speech at the Macworld Expo on January 9, 2007, Jobs announced the renaming of Apple Computer, Inc. to Apple Inc., because the company had broadened its focus from computers to consumer electronics. This event also saw the announcement of the iPhone and the Apple TV . The company sold 270,000 first-generation iPhones during the first 30 hours of sales, and some industry commentators described the device as \"a game changer for the industry\".",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "apple_2011_2020_post_jobs_era_new_devices_2011",
+        "year": 2011,
+        "event_type": "growth",
+        "title": "2011–2020: Post-Jobs era, new devices",
+        "description": "On October 5, 2011, Steve Jobs died, marking the end of an era for Apple. The next major product announcement by Apple was on January 19, 2012, when Apple's Phil Schiller introduced iBooks Textbooks for iOS and iBooks Author for Mac OS X in New York City. Jobs stated in the biography Steve Jobs that he wanted to reinvent the textbook industry and education.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "apple_2020_2024_transition_from_intel_cpus_legal_compliance_and_settlements_2020",
+        "year": 2020,
+        "event_type": "transition",
+        "title": "2020–2024: Transition from Intel CPUs, legal compliance and settlements",
+        "description": "During its annual WWDC keynote speech on June 22, 2020, Apple announced it would move away from Intel processors, and the Mac would transition to processors developed in-house . The announcement was expected by industry analysts, and it has been noted that Macs featuring Apple's processors would allow for big increases in performance over current Intel-based models. On November 10, 2020, the MacBook Air, MacBook Pro, and the Mac Mini became the first Macs powered by an Apple-designed processor, the Apple M1 .",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "apple_2025_present_domestic_investment_integrating_ai_capabilities_into_products_and_challenges_2025",
+        "year": 2025,
+        "event_type": "milestone",
+        "title": "2025–present: Domestic investment, integrating AI capabilities into products and challenges",
+        "description": "In 2025, Apple undertook its largest investment initiative to date, announcing a commitment to spend over $500 billion in the United States over the following four years. This extensive strategy includes the opening of a new manufacturing facility in Houston to produce servers supporting Apple Intelligence, expansion of research and development in fields like silicon engineering and AI, and the establishment of a new advanced manufacturing academy in Detroit. The company also pledged to double its US Advanced Manufacturing Fund and increase collaboration with American suppliers, aiming to create tens of thousands of jobs related to R&D, AI, and manufacturing technologies.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      }
+    ],
+    "product_lines": [
+      {
+        "line_name": "Mac",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "iPhone",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "iPad",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "Other products",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "Services",
+        "category": "services",
+        "line_start_year": null,
+        "sub_brands": []
+      }
+    ],
+    "matched": true
+  }
+]
