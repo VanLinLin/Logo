@@ -1,0 +1,1839 @@
+{
+  "brand_id": "umbro",
+  "display_name": "Umbro",
+  "status": "ok",
+  "matched_v1": true,
+  "selected_sources": [
+    {
+      "role": "official_about",
+      "url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "title": "Out of Line: AW25 Boot Pack We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself.\n\nThe AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beginning. It pays tribute to those who play against the tide – the creators, the culture shapers, the individuals who don't wait for permission.",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 16.9,
+      "selection_reason": "role:official_about, type:official, hit:brand, hit:mission",
+      "query": "generated:official_site_navigation"
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.umbro.com/",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Umbro",
+      "title": "Umbro",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:Umbro"
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/umbro-logo/",
+      "title": "Umbro logo history",
+      "source_type": "logo_history",
+      "trust_policy": "allow",
+      "score": 13.9,
+      "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+      "query": "generated:logo_history_alias"
+    }
+  ],
+  "source_packets": [
+    {
+      "role": "official_about",
+      "url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "title": "Out of Line: AW25 Boot Pack - Umbro",
+      "source_type": "official",
+      "score": 16.9,
+      "headings": [
+        "Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp",
+        "Recommended For You",
+        "Campaigns",
+        "Stay Connected",
+        "Explore Umbro"
+      ],
+      "summary": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself. The AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beginning. It pays tribute to those who play against the tide – the creators, the culture shapers, the individuals who don't wait for permission. Introducing the Velocita Decima, celebrating a decade since the launch of the original Velocita – a shoe built for fast runs in any direction. The Decima is lightweight, responsive, and uncompromising. Designed to fit perfectly and feel like nothing more than a second skin, players can focus on the only thing that matters: their game.",
+      "timeline_candidates": [
+        {
+          "year": 2025,
+          "title": "Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp",
+          "description": "Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+          "source_kind": "source_packet",
+          "sort_key": 202500
+        },
+        {
+          "year": 2025,
+          "title": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – unc",
+          "description": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself.",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+          "source_kind": "source_packet",
+          "sort_key": 202507
+        }
+      ]
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.umbro.com/",
+      "title": "Umbro",
+      "source_type": "official",
+      "score": 15.7,
+      "headings": [
+        "SS26 Home Collection",
+        "Stories",
+        "The Léopards are 90+ Minutes from History",
+        "Tocco VI Pro",
+        "The Thread That Binds SS26 17-3 Collection"
+      ],
+      "summary": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, movement and grit. Our latest campaign looks beyond boarders to celebrate that global Irish spirit through three different trailblazers. From Venice Beach to Icelandic volcanoes, from inner-city studios to international stages, the Thread That Binds celebrates Irishness as a living, travelling, ever-evolving force with a new edition of our 17-3 collection.",
+      "timeline_candidates": [
+        {
+          "year": 2000,
+          "title": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pullin",
+          "description": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com/",
+          "source_kind": "source_packet",
+          "sort_key": 200014
+        }
+      ]
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Umbro",
+      "title": "Umbro - Wikipedia",
+      "source_type": "wikipedia",
+      "score": 14.2,
+      "headings": [
+        "Contents",
+        "Umbro",
+        "History",
+        "Beginning and expansion",
+        "Nike agreement"
+      ],
+      "summary": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ] The business was started by brothers Harold and Wallace Humphreys. The name is a portmanteau of um , from Humphreys, and bro from brothers. [ 2 ] Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .",
+      "timeline_candidates": [
+        {
+          "year": 1924,
+          "title": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . The",
+          "description": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ]",
+          "event_type": "logo_change",
+          "source_url": "https://en.wikipedia.org/wiki/Umbro",
+          "source_kind": "source_packet",
+          "sort_key": 192409
+        },
+        {
+          "year": 1924,
+          "title": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, onc",
+          "description": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. [ 2 ] Umbro's kit debut was in the 1934 FA Cup final,",
+          "event_type": "brand_milestone",
+          "source_url": "https://en.wikipedia.org/wiki/Umbro",
+          "source_kind": "source_packet",
+          "sort_key": 192412
+        },
+        {
+          "year": 1952,
+          "title": "In 1952, the British team at the Summer Olympics wore Umbro kits, tailored for the needs of their individual sports. Umb",
+          "description": "In 1952, the British team at the Summer Olympics wore Umbro kits, tailored for the needs of their individual sports. Umbro would supply kits for the British Olympics team for the next 20 years. [ citation needed ]",
+          "event_type": "historical_note",
+          "source_url": "https://en.wikipedia.org/wiki/Umbro",
+          "source_kind": "source_packet",
+          "sort_key": 195213
+        }
+      ]
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/umbro-logo/",
+      "title": "Umbro Logo and symbol, meaning, history, PNG, brand",
+      "source_type": "logo_history",
+      "score": 13.9,
+      "headings": [
+        "Umbro Logo",
+        "Meaning and history",
+        "1924 – 1930",
+        "1930 – 1960",
+        "1960 – 1974"
+      ],
+      "summary": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them. In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes. And it became the perfect advertisement for the sports brand, which today is known all over the world first of all by its soccer uniforms. What is Umbro? Umbro is the name of a British brand of sportswear and accessories, which was established in the middle of the 1920s. The company, which today is owned by the European Iconi",
+      "timeline_candidates": [
+        {
+          "year": 1920,
+          "title": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 year",
+          "description": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engin",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/umbro-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 192010
+        },
+        {
+          "year": 1920,
+          "title": "Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding bro",
+          "description": "Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them.",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/umbro-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 192011
+        },
+        {
+          "year": 1924,
+          "title": "1924 – 1930",
+          "description": "1924 – 1930",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/umbro-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 192402
+        }
+      ]
+    },
+    {
+      "role": "official_home",
+      "url": "http://www.umbro.com.cn/",
+      "title": "umbro茵宝",
+      "source_type": "official",
+      "score": 0.0,
+      "headings": [],
+      "summary": "umbro茵宝 official page.",
+      "timeline_candidates": []
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.umbro.com.au/",
+      "title": "Umbro Australia | Football Kits, Streetwear & Heritage Style",
+      "source_type": "official",
+      "score": 0.0,
+      "headings": [
+        "50% off Juniors sports",
+        "Classics",
+        "COLLECTIONS",
+        "FOOTBALL BOOTS",
+        "HOME GAMES"
+      ],
+      "summary": "Your shopping cart is empty, click below to continue shopping.",
+      "timeline_candidates": []
+    },
+    {
+      "role": null,
+      "url": "https://www.umbro.com",
+      "title": "Umbro",
+      "source_type": "official",
+      "score": null,
+      "headings": [
+        "SS26 Home Collection",
+        "Stories",
+        "The Léopards are 90+ Minutes from History",
+        "Tocco VI Pro",
+        "The Thread That Binds SS26 17-3 Collection"
+      ],
+      "summary": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, movement and grit. Our latest campaign looks beyond boarders to celebrate that global Irish spirit through three different trailblazers. From Venice Beach to Icelandic volcanoes, from inner-city studios to international stages, the Thread That Binds celebrates Irishness as a living, travelling, ever-evolving force with a new edition of our 17-3 collection.",
+      "timeline_candidates": [
+        {
+          "year": 2000,
+          "title": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pullin",
+          "description": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com",
+          "source_kind": "official_crawl",
+          "sort_key": 200012
+        }
+      ]
+    },
+    {
+      "role": null,
+      "url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "title": "D.R. Congo jersey umbro",
+      "source_type": "official",
+      "score": null,
+      "headings": [
+        "The Léopards are 90+ Minutes from History 20 March 2026",
+        "Recommended For You",
+        "Team Kits",
+        "Stay Connected",
+        "Explore Umbro"
+      ],
+      "summary": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. Some shirts you wear, some shirts etch themselves into a nation’s memory. The DR Congo 25-26 kit is the armour for a team that had to get past some of the biggest names on the continent to reach this point. Now? They're exactly 90 minutes away from football’s world stage. After 52 years of waiting, the Leopards have the chance to qualify again for the biggest football show in the world.",
+      "timeline_candidates": [
+        {
+          "year": 2026,
+          "title": "The Léopards are 90+ Minutes from History 20 March 2026",
+          "description": "The Léopards are 90+ Minutes from History 20 March 2026",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+          "source_kind": "official_crawl",
+          "sort_key": 202600
+        }
+      ]
+    },
+    {
+      "role": null,
+      "url": "https://www.umbro.com/en/our-story",
+      "title": "Our Story",
+      "source_type": "official",
+      "score": null,
+      "headings": [
+        "Take A Look",
+        "Umbro's Origin",
+        "\"The most memorable games, all with one thing in common: they wore Umbro.\"",
+        "The full story from the beginning",
+        "1924"
+      ],
+      "summary": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else. National teams to five aside, Sunday League trophies to the treble, the bottom to the top of the table, tackles to tiki-taka, the tunnel to terrace songs, the Speciali to the sublime, early starts to after extra time, the pies, the tries, the dives, the high fives, the agony of hitting the bar to checking VAR (ok, maybe not that far). Whether it’s football, futsal or rugby, come rain or shine, relegation or promotion, you’ll find the double diamond.",
+      "timeline_candidates": [
+        {
+          "year": 1924,
+          "title": "1924",
+          "description": "1924",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com/en/our-story",
+          "source_kind": "official_crawl",
+          "sort_key": 192404
+        },
+        {
+          "year": 1924,
+          "title": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else.",
+          "description": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else.",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com/en/our-story",
+          "source_kind": "official_crawl",
+          "sort_key": 192408
+        },
+        {
+          "year": 1930,
+          "title": "1930",
+          "description": "1930",
+          "event_type": "historical_note",
+          "source_url": "https://www.umbro.com/en/our-story",
+          "source_kind": "official_crawl",
+          "sort_key": 193005
+        }
+      ]
+    }
+  ],
+  "timeline_candidates": [
+    {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_1930_1960_1930_logo_change",
+      "year": 1930,
+      "event_type": "logo_change",
+      "title": "Logo update: 1930 – 1960",
+      "description": "The filling of the rhombus is now black, while the writing is white. It now features a custom sans serif type. The size of the letters is adjusted to better fill the rhombus.",
+      "related_logo_variant_id": "umbro_1930_1960_1930",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_1960_1974_1960_logo_change",
+      "year": 1960,
+      "event_type": "logo_change",
+      "title": "Logo update: 1960 – 1974",
+      "description": "The diamond is still black, and the shape of the letters looks the same as in the previous design. The glyphs have grown smaller, though.",
+      "related_logo_variant_id": "umbro_1960_1974_1960",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_1974_2002_1974_logo_change",
+      "year": 1974,
+      "event_type": "logo_change",
+      "title": "Logo update: 1974 – 2002",
+      "description": "This is the year when the now-iconic “double-diamond” logo was born. Here, there are two white rhombuses with bold black trim. The rhombuses are placed one inside the other.",
+      "related_logo_variant_id": "umbro_1974_2002_1974",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_1980_1996_1980_logo_change",
+      "year": 1980,
+      "event_type": "logo_change",
+      "title": "Logo update: 1980 – 1996",
+      "description": "The word “Umbro” in bold lowercase letters has been added below the double diamond. The glyphs stand pretty close to one another, which slightly damages the legibility.",
+      "related_logo_variant_id": "umbro_1980_1996_1980",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_1990_2002_1990_logo_change",
+      "year": 1990,
+      "event_type": "logo_change",
+      "title": "Logo update: 1990 – 2002",
+      "description": "The lettering has been capitalized and has grown wider. The space between the characters is now more generous, which makes the logo better legible even at smaller sizes.",
+      "related_logo_variant_id": "umbro_1990_2002_1990",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_2000_2012_2000_logo_change",
+      "year": 2000,
+      "event_type": "logo_change",
+      "title": "Logo update: 2000 – 2012",
+      "description": "The logo has grown flatter. Also, the letters have grown lighter. As a result, the company name has become hardly legible. The double diamond is still recognizable, though.",
+      "related_logo_variant_id": "umbro_2000_2012_2000",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_2008_2024_2008_logo_change",
+      "year": 2008,
+      "event_type": "logo_change",
+      "title": "Logo update: 2008 – 2024",
+      "description": "Experiments on the logo go on. This time, the design forces behind the brand decided to return the rhombus shape its original proportions. However, to retain the overall height of the logo, they got rid of the company name altogether.",
+      "related_logo_variant_id": "umbro_2008_2024_2008",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_2013_2024_2013_logo_change",
+      "year": 2013,
+      "event_type": "logo_change",
+      "title": "Logo update: 2013 – 2024",
+      "description": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo. So, Umbro eventually decided to return the company name. They placed it below the design and chose a lowercase type. The shape of the glyphs reminds that of the 1980 wordmark but is not as bold as in the old version.",
+      "related_logo_variant_id": "umbro_2013_2024_2013",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "umbro_2024_today_2024_logo_change",
+      "year": 2024,
+      "event_type": "logo_change",
+      "title": "Logo update: 2024 – Today",
+      "description": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red. This addition of color captures attention and may represent passion, energy, and vitality—qualities closely associated with sports and athleticism. The red center also provides a focal point, drawing the eye directly to the heart of the logo. The use of red against the stark contrast of the black and white outer diamonds makes the logo pop, which is effective for branding on sports apparel and equipment where visibility is key. The word “umbro” remains consistent in style with the previously logo, maintaining brand recognition.",
+      "related_logo_variant_id": "umbro_2024_today_2024",
+      "source_refs": [
+        "logo_history"
+      ]
+    }
+  ],
+  "narrative_preview": {
+    "origin_story_summary": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+    "founding_purpose_summary": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ] On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ] In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012.",
+    "mission_or_positioning_summary": "British sportswear company"
+  },
+  "missing_fields": [],
+  "review_flags": [],
+  "recommended_manual_actions": [
+    "人工快速抽查 selected sources 與 narrative 是否符合品牌本體。"
+  ],
+  "review": {
+    "status": "light_review",
+    "confidence": 0.7
+  },
+  "verified_facts": [
+    {
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "value": "https://www.umbro.com/",
+      "normalized_value": "https://www.umbro.com",
+      "claim_type": "identity",
+      "source_url": "https://www.umbro.com/",
+      "source_type": "official",
+      "source_tier": "official",
+      "confidence": 0.8,
+      "evidence_text": "https://www.umbro.com/",
+      "evidence_locator": "https://www.umbro.com/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617508+00:00",
+      "status": "verified",
+      "claim_id": "umbro_official_website_https_www_umbro_com_https_www_umbro_com",
+      "supporting_sources": [
+        "https://www.umbro.com/",
+        "https://www.umbro.com"
+      ]
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "wikipedia_title",
+      "value": "Umbro",
+      "normalized_value": "umbro",
+      "claim_type": "identity",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "Umbro",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617553+00:00",
+      "status": "verified",
+      "claim_id": "umbro_wikipedia_title_umbro_https_en_wikipedia_org_wiki_umbro"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "founding_year",
+      "value": 2025,
+      "normalized_value": 2025,
+      "claim_type": "history",
+      "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "source_type": "official",
+      "source_tier": "official",
+      "confidence": 0.65,
+      "evidence_text": "Out of Line: AW25 Boot Pack - Umbro We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself. The AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beg",
+      "evidence_locator": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617637+00:00",
+      "status": "verified",
+      "claim_id": "umbro_founding_year_2025_https_www_umbro_com_en_football_campaigns_out_of_line_aw25_boot_pack"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "official_websites",
+      "value": [
+        "https://www.umbro.com/"
+      ],
+      "normalized_value": [
+        "https://www.umbro.com"
+      ],
+      "claim_type": "identity",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.8,
+      "evidence_text": "Official websites imported from v1 brand record.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.618397+00:00",
+      "status": "verified",
+      "claim_id": "umbro_official_websites_https_www_umbro_com_https_en_wikipedia_org_wiki_umbro"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+      "normalized_value": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+      "claim_type": "narrative",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.618402+00:00",
+      "status": "verified",
+      "claim_id": "umbro_origin_summary_umbro_com_au_umbro_is_an_english_sports_equipment_manufacturer_founded_in_1924_in_wilmslow_cheshire_and_based_in_manchester_they_specialise_in_football_and_rug"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "normalized_value": "{'event_id': 'umbro_1924_1930_1924_logo_change', 'year': 1924, 'event_type': 'logo_change', 'title': 'Logo update: 1924 – 1930', 'description': 'The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.', 'related_logo_variant_id': 'umbro_1924_1930_1924', 'source_refs': ['logo_history']}",
+      "claim_type": "timeline_event",
+      "source_url": "logo_history",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "evidence_locator": "logo_history",
+      "extracted_at_utc": "2026-04-19T02:56:39.618412+00:00",
+      "status": "verified",
+      "claim_id": "umbro_timeline_event_event_id_umbro_1924_1930_1924_logo_change_year_1924_event_type_logo_change_title_logo_update_1924_1930_description_the_original_umbro_logo_already_features_the"
+    }
+  ],
+  "candidate_claims": [
+    {
+      "brand_id": "umbro",
+      "field_name": "logo_history_source",
+      "value": "https://1000logos.net/umbro-logo/",
+      "normalized_value": "https://1000logos.net/umbro-logo/",
+      "claim_type": "source",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.6950000000000001,
+      "evidence_text": "Umbro logo history",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617559+00:00",
+      "status": "pending",
+      "claim_id": "umbro_logo_history_source_https_1000logos_net_umbro_logo_https_1000logos_net_umbro_logo"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself. The AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beginning. It pays tribute to those who play against the tide – the creators, the culture shapers, the individuals who don't wait for permission. Introducing the Velocita Decima, celebrating a decade since the launch of the original Velocita – a shoe built for fast runs in any direction. The Decima is lightweight, responsive, and uncompromising. Designed to fit perfectly and feel like nothing more than a second skin, players can focus on the only thing that matters: their game.",
+      "normalized_value": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself. The AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beginning. It pays tribute to those who play against the tide – the creators, the culture shapers, the individuals who don't wait for permission. Introducing the Velocita Decima, celebrating a decade since the launch of the original Velocita – a shoe built for fast runs in any direction. The Decima is lightweight, responsive, and uncompromising. Designed to fit perfectly and feel like nothing more than a second skin, players can focus on the only thing that matters: their game.",
+      "claim_type": "narrative",
+      "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself. The AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beginning. It pays tribute to those who play against the tide – the creators, the culture shapers, the individuals who don't wait for permission. Introducing the Velocita Decima, celebrating a decade since the launch of the original Velocita – a shoe built for fast runs in any direction. The Decima is lightweight, responsive, and uncompromising. Designed to fit perfectly and feel like nothing more than a second skin, players can focus on the only thing that matters: their game.",
+      "evidence_locator": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617645+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_we_re_returning_to_the_pitch_in_autumn_winter_2025_with_a_new_boot_pack_that_embodies_the_true_essence_of_football_uncompromisingly_raw_tirelessly_authentic_an"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2025,
+        "title": "Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp",
+        "description": "Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+        "source_kind": "source_packet",
+        "sort_key": 202500
+      },
+      "normalized_value": "{'year': 2025, 'title': 'Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp', 'description': 'Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/', 'source_kind': 'source_packet', 'sort_key': 202500}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Out of Line: AW25 Boot Pack 13 August 2025 Twitter Facebook WhatsApp",
+      "evidence_locator": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617671+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_2025_title_out_of_line_aw25_boot_pack_13_august_2025_twitter_facebook_whatsapp_description_out_of_line_aw25_boot_pack_13_august_2025_twitter_facebook_what"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2025,
+        "title": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – unc",
+        "description": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself.",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+        "source_kind": "source_packet",
+        "sort_key": 202507
+      },
+      "normalized_value": "{'year': 2025, 'title': \"We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – unc\", 'description': \"We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself.\", 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/', 'source_kind': 'source_packet', 'sort_key': 202507}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself.",
+      "evidence_locator": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617686+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_2025_title_we_re_returning_to_the_pitch_in_autumn_winter_2025_with_a_new_boot_pack_that_embodies_the_true_essence_of_football_unc_description_we_re_return"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, movement and grit. Our latest campaign looks beyond boarders to celebrate that global Irish spirit through three different trailblazers. From Venice Beach to Icelandic volcanoes, from inner-city studios to international stages, the Thread That Binds celebrates Irishness as a living, travelling, ever-evolving force with a new edition of our 17-3 collection.",
+      "normalized_value": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, movement and grit. Our latest campaign looks beyond boarders to celebrate that global Irish spirit through three different trailblazers. From Venice Beach to Icelandic volcanoes, from inner-city studios to international stages, the Thread That Binds celebrates Irishness as a living, travelling, ever-evolving force with a new edition of our 17-3 collection.",
+      "claim_type": "narrative",
+      "source_url": "https://www.umbro.com/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, movement and grit. Our latest campaign looks beyond boarders to celebrate that global Irish spirit through three different trailblazers. From Venice Beach to Icelandic volcanoes, from inner-city studios to international stages, the Thread That Binds celebrates Irishness as a living, travelling, ever-evolving force with a new edition of our 17-3 collection.",
+      "evidence_locator": "https://www.umbro.com/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617760+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_pride_in_every_stitch_it_s_the_kit_of_a_squad_ready_to_write_the_next_chapter_of_their_country_s_football_legacy_the_tocco_vi_pro_is_our_latest_boot_designed_a",
+      "supporting_sources": [
+        "https://www.umbro.com"
+      ]
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2000,
+        "title": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pullin",
+        "description": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/",
+        "source_kind": "source_packet",
+        "sort_key": 200014
+      },
+      "normalized_value": "{'year': 2000, 'title': 'FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pullin', 'description': 'FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/', 'source_kind': 'source_packet', 'sort_key': 200014}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+      "evidence_locator": "https://www.umbro.com/",
+      "extracted_at_utc": "2026-04-19T02:56:39.617788+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_2000_title_first_time_worldie_australian_fashion_brand_mertra_has_joined_forces_with_us_for_their_first_ever_collaboration_pullin_description_first_time_w"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ] The business was started by brothers Harold and Wallace Humphreys. The name is a portmanteau of um , from Humphreys, and bro from brothers. [ 2 ] Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .",
+      "normalized_value": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ] The business was started by brothers Harold and Wallace Humphreys. The name is a portmanteau of um , from Humphreys, and bro from brothers. [ 2 ] Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .",
+      "claim_type": "narrative",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ] The business was started by brothers Harold and Wallace Humphreys. The name is a portmanteau of um , from Humphreys, and bro from brothers. [ 2 ] Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617831+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_umbro_is_an_english_sports_equipment_manufacturer_founded_in_1924_in_wilmslow_cheshire_and_based_in_manchester_they_specialise_in_football_and_rugby_sportswear"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1924,
+        "title": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . The",
+        "description": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ]",
+        "event_type": "logo_change",
+        "source_url": "https://en.wikipedia.org/wiki/Umbro",
+        "source_kind": "source_packet",
+        "sort_key": 192409
+      },
+      "normalized_value": "{'year': 1924, 'title': 'Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . The', 'description': 'Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ]', 'event_type': 'logo_change', 'source_url': 'https://en.wikipedia.org/wiki/Umbro', 'source_kind': 'source_packet', 'sort_key': 192409}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617845+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1924_title_umbro_is_an_english_sports_equipment_manufacturer_founded_in_1924_in_wilmslow_cheshire_and_based_in_manchester_the_description_umbro_is_an_engl"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1924,
+        "title": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, onc",
+        "description": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. [ 2 ] Umbro's kit debut was in the 1934 FA Cup final,",
+        "event_type": "brand_milestone",
+        "source_url": "https://en.wikipedia.org/wiki/Umbro",
+        "source_kind": "source_packet",
+        "sort_key": 192412
+      },
+      "normalized_value": "{'year': 1924, 'title': \"Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, onc\", 'description': 'Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family\\'s pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. [ 2 ] Umbro\\'s kit debut was in the 1934 FA Cup final,', 'event_type': 'brand_milestone', 'source_url': 'https://en.wikipedia.org/wiki/Umbro', 'source_kind': 'source_packet', 'sort_key': 192412}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. [ 2 ] Umbro's kit debut was in the 1934 FA Cup final,",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617860+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1924_title_inspired_by_the_rapidly_growing_interest_in_football_witnessed_nationwide_the_business_started_at_the_family_s_pub_onc_description_inspired_by_"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1952,
+        "title": "In 1952, the British team at the Summer Olympics wore Umbro kits, tailored for the needs of their individual sports. Umb",
+        "description": "In 1952, the British team at the Summer Olympics wore Umbro kits, tailored for the needs of their individual sports. Umbro would supply kits for the British Olympics team for the next 20 years. [ citation needed ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Umbro",
+        "source_kind": "source_packet",
+        "sort_key": 195213
+      },
+      "normalized_value": "{'year': 1952, 'title': 'In 1952, the British team at the Summer Olympics wore Umbro kits, tailored for the needs of their individual sports. Umb', 'description': 'In 1952, the British team at the Summer Olympics wore Umbro kits, tailored for the needs of their individual sports. Umbro would supply kits for the British Olympics team for the next 20 years. [ citation needed ]', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Umbro', 'source_kind': 'source_packet', 'sort_key': 195213}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1952, the British team at the Summer Olympics wore Umbro kits, tailored for the needs of their individual sports. Umbro would supply kits for the British Olympics team for the next 20 years. [ citation needed ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617877+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1952_title_in_1952_the_british_team_at_the_summer_olympics_wore_umbro_kits_tailored_for_the_needs_of_their_individual_sports_umb_description_in_1952_the_b"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1955,
+        "title": "In 1955, Umbro introduced their first replica football kit, the 'Sportswear Xmas Pack'. The kit, designed for young boys",
+        "description": "In 1955, Umbro introduced their first replica football kit, the 'Sportswear Xmas Pack'. The kit, designed for young boys, included a matching shirt, shorts, and socks. [ 3 ]",
+        "event_type": "brand_milestone",
+        "source_url": "https://en.wikipedia.org/wiki/Umbro",
+        "source_kind": "source_packet",
+        "sort_key": 195514
+      },
+      "normalized_value": "{'year': 1955, 'title': \"In 1955, Umbro introduced their first replica football kit, the 'Sportswear Xmas Pack'. The kit, designed for young boys\", 'description': \"In 1955, Umbro introduced their first replica football kit, the 'Sportswear Xmas Pack'. The kit, designed for young boys, included a matching shirt, shorts, and socks. [ 3 ]\", 'event_type': 'brand_milestone', 'source_url': 'https://en.wikipedia.org/wiki/Umbro', 'source_kind': 'source_packet', 'sort_key': 195514}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1955, Umbro introduced their first replica football kit, the 'Sportswear Xmas Pack'. The kit, designed for young boys, included a matching shirt, shorts, and socks. [ 3 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617890+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1955_title_in_1955_umbro_introduced_their_first_replica_football_kit_the_sportswear_xmas_pack_the_kit_designed_for_young_boys_description_in_1955_umbro_in"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1957,
+        "title": "In 1957, Umbro entered the tennis market, producing sports clothing in collaboration with player Ted Tinling . This coll",
+        "description": "In 1957, Umbro entered the tennis market, producing sports clothing in collaboration with player Ted Tinling . This collaboration extended for three decades. Another sportsman who collaborated with Umbro was Manchester United manager Matt Busby , in 1959.",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Umbro",
+        "source_kind": "source_packet",
+        "sort_key": 195715
+      },
+      "normalized_value": "{'year': 1957, 'title': 'In 1957, Umbro entered the tennis market, producing sports clothing in collaboration with player Ted Tinling . This coll', 'description': 'In 1957, Umbro entered the tennis market, producing sports clothing in collaboration with player Ted Tinling . This collaboration extended for three decades. Another sportsman who collaborated with Umbro was Manchester United manager Matt Busby , in 1959.', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Umbro', 'source_kind': 'source_packet', 'sort_key': 195715}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1957, Umbro entered the tennis market, producing sports clothing in collaboration with player Ted Tinling . This collaboration extended for three decades. Another sportsman who collaborated with Umbro was Manchester United manager Matt Busby , in 1959.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617902+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1957_title_in_1957_umbro_entered_the_tennis_market_producing_sports_clothing_in_collaboration_with_player_ted_tinling_this_coll_description_in_1957_umbro_"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1958,
+        "title": "Brazil became the first FIFA World Cup champion to wear kits by Umbro in 1958. Two years later, Manchester United Scotti",
+        "description": "Brazil became the first FIFA World Cup champion to wear kits by Umbro in 1958. Two years later, Manchester United Scottish player Denis Law signed an exclusive agreement with the brand, becoming the first footballer to be sponsored by Umbro. The England national team won its only title in 1966 wearing kits by Umbro (the deal had been signed in 1954). Of the 16 teams that competed, 15 wore kit manufactured by Umbro, [ 4 ] the only exception being the USSR . By the late 1960s, 85% of British footb",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Umbro",
+        "source_kind": "source_packet",
+        "sort_key": 195816
+      },
+      "normalized_value": "{'year': 1958, 'title': 'Brazil became the first FIFA World Cup champion to wear kits by Umbro in 1958. Two years later, Manchester United Scotti', 'description': 'Brazil became the first FIFA World Cup champion to wear kits by Umbro in 1958. Two years later, Manchester United Scottish player Denis Law signed an exclusive agreement with the brand, becoming the first footballer to be sponsored by Umbro. The England national team won its only title in 1966 wearing kits by Umbro (the deal had been signed in 1954). Of the 16 teams that competed, 15 wore kit manufactured by Umbro, [ 4 ] the only exception being the USSR . By the late 1960s, 85% of British footb', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Umbro', 'source_kind': 'source_packet', 'sort_key': 195816}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Brazil became the first FIFA World Cup champion to wear kits by Umbro in 1958. Two years later, Manchester United Scottish player Denis Law signed an exclusive agreement with the brand, becoming the first footballer to be sponsored by Umbro. The England national team won its only title in 1966 wearing kits by Umbro (the deal had been signed in 1954). Of the 16 teams that competed, 15 wore kit manufactured by Umbro, [ 4 ] the only exception being the USSR . By the late 1960s, 85% of British footb",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617915+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1958_title_brazil_became_the_first_fifa_world_cup_champion_to_wear_kits_by_umbro_in_1958_two_years_later_manchester_united_scotti_description_brazil_becam"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2012,
+        "title": "Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .",
+        "description": "Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Umbro",
+        "source_kind": "source_packet",
+        "sort_key": 201211
+      },
+      "normalized_value": "{'year': 2012, 'title': 'Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .', 'description': 'Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Umbro', 'source_kind': 'source_packet', 'sort_key': 201211}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Since 2012, the marque is a subsidiary of U.S-brand management company Iconix Brand Group .",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+      "extracted_at_utc": "2026-04-19T02:56:39.617931+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_2012_title_since_2012_the_marque_is_a_subsidiary_of_u_s_brand_management_company_iconix_brand_group_description_since_2012_the_marque_is_a_subsidiary_of_u"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them. In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes. And it became the perfect advertisement for the sports brand, which today is known all over the world first of all by its soccer uniforms. What is Umbro? Umbro is the name of a British brand of sportswear and accessories, which was established in the middle of the 1920s. The company, which today is owned by the European Iconi",
+      "normalized_value": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them. In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes. And it became the perfect advertisement for the sports brand, which today is known all over the world first of all by its soccer uniforms. What is Umbro? Umbro is the name of a British brand of sportswear and accessories, which was established in the middle of the 1920s. The company, which today is owned by the European Iconi",
+      "claim_type": "narrative",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them. In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes. And it became the perfect advertisement for the sports brand, which today is known all over the world first of all by its soccer uniforms. What is Umbro? Umbro is the name of a British brand of sportswear and accessories, which was established in the middle of the 1920s. The company, which today is owned by the European Iconi",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618021+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_the_logo_of_the_major_british_sportswear_brand_umbro_has_gone_through_around_ten_modifications_over_the_previous_95_years_and_yet_at_least_one_thing_has_remain"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1920,
+        "title": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 year",
+        "description": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engin",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 192010
+      },
+      "normalized_value": "{'year': 1920, 'title': 'The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 year', 'description': 'The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engin', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 192010}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engin",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618047+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1920_title_the_logo_of_the_major_british_sportswear_brand_umbro_has_gone_through_around_ten_modifications_over_the_previous_95_year_description_the_logo_o"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1920,
+        "title": "Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding bro",
+        "description": "Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them.",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 192011
+      },
+      "normalized_value": "{'year': 1920, 'title': 'Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding bro', 'description': 'Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them.', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 192011}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the founding brothers, Humphrey Brothers. The main engine of this company for many years became the eldest brother, Harald Humphrey; on his initiative, the company was renamed Umbro. Umbro is a kind of abbreviation, where Harald took two letters from “Humphreys”and three from “Brothers” and combined them.",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618065+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1920_title_umbro_is_a_british_primarily_soccer_brand_founded_back_in_1920_the_company_was_originally_named_after_the_founding_bro_description_umbro_is_a_b"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1924,
+        "title": "1924 – 1930",
+        "description": "1924 – 1930",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 192402
+      },
+      "normalized_value": "{'year': 1924, 'title': '1924 – 1930', 'description': '1924 – 1930', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 192402}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1924 – 1930",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618081+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1924_title_1924_1930_description_1924_1930_event_type_logo_change_source_url_https_1000logos_net_umbro_logo_source_kind_source_packet_sort_key_192402_http"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1928,
+        "title": "In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes",
+        "description": "In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes. And it became the perfect advertisement for the sports brand, which today is known all over the world first of all by its soccer uniforms.",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 192812
+      },
+      "normalized_value": "{'year': 1928, 'title': 'In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes', 'description': 'In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes. And it became the perfect advertisement for the sports brand, which today is known all over the world first of all by its soccer uniforms.', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 192812}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1928 the players of Manchester City and Sheffield Wednesday club who later won the FA Cup began to wear Umbro clothes. And it became the perfect advertisement for the sports brand, which today is known all over the world first of all by its soccer uniforms.",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618088+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1928_title_in_1928_the_players_of_manchester_city_and_sheffield_wednesday_club_who_later_won_the_fa_cup_began_to_wear_umbro_clothes_description_in_1928_th"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1930,
+        "title": "1930 – 1960",
+        "description": "1930 – 1960",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 193003
+      },
+      "normalized_value": "{'year': 1930, 'title': '1930 – 1960', 'description': '1930 – 1960', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 193003}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1930 – 1960",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618101+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1930_title_1930_1960_description_1930_1960_event_type_logo_change_source_url_https_1000logos_net_umbro_logo_source_kind_source_packet_sort_key_193003_http"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1960,
+        "title": "1960 – 1974",
+        "description": "1960 – 1974",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 196004
+      },
+      "normalized_value": "{'year': 1960, 'title': '1960 – 1974', 'description': '1960 – 1974', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 196004}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1960 – 1974",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618107+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1960_title_1960_1974_description_1960_1974_event_type_logo_change_source_url_https_1000logos_net_umbro_logo_source_kind_source_packet_sort_key_196004_http"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1974,
+        "title": "1974 – 2002",
+        "description": "1974 – 2002",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 197405
+      },
+      "normalized_value": "{'year': 1974, 'title': '1974 – 2002', 'description': '1974 – 2002', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 197405}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1974 – 2002",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618113+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1974_title_1974_2002_description_1974_2002_event_type_logo_change_source_url_https_1000logos_net_umbro_logo_source_kind_source_packet_sort_key_197405_http"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1980,
+        "title": "1980 – 1996",
+        "description": "1980 – 1996",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/umbro-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 198006
+      },
+      "normalized_value": "{'year': 1980, 'title': '1980 – 1996', 'description': '1980 – 1996', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/umbro-logo/', 'source_kind': 'source_packet', 'sort_key': 198006}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/umbro-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1980 – 1996",
+      "evidence_locator": "https://1000logos.net/umbro-logo/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618119+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1980_title_1980_1996_description_1980_1996_event_type_logo_change_source_url_https_1000logos_net_umbro_logo_source_kind_source_packet_sort_key_198006_http"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "umbro茵宝 official page.",
+      "normalized_value": "umbro茵宝 official page.",
+      "claim_type": "narrative",
+      "source_url": "http://www.umbro.com.cn/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "umbro茵宝 official page.",
+      "evidence_locator": "http://www.umbro.com.cn/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618132+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_umbro_official_page_http_www_umbro_com_cn"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "Your shopping cart is empty, click below to continue shopping.",
+      "normalized_value": "Your shopping cart is empty, click below to continue shopping.",
+      "claim_type": "narrative",
+      "source_url": "https://www.umbro.com.au/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Your shopping cart is empty, click below to continue shopping.",
+      "evidence_locator": "https://www.umbro.com.au/",
+      "extracted_at_utc": "2026-04-19T02:56:39.618143+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_your_shopping_cart_is_empty_click_below_to_continue_shopping_https_www_umbro_com_au"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2000,
+        "title": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pullin",
+        "description": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com",
+        "source_kind": "official_crawl",
+        "sort_key": 200012
+      },
+      "normalized_value": "{'year': 2000, 'title': 'FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pullin', 'description': 'FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com', 'source_kind': 'official_crawl', 'sort_key': 200012}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+      "evidence_locator": "https://www.umbro.com",
+      "extracted_at_utc": "2026-04-19T02:56:39.618234+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_2000_title_first_time_worldie_australian_fashion_brand_mertra_has_joined_forces_with_us_for_their_first_ever_collaboration_pullin_description_first_time_w"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. Some shirts you wear, some shirts etch themselves into a nation’s memory. The DR Congo 25-26 kit is the armour for a team that had to get past some of the biggest names on the continent to reach this point. Now? They're exactly 90 minutes away from football’s world stage. After 52 years of waiting, the Leopards have the chance to qualify again for the biggest football show in the world.",
+      "normalized_value": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. Some shirts you wear, some shirts etch themselves into a nation’s memory. The DR Congo 25-26 kit is the armour for a team that had to get past some of the biggest names on the continent to reach this point. Now? They're exactly 90 minutes away from football’s world stage. After 52 years of waiting, the Leopards have the chance to qualify again for the biggest football show in the world.",
+      "claim_type": "narrative",
+      "source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. Some shirts you wear, some shirts etch themselves into a nation’s memory. The DR Congo 25-26 kit is the armour for a team that had to get past some of the biggest names on the continent to reach this point. Now? They're exactly 90 minutes away from football’s world stage. After 52 years of waiting, the Leopards have the chance to qualify again for the biggest football show in the world.",
+      "evidence_locator": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "extracted_at_utc": "2026-04-19T02:56:39.618282+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_pride_in_every_stitch_it_s_the_kit_of_a_squad_ready_to_write_the_next_chapter_of_their_country_s_football_legacy_some_shirts_you_wear_some_shirts_etch_themselv"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2026,
+        "title": "The Léopards are 90+ Minutes from History 20 March 2026",
+        "description": "The Léopards are 90+ Minutes from History 20 March 2026",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+        "source_kind": "official_crawl",
+        "sort_key": 202600
+      },
+      "normalized_value": "{'year': 2026, 'title': 'The Léopards are 90+ Minutes from History 20 March 2026', 'description': 'The Léopards are 90+ Minutes from History 20 March 2026', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history', 'source_kind': 'official_crawl', 'sort_key': 202600}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The Léopards are 90+ Minutes from History 20 March 2026",
+      "evidence_locator": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "extracted_at_utc": "2026-04-19T02:56:39.618298+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_2026_title_the_l_opards_are_90_minutes_from_history_20_march_2026_description_the_l_opards_are_90_minutes_from_history_20_march_2026_event_type_historical"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "origin_summary",
+      "value": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else. National teams to five aside, Sunday League trophies to the treble, the bottom to the top of the table, tackles to tiki-taka, the tunnel to terrace songs, the Speciali to the sublime, early starts to after extra time, the pies, the tries, the dives, the high fives, the agony of hitting the bar to checking VAR (ok, maybe not that far). Whether it’s football, futsal or rugby, come rain or shine, relegation or promotion, you’ll find the double diamond.",
+      "normalized_value": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else. National teams to five aside, Sunday League trophies to the treble, the bottom to the top of the table, tackles to tiki-taka, the tunnel to terrace songs, the Speciali to the sublime, early starts to after extra time, the pies, the tries, the dives, the high fives, the agony of hitting the bar to checking VAR (ok, maybe not that far). Whether it’s football, futsal or rugby, come rain or shine, relegation or promotion, you’ll find the double diamond.",
+      "claim_type": "narrative",
+      "source_url": "https://www.umbro.com/en/our-story",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else. National teams to five aside, Sunday League trophies to the treble, the bottom to the top of the table, tackles to tiki-taka, the tunnel to terrace songs, the Speciali to the sublime, early starts to after extra time, the pies, the tries, the dives, the high fives, the agony of hitting the bar to checking VAR (ok, maybe not that far). Whether it’s football, futsal or rugby, come rain or shine, relegation or promotion, you’ll find the double diamond.",
+      "evidence_locator": "https://www.umbro.com/en/our-story",
+      "extracted_at_utc": "2026-04-19T02:56:39.618345+00:00",
+      "status": "pending",
+      "claim_id": "umbro_origin_summary_from_1924_to_today_wilmslow_to_wembley_manchester_to_the_maracan_ellis_park_to_estadio_azteca_and_everywhere_else_national_teams_to_five_aside_sunday_league_tr"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1924,
+        "title": "1924",
+        "description": "1924",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/our-story",
+        "source_kind": "official_crawl",
+        "sort_key": 192404
+      },
+      "normalized_value": "{'year': 1924, 'title': '1924', 'description': '1924', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/our-story', 'source_kind': 'official_crawl', 'sort_key': 192404}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/our-story",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1924",
+      "evidence_locator": "https://www.umbro.com/en/our-story",
+      "extracted_at_utc": "2026-04-19T02:56:39.618360+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1924_title_1924_description_1924_event_type_historical_note_source_url_https_www_umbro_com_en_our_story_source_kind_official_crawl_sort_key_192404_https_w"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1924,
+        "title": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else.",
+        "description": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else.",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/our-story",
+        "source_kind": "official_crawl",
+        "sort_key": 192408
+      },
+      "normalized_value": "{'year': 1924, 'title': 'From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else.', 'description': 'From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else.', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/our-story', 'source_kind': 'official_crawl', 'sort_key': 192408}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/our-story",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else.",
+      "evidence_locator": "https://www.umbro.com/en/our-story",
+      "extracted_at_utc": "2026-04-19T02:56:39.618367+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1924_title_from_1924_to_today_wilmslow_to_wembley_manchester_to_the_maracan_ellis_park_to_estadio_azteca_and_everywhere_else_description_from_1924_to_toda"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1930,
+        "title": "1930",
+        "description": "1930",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/our-story",
+        "source_kind": "official_crawl",
+        "sort_key": 193005
+      },
+      "normalized_value": "{'year': 1930, 'title': '1930', 'description': '1930', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/our-story', 'source_kind': 'official_crawl', 'sort_key': 193005}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/our-story",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1930",
+      "evidence_locator": "https://www.umbro.com/en/our-story",
+      "extracted_at_utc": "2026-04-19T02:56:39.618378+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1930_title_1930_description_1930_event_type_historical_note_source_url_https_www_umbro_com_en_our_story_source_kind_official_crawl_sort_key_193005_https_w"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1933,
+        "title": "1933",
+        "description": "1933",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/our-story",
+        "source_kind": "official_crawl",
+        "sort_key": 193306
+      },
+      "normalized_value": "{'year': 1933, 'title': '1933', 'description': '1933', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/our-story', 'source_kind': 'official_crawl', 'sort_key': 193306}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/our-story",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1933",
+      "evidence_locator": "https://www.umbro.com/en/our-story",
+      "extracted_at_utc": "2026-04-19T02:56:39.618384+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1933_title_1933_description_1933_event_type_historical_note_source_url_https_www_umbro_com_en_our_story_source_kind_official_crawl_sort_key_193306_https_w"
+    },
+    {
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1934,
+        "title": "1934",
+        "description": "1934",
+        "event_type": "historical_note",
+        "source_url": "https://www.umbro.com/en/our-story",
+        "source_kind": "official_crawl",
+        "sort_key": 193407
+      },
+      "normalized_value": "{'year': 1934, 'title': '1934', 'description': '1934', 'event_type': 'historical_note', 'source_url': 'https://www.umbro.com/en/our-story', 'source_kind': 'official_crawl', 'sort_key': 193407}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.umbro.com/en/our-story",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1934",
+      "evidence_locator": "https://www.umbro.com/en/our-story",
+      "extracted_at_utc": "2026-04-19T02:56:39.618389+00:00",
+      "status": "pending",
+      "claim_id": "umbro_timeline_event_year_1934_title_1934_description_1934_event_type_historical_note_source_url_https_www_umbro_com_en_our_story_source_kind_official_crawl_sort_key_193407_https_w"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "umbro__official_website__1219170008293930314",
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "verified_value": "https://www.umbro.com/",
+      "conflicting_value": "http://www.umbro.com.cn/",
+      "verified_source_url": "https://www.umbro.com/",
+      "conflicting_source_url": "http://www.umbro.com.cn/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "http://www.umbro.com.cn/"
+    },
+    {
+      "conflict_id": "umbro__official_website__6519843247075573724",
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "verified_value": "https://www.umbro.com/",
+      "conflicting_value": "https://www.umbro.com.au/",
+      "verified_source_url": "https://www.umbro.com/",
+      "conflicting_source_url": "https://www.umbro.com.au/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "https://www.umbro.com.au/"
+    },
+    {
+      "conflict_id": "umbro__official_website__1585690776336625374",
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "verified_value": "https://www.umbro.com/",
+      "conflicting_value": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "verified_source_url": "https://www.umbro.com/",
+      "conflicting_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Out of Line: AW25 Boot Pack - Umbro"
+    },
+    {
+      "conflict_id": "umbro__founding_year__3005637634288174896",
+      "brand_id": "umbro",
+      "field_name": "founding_year",
+      "verified_value": 2025,
+      "conflicting_value": 2000,
+      "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "conflicting_source_url": "https://www.umbro.com/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Umbro Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, mov"
+    },
+    {
+      "conflict_id": "umbro__founding_year__7870588509702690978",
+      "brand_id": "umbro",
+      "field_name": "founding_year",
+      "verified_value": 2025,
+      "conflicting_value": 1924,
+      "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "conflicting_source_url": "https://en.wikipedia.org/wiki/Umbro",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Umbro - Wikipedia Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ] The business was started by brothers Harold and Wallace Humphreys. The name is a portmanteau of um , from Humphreys, and bro from brothers. [ 2 ] Since 2012, the marque is a subsidiary of U.S-brand management company Iconix "
+    },
+    {
+      "conflict_id": "umbro__founding_year__6684323907091930923",
+      "brand_id": "umbro",
+      "field_name": "founding_year",
+      "verified_value": 2025,
+      "conflicting_value": 1920,
+      "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "conflicting_source_url": "https://1000logos.net/umbro-logo/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Umbro Logo and symbol, meaning, history, PNG, brand The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the "
+    },
+    {
+      "conflict_id": "umbro__official_website__1219170008293930314",
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "verified_value": "https://www.umbro.com/",
+      "conflicting_value": "http://www.umbro.com.cn/",
+      "verified_source_url": "https://www.umbro.com/",
+      "conflicting_source_url": "http://www.umbro.com.cn/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "umbro茵宝"
+    },
+    {
+      "conflict_id": "umbro__official_website__6519843247075573724",
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "verified_value": "https://www.umbro.com/",
+      "conflicting_value": "https://www.umbro.com.au/",
+      "verified_source_url": "https://www.umbro.com/",
+      "conflicting_source_url": "https://www.umbro.com.au/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Umbro Australia | Football Kits, Streetwear & Heritage Style"
+    },
+    {
+      "conflict_id": "umbro__founding_year__3005637634288174896",
+      "brand_id": "umbro",
+      "field_name": "founding_year",
+      "verified_value": 2025,
+      "conflicting_value": 2000,
+      "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "conflicting_source_url": "https://www.umbro.com",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Umbro Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, mov"
+    },
+    {
+      "conflict_id": "umbro__official_website__1944869270019584790",
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "verified_value": "https://www.umbro.com/",
+      "conflicting_value": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "verified_source_url": "https://www.umbro.com/",
+      "conflicting_source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "D.R. Congo jersey umbro"
+    },
+    {
+      "conflict_id": "umbro__founding_year__7019217083137995901",
+      "brand_id": "umbro",
+      "field_name": "founding_year",
+      "verified_value": 2025,
+      "conflicting_value": 2026,
+      "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "conflicting_source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "D.R. Congo jersey umbro Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. Some shirts you wear, some shirts etch themselves into a nation’s memory. The DR Congo 25-26 kit is the armour for a team that had to get past some of the biggest names on the continent to reach this point. Now? They're exactly 90 minutes away from football’s world stage. After 52 years of waiting, the Leopards have the chance to qualify again for the biggest"
+    },
+    {
+      "conflict_id": "umbro__official_website__2447158663079388919",
+      "brand_id": "umbro",
+      "field_name": "official_website",
+      "verified_value": "https://www.umbro.com/",
+      "conflicting_value": "https://www.umbro.com/en/our-story",
+      "verified_source_url": "https://www.umbro.com/",
+      "conflicting_source_url": "https://www.umbro.com/en/our-story",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Our Story"
+    },
+    {
+      "conflict_id": "umbro__founding_year__7870588509702690978",
+      "brand_id": "umbro",
+      "field_name": "founding_year",
+      "verified_value": 2025,
+      "conflicting_value": 1924,
+      "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "conflicting_source_url": "https://www.umbro.com/en/our-story",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Our Story From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else. National teams to five aside, Sunday League trophies to the treble, the bottom to the top of the table, tackles to tiki-taka, the tunnel to terrace songs, the Speciali to the sublime, early starts to after extra time, the pies, the tries, the dives, the high fives, the agony of hitting the bar to checking VAR (ok, maybe not that far). Whether it’s football, futsal or r"
+    },
+    {
+      "conflict_id": "umbro__timeline_event__4704961717391508648",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_1930_1960_1930_logo_change",
+        "year": 1930,
+        "event_type": "logo_change",
+        "title": "Logo update: 1930 – 1960",
+        "description": "The filling of the rhombus is now black, while the writing is white. It now features a custom sans serif type. The size of the letters is adjusted to better fill the rhombus.",
+        "related_logo_variant_id": "umbro_1930_1960_1930",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "The filling of the rhombus is now black, while the writing is white. It now features a custom sans serif type. The size of the letters is adjusted to better fill the rhombus."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__1236675556417426933",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_1960_1974_1960_logo_change",
+        "year": 1960,
+        "event_type": "logo_change",
+        "title": "Logo update: 1960 – 1974",
+        "description": "The diamond is still black, and the shape of the letters looks the same as in the previous design. The glyphs have grown smaller, though.",
+        "related_logo_variant_id": "umbro_1960_1974_1960",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "The diamond is still black, and the shape of the letters looks the same as in the previous design. The glyphs have grown smaller, though."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__2252546968805819511",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_1974_2002_1974_logo_change",
+        "year": 1974,
+        "event_type": "logo_change",
+        "title": "Logo update: 1974 – 2002",
+        "description": "This is the year when the now-iconic “double-diamond” logo was born. Here, there are two white rhombuses with bold black trim. The rhombuses are placed one inside the other.",
+        "related_logo_variant_id": "umbro_1974_2002_1974",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "This is the year when the now-iconic “double-diamond” logo was born. Here, there are two white rhombuses with bold black trim. The rhombuses are placed one inside the other."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__449249097989272886",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_1980_1996_1980_logo_change",
+        "year": 1980,
+        "event_type": "logo_change",
+        "title": "Logo update: 1980 – 1996",
+        "description": "The word “Umbro” in bold lowercase letters has been added below the double diamond. The glyphs stand pretty close to one another, which slightly damages the legibility.",
+        "related_logo_variant_id": "umbro_1980_1996_1980",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "The word “Umbro” in bold lowercase letters has been added below the double diamond. The glyphs stand pretty close to one another, which slightly damages the legibility."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__2252435326801001128",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_1990_2002_1990_logo_change",
+        "year": 1990,
+        "event_type": "logo_change",
+        "title": "Logo update: 1990 – 2002",
+        "description": "The lettering has been capitalized and has grown wider. The space between the characters is now more generous, which makes the logo better legible even at smaller sizes.",
+        "related_logo_variant_id": "umbro_1990_2002_1990",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "The lettering has been capitalized and has grown wider. The space between the characters is now more generous, which makes the logo better legible even at smaller sizes."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__3881639412986008715",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_2000_2012_2000_logo_change",
+        "year": 2000,
+        "event_type": "logo_change",
+        "title": "Logo update: 2000 – 2012",
+        "description": "The logo has grown flatter. Also, the letters have grown lighter. As a result, the company name has become hardly legible. The double diamond is still recognizable, though.",
+        "related_logo_variant_id": "umbro_2000_2012_2000",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "The logo has grown flatter. Also, the letters have grown lighter. As a result, the company name has become hardly legible. The double diamond is still recognizable, though."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__2434096394034769486",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_2008_2024_2008_logo_change",
+        "year": 2008,
+        "event_type": "logo_change",
+        "title": "Logo update: 2008 – 2024",
+        "description": "Experiments on the logo go on. This time, the design forces behind the brand decided to return the rhombus shape its original proportions. However, to retain the overall height of the logo, they got rid of the company name altogether.",
+        "related_logo_variant_id": "umbro_2008_2024_2008",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Experiments on the logo go on. This time, the design forces behind the brand decided to return the rhombus shape its original proportions. However, to retain the overall height of the logo, they got rid of the company name altogether."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__7571876464887553255",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_2013_2024_2013_logo_change",
+        "year": 2013,
+        "event_type": "logo_change",
+        "title": "Logo update: 2013 – 2024",
+        "description": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo. So, Umbro eventually decided to return the company name. They placed it below the design and chose a lowercase type. The shape of the glyphs reminds that of the 1980 wordmark but is not as bold as in the old version.",
+        "related_logo_variant_id": "umbro_2013_2024_2013",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo. So, Umbro eventually decided to return the company name. They placed it below the design and chose a lowercase type. The shape of the glyphs reminds that of the 1980 wordmark but is not as bold as in the old version."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__5677598365695120672",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_2024_today_2024_logo_change",
+        "year": 2024,
+        "event_type": "logo_change",
+        "title": "Logo update: 2024 – Today",
+        "description": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red. This addition of color captures attention and may represent passion, energy, and vitality—qualities closely associated with sports and athleticism. The red center also provides a focal point, drawing the eye directly to the heart of the logo. The use of red against the stark contrast of the black and white outer diamonds makes the logo pop, which is effective for branding on sports apparel and equipment where visibility is key. The word “umbro” remains consistent in style with the previously logo, maintaining brand recognition.",
+        "related_logo_variant_id": "umbro_2024_today_2024",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red. This addition of color captures attention and may represent passion, energy, and vitality—qualities closely associated with sports and athleticism. The red center also provides a focal point, drawing the eye directly to the heart of the logo. The use of red against the stark contrast of the black and white outer diamonds makes the logo pop, which is effective for branding on sports apparel and equipment where visibility is key. The word “umbro” remains consistent in style with the previously logo, maintaining brand recognition."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__4098542674511864984",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_beginning_and_expansion_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Beginning and expansion",
+        "description": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ]",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "wikipedia_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ]"
+    },
+    {
+      "conflict_id": "umbro__timeline_event__7171311512818875279",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_iconix_brand_group_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Iconix Brand Group",
+        "description": "In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "wikipedia_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012."
+    },
+    {
+      "conflict_id": "umbro__timeline_event__4541460189457795289",
+      "brand_id": "umbro",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "umbro_nike_agreement_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Nike agreement",
+        "description": "On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ]",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "wikipedia_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ]"
+    }
+  ],
+  "crawl_summary": {
+    "root_url": "https://www.umbro.com/",
+    "retained_count": 3,
+    "dropped_count": 0,
+    "backend": "crawl4ai_or_requests",
+    "backend_notes": [
+      "crawl4ai_subprocess_returncode:0",
+      "crawl4ai_subprocess_success_html"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "brand_id": "jordan_brand",
+    "field_name": "official_website",
+    "value": "https://www.nike.com/jordan",
+    "normalized_value": "https://www.nike.com/jordan",
+    "claim_type": "identity",
+    "source_url": "https://www.nike.com/jordan",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://www.nike.com/jordan",
+    "evidence_locator": "https://www.nike.com/jordan",
+    "extracted_at_utc": "2026-04-19T02:54:09.330138+00:00",
+    "status": "verified",
+    "claim_id": "jordan_brand_official_website_https_www_nike_com_jordan_https_www_nike_com_jordan",
+    "supporting_sources": [
+      "https://www.nike.com/jordan"
+    ]
+  },
+  {
+    "brand_id": "jordan_brand",
+    "field_name": "wikipedia_title",
+    "value": "Air_Jordan",
+    "normalized_value": "air_jordan",
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "source_type": "wikipedia",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Air_Jordan",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "extracted_at_utc": "2026-04-19T02:54:09.330170+00:00",
+    "status": "verified",
+    "claim_id": "jordan_brand_wikipedia_title_air_jordan_https_en_wikipedia_org_wiki_air_jordan"
+  },
+  {
+    "brand_id": "jordan_brand",
+    "field_name": "official_websites",
+    "value": [
+      "https://www.nike.com/jordan"
+    ],
+    "normalized_value": [
+      "https://www.nike.com/jordan"
+    ],
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.8,
+    "evidence_text": "Official websites imported from v1 brand record.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "extracted_at_utc": "2026-04-19T02:54:09.330614+00:00",
+    "status": "verified",
+    "claim_id": "jordan_brand_official_websites_https_www_nike_com_jordan_https_en_wikipedia_org_wiki_air_jordan"
+  },
+  {
+    "brand_id": "jordan_brand",
+    "field_name": "origin_summary",
+    "value": "Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The shoes, related apparel and accessories are now marketed under Jordan Brand . The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. The shoes were designed for Nike by Peter Moore , Tinker Hatfield , and Bruce Kilgore. The brand's logo, known as the \" Jumpman \", originated from a photograph by Co Rentmeester that was taken before Jordan played for Team USA in the 1984 Summer Olympics .",
+    "normalized_value": "Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The shoes, related apparel and accessories are now marketed under Jordan Brand . The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. The shoes were designed for Nike by Peter Moore , Tinker Hatfield , and Bruce Kilgore. The brand's logo, known as the \" Jumpman \", originated from a photograph by Co Rentmeester that was taken before Jordan played for Team USA in the 1984 Summer Olympics .",
+    "claim_type": "narrative",
+    "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The shoes, related apparel and accessories are now marketed under Jordan Brand . The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. The shoes were designed for Nike by Peter Moore , Tinker Hatfield , and Bruce Kilgore. The brand's logo, known as the \" Jumpman \", originated from a photograph by Co Rentmeester that was taken before Jordan played for Team USA in the 1984 Summer Olympics .",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "extracted_at_utc": "2026-04-19T02:54:09.330619+00:00",
+    "status": "verified",
+    "claim_id": "jordan_brand_origin_summary_air_jordan_is_a_line_of_basketball_and_sportswear_shoes_produced_by_nike_inc_the_shoes_related_apparel_and_accessories_are_now_marketed_under_jordan_bra"
+  },
+  {
+    "brand_id": "jordan_brand",
+    "field_name": "timeline_event",
+    "value": {
+      "event_id": "jordan_brand_1984_today_1984_logo_change",
+      "year": 1984,
+      "event_type": "logo_change",
+      "title": "Logo update: 1984 – Today",
+      "description": "The first emblem depicted a basketball with wings in the background and the lettering “Air Jordan” above. The most notable thing about the logo was the way the basketball seemed to be flying forward, right toward the viewer. Other than that, the design seemed rather generic. The wings have been used as the symbol of speed in thousands of logos. It’s also not very clear how the banner with the brand name improved the design, which had already been rather cluttered. It appears that in this logo, Peter Moore, the author of the shoe and the emblem, didn’t reveal his potential to the fullest. Luckily, he had a chance to show it in the next version, which is now one of the most universally recognized sports logos in history.",
+      "related_logo_variant_id": "jordan_brand_1984_today_1984",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "normalized_value": "{'event_id': 'jordan_brand_1984_today_1984_logo_change', 'year': 1984, 'event_type': 'logo_change', 'title': 'Logo update: 1984 – Today', 'description': 'The first emblem depicted a basketball with wings in the background and the lettering “Air Jordan” above. The most notable thing about the logo was the way the basketball seemed to be flying forward, right toward the viewer. Other than that, the design seemed rather generic. The wings have been used as the symbol of speed in thousands of logos. It’s also not very clear how the banner with the brand name improved the design, which had already been rather cluttered. It appears that in this logo, Peter Moore, the author of the shoe and the emblem, didn’t reveal his potential to the fullest. Luckily, he had a chance to show it in the next version, which is now one of the most universally recognized sports logos in history.', 'related_logo_variant_id': 'jordan_brand_1984_today_1984', 'source_refs': ['logo_history']}",
+    "claim_type": "timeline_event",
+    "source_url": "logo_history",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "The first emblem depicted a basketball with wings in the background and the lettering “Air Jordan” above. The most notable thing about the logo was the way the basketball seemed to be flying forward, right toward the viewer. Other than that, the design seemed rather generic. The wings have been used as the symbol of speed in thousands of logos. It’s also not very clear how the banner with the brand name improved the design, which had already been rather cluttered. It appears that in this logo, Peter Moore, the author of the shoe and the emblem, didn’t reveal his potential to the fullest. Luckily, he had a chance to show it in the next version, which is now one of the most universally recognized sports logos in history.",
+    "evidence_locator": "logo_history",
+    "extracted_at_utc": "2026-04-19T02:54:09.330636+00:00",
+    "status": "verified",
+    "claim_id": "jordan_brand_timeline_event_event_id_jordan_brand_1984_today_1984_logo_change_year_1984_event_type_logo_change_title_logo_update_1984_today_description_the_first_emblem_depicted_a_"
+  }
+]

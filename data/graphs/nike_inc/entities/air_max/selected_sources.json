@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/air-max",
+    "title": "Nike Air Max",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+    "title": "Nike Air Max - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "Air Max Nike history"
+  },
+  {
+    "role": "series_overview",
+    "url": "https://www.footlocker.com/category/shoes/nike/air-max.html",
+    "title": "Nike Air Max - Foot Locker",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 7.3,
+    "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes, hit:sneaker, hit:brand",
+    "query": "Air Max Nike official"
+  }
+]

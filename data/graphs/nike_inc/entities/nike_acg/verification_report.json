@@ -1,0 +1,29 @@
+{
+  "entity_id": "nike_acg",
+  "display_name": "Nike ACG",
+  "verified": false,
+  "confidence": 0.62,
+  "support_level": "reference",
+  "evidence_refs": [
+    "http://www.outdoorinov8.com/nikeacghistory.html"
+  ],
+  "selected_source_count": 3,
+  "packet_count": 3,
+  "claims": [
+    {
+      "claim_id": "nike_acg__verified_parent__http___www_outdoorinov8_com_nikeacghistory_html",
+      "entity_id": "nike_acg",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "reference"
+      },
+      "source_url": "http://www.outdoorinov8.com/nikeacghistory.html",
+      "status": "candidate",
+      "confidence": 0.62,
+      "evidence_text": "Verifier support for Nike ACG as child of nike."
+    }
+  ],
+  "generated_at_utc": "2026-04-19T03:03:08.605718+00:00"
+}

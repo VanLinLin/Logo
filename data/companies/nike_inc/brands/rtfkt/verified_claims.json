@@ -1,0 +1,21 @@
+[
+  {
+    "brand_id": "rtfkt",
+    "field_name": "official_website",
+    "value": "https://rtfkt.com",
+    "normalized_value": "https://rtfkt.com",
+    "claim_type": "identity",
+    "source_url": "https://rtfkt.com",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://rtfkt.com",
+    "evidence_locator": "https://rtfkt.com",
+    "extracted_at_utc": "2026-04-19T02:56:16.833518+00:00",
+    "status": "verified",
+    "claim_id": "rtfkt_official_website_https_rtfkt_com_https_rtfkt_com",
+    "supporting_sources": [
+      "https://rtfkt.com"
+    ]
+  }
+]

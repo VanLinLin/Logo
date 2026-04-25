@@ -1,0 +1,203 @@
+{
+  "entity_id": "cole_haan",
+  "display_name": "Cole Haan",
+  "canonical_name": "Cole Haan",
+  "entity_type": "former_owned_brand",
+  "status": "former",
+  "confidence": 0.9,
+  "lifecycle": {
+    "start_year": 1988,
+    "end_year": 2013,
+    "is_current": false
+  },
+  "logo_asset": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole_Haan_Logo.svg",
+    "source": "wikidata_p154",
+    "wikidata_id": "Q4356504",
+    "filename": "Cole Haan Logo.svg",
+    "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+    "note": "Resolved from Wikidata logo image property (P154)."
+  },
+  "narrative": {
+    "origin_story_summary": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+    "founding_purpose_summary": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+    "mission_or_positioning_summary": "American footwear company",
+    "key_milestones": [
+      {
+        "event_id": "cole_haan_2014_today_2014_logo_change",
+        "year": 2014,
+        "event_type": "logo_change",
+        "title": "Logo update: 2014 – Today",
+        "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+        "related_logo_variant_id": "cole_haan_2014_today_2014",
+        "source_refs": [
+          "logo_history"
+        ]
+      }
+    ],
+    "narrative_sources": [
+      "https://en.wikipedia.org/wiki/Cole%20Haan",
+      "https://www.colehaan.com/pages/brand-protection",
+      "https://www.colehaan.com/",
+      "https://en.wikipedia.org/wiki/Cole_Haan",
+      "https://1000logos.net/cole-haan-logo/"
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "cole_haan__start__1988",
+      "entity_id": "cole_haan",
+      "year": 1988,
+      "event_type": "entity_start",
+      "title": "Cole Haan starts / enters graph",
+      "description": "Former Nike-owned brand; sale completed in fiscal 2013.",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q4356504",
+        "https://en.wikipedia.org/wiki/Cole_Haan",
+        "https://1000logos.net/cole-haan-logo/"
+      ]
+    },
+    {
+      "event_id": "nike_inc__formerly_owned_brand__cole_haan__relationship_start__1988",
+      "entity_id": "cole_haan",
+      "year": 1988,
+      "event_type": "relationship_start",
+      "title": "formerly_owned_brand starts",
+      "description": "Relationship formerly_owned_brand between nike_inc and cole_haan starts in 1988.",
+      "related_entity_id": "nike_inc",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q4356504",
+        "https://en.wikipedia.org/wiki/Cole_Haan",
+        "https://1000logos.net/cole-haan-logo/"
+      ]
+    },
+    {
+      "event_id": "cole_haan__end__2013",
+      "entity_id": "cole_haan",
+      "year": 2013,
+      "event_type": "entity_end",
+      "title": "Cole Haan leaves current lifecycle",
+      "description": "Former Nike-owned brand; sale completed in fiscal 2013.",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q4356504",
+        "https://en.wikipedia.org/wiki/Cole_Haan",
+        "https://1000logos.net/cole-haan-logo/"
+      ]
+    },
+    {
+      "event_id": "nike_inc__formerly_owned_brand__cole_haan__relationship_end__2013",
+      "entity_id": "cole_haan",
+      "year": 2013,
+      "event_type": "relationship_end",
+      "title": "formerly_owned_brand ends",
+      "description": "Relationship formerly_owned_brand between nike_inc and cole_haan ends in 2013.",
+      "related_entity_id": "nike_inc",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q4356504",
+        "https://en.wikipedia.org/wiki/Cole_Haan",
+        "https://1000logos.net/cole-haan-logo/"
+      ]
+    },
+    {
+      "event_id": "cole_haan_2014_today_2014_logo_change",
+      "year": 2014,
+      "event_type": "logo_change",
+      "title": "Logo update: 2014 – Today",
+      "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+      "related_logo_variant_id": "cole_haan_2014_today_2014",
+      "source_refs": [
+        "logo_history"
+      ],
+      "entity_id": "cole_haan"
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike_inc",
+        "display_name": "Nike, Inc.",
+        "entity_type": "company",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike_inc__formerly_owned_brand__cole_haan",
+        "source_entity_id": "nike_inc",
+        "target_entity_id": "cole_haan",
+        "relationship_type": "formerly_owned_brand",
+        "status": "former",
+        "confidence": 0.9,
+        "start_year": 1988,
+        "end_year": 2013,
+        "evidence_refs": [
+          "https://www.wikidata.org/wiki/Q4356504",
+          "https://en.wikipedia.org/wiki/Cole_Haan",
+          "https://1000logos.net/cole-haan-logo/"
+        ],
+        "notes": "Former Nike-owned brand; sale completed in fiscal 2013."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike_inc"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "cole_haan__origin_story_summary__https___www_colehaan_com_pages_brand_protection",
+      "entity_id": "cole_haan",
+      "field_name": "origin_story_summary",
+      "value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+      "source_url": "https://www.colehaan.com/pages/brand-protection",
+      "status": "verified",
+      "confidence": 0.9,
+      "evidence_text": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire ."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cole%20Haan",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.colehaan.com/pages/brand-protection",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.colehaan.com/",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://1000logos.net/cole-haan-logo/",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q4356504",
+      "role": "graph_entity_ref"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": null,
+    "selected_sources": null,
+    "source_packets": null,
+    "verification_report": null
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": true,
+    "support_level": null,
+    "verified": true
+  }
+}

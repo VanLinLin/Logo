@@ -1,0 +1,103 @@
+{
+  "role": "wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+  "source_type": "wikipedia",
+  "trust_policy": "allow",
+  "score": 14.2,
+  "title": "Converse (brand) - Wikipedia",
+  "meta_description": null,
+  "headings": [
+    "Contents",
+    "Converse (brand)",
+    "History",
+    "1908–1940: Early years",
+    "1941–2001: War, rise, and bankruptcy",
+    "2002–present: Acquisition by Nike and new headquarters",
+    "Legal issues",
+    "Products"
+  ],
+  "summary": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. [ 3 ] Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. [ 4 ] Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles. Converse's portfolio includes products under the Chuck Taylor All-Stars , Cons, Jack Purcell , One Star, and Star Chevron trademarks. It frequently collaborates on special-edition product releases with other brands such as John Varvatos . The growth of Converse as a casual fashion accessory contributed to $2.4 billion in revenue in 2023. [ 2 ]",
+  "paragraphs": [
+    "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. [ 3 ]",
+    "Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. [ 4 ] Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles.",
+    "Converse's portfolio includes products under the Chuck Taylor All-Stars , Cons, Jack Purcell , One Star, and Star Chevron trademarks. It frequently collaborates on special-edition product releases with other brands such as John Varvatos . The growth of Converse as a casual fashion accessory contributed to $2.4 billion in revenue in 2023. [ 2 ]",
+    "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . [ 5 ] The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu . [ 6 ] [ 5 ] [ 7 ]",
+    "In 1922, basketball player Charles H. \"Chuck\" Taylor walked into Converse complaining of sore feet, and Converse gave him a job as a salesman and ambassador. [ 8 ] He promoted the shoes around the U.S., and in 1932 Taylor's signature was added to the All-Star patch on the high-topped sneakers. He continued this work until shortly before his death in 1969. [ 9 ] Sales for the All-Star soared until 1929 when the company fell into bankruptcy. In 1939, Converse was sold to the Stone Family, who owned Converse until 1972 when the Eltra Corporation proposed an acquisition. [ 6 ]",
+    "When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear, and protective suits for the military. After the war's end, the company resumed production of athletic footwear and chiefly made a high top shoe, in either black or white. [ 6 ] In the 1950s and 1960s, Converse promoted an American image with its Converse Basketball Yearbook. Artist Charles Kerins created cover art that celebrated Converse's role in the lives of high school and college athletes. [ 10 ] In 1957, Converse came out with a low-cut style of All-Stars. By 1966, the shoe was also available in school colors. [ 6 ]"
+  ],
+  "timeline_candidates": [
+    {
+      "year": 1908,
+      "title": "1908–1940: Early years",
+      "description": "1908–1940: Early years",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 190803
+    },
+    {
+      "year": 1908,
+      "title": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , appare",
+      "description": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. [ 3 ]",
+      "event_type": "acquisition",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 190810
+    },
+    {
+      "year": 1908,
+      "title": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . [ 5 ] The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and",
+      "event_type": "brand_milestone",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 190813
+    },
+    {
+      "year": 1922,
+      "title": "In 1922, basketball player Charles H. \"Chuck\" Taylor walked into Converse complaining of sore feet, and Converse gave hi",
+      "description": "In 1922, basketball player Charles H. \"Chuck\" Taylor walked into Converse complaining of sore feet, and Converse gave him a job as a salesman and ambassador. [ 8 ] He promoted the shoes around the U.S., and in 1932 Taylor's signature was added to the All-Star patch on the high-topped sneakers. He continued this work until shortly before his death in 1969. [ 9 ] Sales for the All-Star soared until 1929 when the company fell into bankruptcy. In 1939, Converse was sold to the Stone Family, who owne",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 192214
+    },
+    {
+      "year": 1941,
+      "title": "1941–2001: War, rise, and bankruptcy",
+      "description": "1941–2001: War, rise, and bankruptcy",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 194104
+    },
+    {
+      "year": 1941,
+      "title": "When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear,",
+      "description": "When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear, and protective suits for the military. After the war's end, the company resumed production of athletic footwear and chiefly made a high top shoe, in either black or white. [ 6 ] In the 1950s and 1960s, Converse promoted an American image with its Converse Basketball Yearbook. Artist Charles Kerins created cover art that celebrated Converse's role in the lives of high school an",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 194115
+    },
+    {
+      "year": 1962,
+      "title": "Converse customized shoes for the New York Renaissance (the \"Rens\"), the first all- African-American professional basket",
+      "description": "Converse customized shoes for the New York Renaissance (the \"Rens\"), the first all- African-American professional basketball team. [ 11 ] The shoes were designed to be \"non-skid\", which gave basketball players better grip. [ 12 ] An extra strip of rubber was eventually added to protect the shoes from constant pivoting; this was called the \"pivot button\". [ 13 ] In 1962 , center Wilt Chamberlain of the Philadelphia Warriors scored 100 points in a National Basketball Association (NBA) game while w",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 196216
+    },
+    {
+      "year": 1972,
+      "title": "By the early 1970s, Converse had diversified to include manufacturing sporting goods and industrial products. Converse w",
+      "description": "By the early 1970s, Converse had diversified to include manufacturing sporting goods and industrial products. Converse was acquired by the Eltra Corporation in 1972, and bought out one of its biggest competitors at the time, PF Flyers , from B.F. Goodrich . However, federal courts ruled the sale a monopoly and the deal was subsequently broken up through anti-trust litigation. Converse only retained the trademark rights to the Jack Purcell line, which it still produces. [ 15 ] [ 16 ] The chevron ",
+      "event_type": "logo_change",
+      "source_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "source_kind": "source_packet",
+      "sort_key": 197217
+    }
+  ],
+  "fetched_at_utc": "2026-04-19T02:53:31.086555+00:00"
+}

@@ -1,0 +1,248 @@
+{
+  "entity_id": "foamposite",
+  "display_name": "Foamposite",
+  "canonical_name": "Foamposite",
+  "entity_type": "technology_or_model_family",
+  "status": "verified",
+  "confidence": 0.84,
+  "lifecycle": {
+    "start_year": 1997,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "Nike.com Add one of the most unique sneaker silhouettes to your collection with a pair Foamposites from Nike.com. Nike.com Add one of the most unique sneaker silhouettes to your collection with a pair Foamposites from Nike.com. Foamposites (5) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Foamposite",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://www.footlocker.com/category/shoes/nike/foamposite.html",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "Nike.com Add one of the most unique sneaker silhouettes to your collection with a pair Foamposites from Nike.com. Nike.com Add one of the most unique sneaker silhouettes to your collection with a pair Foamposites from Nike.com. Foamposites (5) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers",
+    "graph_context": [
+      {
+        "claim_id": "foamposite__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "technology_or_model_family"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc."
+      },
+      {
+        "claim_id": "foamposite__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "technology_or_model_family"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "foamposite__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "foamposite__verified_parent__https___www_nike_com_w_foamposite_shoes_5j7dazy7ok",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "support_level": "official"
+        },
+        "status": "verified",
+        "confidence": 0.84,
+        "source_url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "foamposite__start__1997",
+      "entity_id": "foamposite",
+      "year": 1997,
+      "event_type": "entity_start",
+      "title": "Foamposite starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion. Promoted by v3 graph verifier.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Foamposite",
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+      ]
+    },
+    {
+      "event_id": "nike__has_model_family__foamposite__relationship_start__1997",
+      "entity_id": "foamposite",
+      "year": 1997,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and foamposite starts in 1997.",
+      "related_entity_id": "nike",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Foamposite",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+      ]
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_model_family__foamposite",
+        "source_entity_id": "nike",
+        "target_entity_id": "foamposite",
+        "relationship_type": "has_model_family",
+        "status": "verified",
+        "confidence": 0.84,
+        "start_year": 1997,
+        "end_year": null,
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Foamposite",
+          "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+        ],
+        "notes": "Candidate edge discovered from rtfkt context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "foamposite__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "foamposite",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "technology_or_model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...came Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . I..."
+    },
+    {
+      "claim_id": "foamposite__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "foamposite",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "technology_or_model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...ike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "foamposite__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "foamposite",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Foamposite as child of nike."
+    },
+    {
+      "claim_id": "foamposite__verified_parent__https___www_nike_com_w_foamposite_shoes_5j7dazy7ok",
+      "entity_id": "foamposite",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "official"
+      },
+      "source_url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+      "status": "verified",
+      "confidence": 0.84,
+      "evidence_text": "Verifier support for Foamposite as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:nike, hit:collection, hit:shoes"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Foamposite",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://www.footlocker.com/category/shoes/nike/foamposite.html",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes, hit:sneaker, hit:brand"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/foamposite/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/foamposite/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/foamposite/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/foamposite/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "official",
+    "verified": true
+  }
+}

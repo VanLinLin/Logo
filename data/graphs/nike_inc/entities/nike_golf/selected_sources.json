@@ -1,0 +1,22 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/nike-golf",
+    "title": "Nike Nike Golf",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike_Golf",
+    "title": "Nike Golf - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "generated:wikipedia_exact_alias"
+  }
+]

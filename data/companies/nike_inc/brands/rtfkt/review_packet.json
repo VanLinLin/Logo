@@ -1,0 +1,473 @@
+{
+  "brand_id": "rtfkt",
+  "display_name": "RTFKT",
+  "status": "partial",
+  "matched_v1": false,
+  "selected_sources": [
+    {
+      "role": "official_home",
+      "url": "https://rtfkt.com",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "title": "Nike, Inc.",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:RTFKT"
+    }
+  ],
+  "source_packets": [
+    {
+      "role": "official_home",
+      "url": "https://rtfkt.com",
+      "title": "RTFKT",
+      "source_type": "official",
+      "score": 15.7,
+      "headings": [],
+      "summary": "RTFKT official page.",
+      "timeline_candidates": []
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "title": "Nike, Inc. - Wikipedia",
+      "source_type": "wikipedia",
+      "score": 14.2,
+      "headings": [
+        "Contents",
+        "Nike, Inc.",
+        "History",
+        "Acquisitions",
+        "Finance"
+      ],
+      "summary": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "timeline_candidates": [
+        {
+          "year": 1960,
+          "title": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 19",
+          "description": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don't care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don't believe me. In fact, I didn't like the way they felt on my feet. There was no ",
+          "event_type": "historical_note",
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "source_kind": "source_packet",
+          "sort_key": 196014
+        },
+        {
+          "year": 1964,
+          "title": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially ",
+          "description": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs",
+          "event_type": "logo_change",
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "source_kind": "source_packet",
+          "sort_key": 196411
+        },
+        {
+          "year": 1964,
+          "title": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and hi",
+          "description": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]",
+          "event_type": "brand_milestone",
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "source_kind": "source_packet",
+          "sort_key": 196413
+        }
+      ]
+    },
+    {
+      "role": null,
+      "url": "https://rtfkt.com",
+      "title": "RTFKT",
+      "source_type": "official",
+      "score": null,
+      "headings": [],
+      "summary": null,
+      "timeline_candidates": []
+    }
+  ],
+  "timeline_candidates": [
+    {
+      "year": 1960,
+      "title": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 19",
+      "description": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don't care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don't believe me. In fact, I didn't like the way they felt on my feet. There was no ",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    },
+    {
+      "year": 1964,
+      "title": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and hi",
+      "description": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]",
+      "event_type": "brand_milestone",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    },
+    {
+      "year": 1964,
+      "title": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially ",
+      "description": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs",
+      "event_type": "logo_change",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    },
+    {
+      "year": 1965,
+      "title": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales ha",
+      "description": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales had reached $20,000. In 1966, BRS opened its first retail store at 3107 Pico Boulevard in Santa Monica, California . In 1967, due to increasing sales, BRS expanded retail and distribution operations on the East Coast, in Wellesley, Massachusetts . [ 19 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    },
+    {
+      "year": 1971,
+      "title": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would gr",
+      "description": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would grip but be lightweight and increase the runner's speed. Oregon's Hayward Field was transitioning to an artificial surface, and Bowerman wanted a sole which could grip to grass or bark dust without the use of spikes. Bowerman was talking to his wife about this puzzle over breakfast, when the waffle iron idea came into play. [ 20 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    },
+    {
+      "year": 1976,
+      "title": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The follo",
+      "description": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The following year, the agency created the first \"brand ad\" for Nike, called \"There is no finish line\", in which no Nike product was shown. [ 30 ] By 1980, Nike had attained a 50% market share in the US athletic shoe market, and the company went public in December of that year. [ 31 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    },
+    {
+      "year": 2022,
+      "title": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] I",
+      "description": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    },
+    {
+      "year": 2024,
+      "title": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 bi",
+      "description": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. [ 13 ] Previously, in 2017, the Nike brand was valued at $29.6 billion. [ 14 ] Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by total revenue. [ 15 ] The company ranked 239th in the Forbes Global 2000 companies in 2024.",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_kind": "source_packet"
+    }
+  ],
+  "narrative_preview": {
+    "origin_story_summary": "RTFKT official page.",
+    "founding_purpose_summary": "RTFKT official page.",
+    "mission_or_positioning_summary": "RTFKT official page."
+  },
+  "missing_fields": [
+    "missing_logo_history_source"
+  ],
+  "review_flags": [
+    "wikipedia_title_mismatch_possible",
+    "needs_manual_narrative_review",
+    "thin_official_context",
+    "logo_needs_manual_confirmation"
+  ],
+  "recommended_manual_actions": [
+    "人工確認官方品牌指南、媒體包或新聞稿中的 logo 與沿革資訊。",
+    "人工確認 Wikipedia 是否存在正確品牌條目，避免抓到母公司或同名詞條。",
+    "人工查看 official/about/history 頁，補品牌創立初衷與定位描述。"
+  ],
+  "review": {
+    "status": "needs_manual_review",
+    "confidence": 0.45
+  },
+  "verified_facts": [
+    {
+      "brand_id": "rtfkt",
+      "field_name": "official_website",
+      "value": "https://rtfkt.com",
+      "normalized_value": "https://rtfkt.com",
+      "claim_type": "identity",
+      "source_url": "https://rtfkt.com",
+      "source_type": "official",
+      "source_tier": "official",
+      "confidence": 0.8,
+      "evidence_text": "https://rtfkt.com",
+      "evidence_locator": "https://rtfkt.com",
+      "extracted_at_utc": "2026-04-19T02:56:16.833518+00:00",
+      "status": "verified",
+      "claim_id": "rtfkt_official_website_https_rtfkt_com_https_rtfkt_com",
+      "supporting_sources": [
+        "https://rtfkt.com"
+      ]
+    }
+  ],
+  "candidate_claims": [
+    {
+      "brand_id": "rtfkt",
+      "field_name": "wikipedia_title",
+      "value": "Nike,_Inc.",
+      "normalized_value": "nike,_inc.",
+      "claim_type": "identity",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.35,
+      "evidence_text": "Nike,_Inc.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833537+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_wikipedia_title_nike__inc_https_en_wikipedia_org_wiki_nike__inc"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "origin_summary",
+      "value": "RTFKT official page.",
+      "normalized_value": "RTFKT official page.",
+      "claim_type": "narrative",
+      "source_url": "https://rtfkt.com",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "RTFKT official page.",
+      "evidence_locator": "https://rtfkt.com",
+      "extracted_at_utc": "2026-04-19T02:56:16.833566+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_origin_summary_rtfkt_official_page_https_rtfkt_com"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "founding_year",
+      "value": 2022,
+      "normalized_value": 2022,
+      "claim_type": "history",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, Inc. - Wikipedia Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company ta",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833620+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_founding_year_2022_https_en_wikipedia_org_wiki_nike__inc"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "origin_summary",
+      "value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "normalized_value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "claim_type": "narrative",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833625+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_origin_summary_nike_inc_a_is_an_american_athletic_footwear_and_apparel_corporation_headquartered_near_beaverton_oregon_6_it_is_the_world_s_largest_supplier_of_athletic_shoes_"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1960,
+        "title": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 19",
+        "description": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don't care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don't believe me. In fact, I didn't like the way they felt on my feet. There was no ",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196014
+      },
+      "normalized_value": "{'year': 1960, 'title': 'According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 19', 'description': 'According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don\\'t care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don\\'t believe me. In fact, I didn\\'t like the way they felt on my feet. There was no ', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196014}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don't care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don't believe me. In fact, I didn't like the way they felt on my feet. There was no ",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833654+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_1960_title_according_to_otis_davis_a_university_of_oregon_student_athlete_coached_by_bowerman_and_olympic_gold_medalist_at_the_19_description_according_to"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1964,
+        "title": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially ",
+        "description": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs",
+        "event_type": "logo_change",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196411
+      },
+      "normalized_value": "{'year': 1964, 'title': 'The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially ', 'description': 'The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs', 'event_type': 'logo_change', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196411}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833672+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_1964_title_the_company_was_founded_on_january_25_1964_as_blue_ribbon_sports_by_bill_bowerman_and_phil_knight_and_officially_description_the_company_was_fo"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1964,
+        "title": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and hi",
+        "description": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]",
+        "event_type": "brand_milestone",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196413
+      },
+      "normalized_value": "{'year': 1964, 'title': 'Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and hi', 'description': \"Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]\", 'event_type': 'brand_milestone', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196413}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833689+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_1964_title_nike_originally_known_as_blue_ribbon_sports_brs_was_founded_by_university_of_oregon_track_athlete_phil_knight_and_hi_description_nike_originall"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1965,
+        "title": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales ha",
+        "description": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales had reached $20,000. In 1966, BRS opened its first retail store at 3107 Pico Boulevard in Santa Monica, California . In 1967, due to increasing sales, BRS expanded retail and distribution operations on the East Coast, in Wellesley, Massachusetts . [ 19 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196515
+      },
+      "normalized_value": "{'year': 1965, 'title': 'In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales ha', 'description': 'In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales had reached $20,000. In 1966, BRS opened its first retail store at 3107 Pico Boulevard in Santa Monica, California . In 1967, due to increasing sales, BRS expanded retail and distribution operations on the East Coast, in Wellesley, Massachusetts . [ 19 ]', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196515}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales had reached $20,000. In 1966, BRS opened its first retail store at 3107 Pico Boulevard in Santa Monica, California . In 1967, due to increasing sales, BRS expanded retail and distribution operations on the East Coast, in Wellesley, Massachusetts . [ 19 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833702+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_1965_title_in_its_first_year_in_business_brs_sold_1_300_pairs_of_japanese_running_shoes_grossing_8_000_18_by_1965_sales_ha_description_in_its_first_year_i"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1971,
+        "title": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would gr",
+        "description": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would grip but be lightweight and increase the runner's speed. Oregon's Hayward Field was transitioning to an artificial surface, and Bowerman wanted a sole which could grip to grass or bark dust without the use of spikes. Bowerman was talking to his wife about this puzzle over breakfast, when the waffle iron idea came into play. [ 20 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 197116
+      },
+      "normalized_value": "{'year': 1971, 'title': \"In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would gr\", 'description': \"In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would grip but be lightweight and increase the runner's speed. Oregon's Hayward Field was transitioning to an artificial surface, and Bowerman wanted a sole which could grip to grass or bark dust without the use of spikes. Bowerman was talking to his wife about this puzzle over breakfast, when the waffle iron idea came into play. [ 20 ]\", 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 197116}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would grip but be lightweight and increase the runner's speed. Oregon's Hayward Field was transitioning to an artificial surface, and Bowerman wanted a sole which could grip to grass or bark dust without the use of spikes. Bowerman was talking to his wife about this puzzle over breakfast, when the waffle iron idea came into play. [ 20 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833716+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_1971_title_in_1971_bowerman_used_his_wife_s_waffle_iron_to_experiment_on_rubber_to_create_a_new_sole_for_track_shoes_that_would_gr_description_in_1971_bow"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1976,
+        "title": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The follo",
+        "description": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The following year, the agency created the first \"brand ad\" for Nike, called \"There is no finish line\", in which no Nike product was shown. [ 30 ] By 1980, Nike had attained a 50% market share in the US athletic shoe market, and the company went public in December of that year. [ 31 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 197617
+      },
+      "normalized_value": "{'year': 1976, 'title': 'In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The follo', 'description': 'In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The following year, the agency created the first \"brand ad\" for Nike, called \"There is no finish line\", in which no Nike product was shown. [ 30 ] By 1980, Nike had attained a 50% market share in the US athletic shoe market, and the company went public in December of that year. [ 31 ]', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 197617}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The following year, the agency created the first \"brand ad\" for Nike, called \"There is no finish line\", in which no Nike product was shown. [ 30 ] By 1980, Nike had attained a 50% market share in the US athletic shoe market, and the company went public in December of that year. [ 31 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833731+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_1976_title_in_1976_the_company_hired_john_brown_and_partners_based_in_seattle_as_its_first_advertising_agency_30_the_follo_description_in_1976_the_company"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2022,
+        "title": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] I",
+        "description": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 202210
+      },
+      "normalized_value": "{'year': 2022, 'title': 'Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] I', 'description': \"Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ]\", 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 202210}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833746+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_2022_title_nike_inc_a_is_an_american_athletic_footwear_and_apparel_corporation_headquartered_near_beaverton_oregon_6_i_description_nike_inc_a_is_an_americ"
+    },
+    {
+      "brand_id": "rtfkt",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2024,
+        "title": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 bi",
+        "description": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. [ 13 ] Previously, in 2017, the Nike brand was valued at $29.6 billion. [ 14 ] Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by total revenue. [ 15 ] The company ranked 239th in the Forbes Global 2000 companies in 2024.",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 202412
+      },
+      "normalized_value": "{'year': 2024, 'title': 'As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 bi', 'description': 'As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. [ 13 ] Previously, in 2017, the Nike brand was valued at $29.6 billion. [ 14 ] Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by total revenue. [ 15 ] The company ranked 239th in the Forbes Global 2000 companies in 2024.', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 202412}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. [ 13 ] Previously, in 2017, the Nike brand was valued at $29.6 billion. [ 14 ] Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by total revenue. [ 15 ] The company ranked 239th in the Forbes Global 2000 companies in 2024.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:56:16.833758+00:00",
+      "status": "pending",
+      "claim_id": "rtfkt_timeline_event_year_2024_title_as_of_2024_update_it_employed_83_700_people_worldwide_12_in_2020_the_brand_alone_was_valued_in_excess_of_32_bi_description_as_of_2024_update_it"
+    }
+  ],
+  "conflicts": [],
+  "crawl_summary": {
+    "root_url": "https://rtfkt.com",
+    "retained_count": 1,
+    "dropped_count": 0,
+    "backend": "crawl4ai_or_requests",
+    "backend_notes": [
+      "crawl4ai_subprocess_returncode:0",
+      "crawl4ai_subprocess_success_html"
+    ]
+  }
+}

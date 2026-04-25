@@ -1,0 +1,110 @@
+[
+  {
+    "url": "https://www.hurley.com/",
+    "title": "Official website",
+    "snippet": "Seed official website from entity resolution.",
+    "role": "official_home",
+    "query": "seed:official",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.hurley.com",
+    "score": 15.7,
+    "selection_reason": "role:official_home, type:official, hit:official"
+  },
+  {
+    "url": "https://www.hurley.com/pages/about-world-of-hurley",
+    "title": "WORLD OF HURLEY",
+    "snippet": "Discovered from official site navigation.",
+    "role": "official_about",
+    "query": "generated:official_site_navigation",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.hurley.com",
+    "score": 15.7,
+    "selection_reason": "role:official_about, type:official, hit:about"
+  },
+  {
+    "url": "https://www.hurley.com/pages/about",
+    "title": "About Us",
+    "snippet": "Discovered from official site navigation.",
+    "role": "official_about",
+    "query": "generated:official_site_navigation",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.hurley.com",
+    "score": 15.7,
+    "selection_reason": "role:official_about, type:official, hit:about"
+  },
+  {
+    "url": "https://www.hurley.com/blogs/news",
+    "title": "Blog",
+    "snippet": "Discovered from official site navigation.",
+    "role": "official_about",
+    "query": "generated:official_site_navigation",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.hurley.com",
+    "score": 14.5,
+    "selection_reason": "role:official_about, type:official"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Hurley_International",
+    "title": "Hurley International",
+    "snippet": "Business Manager Joe Knoernschild) as \"Hurley Surfboards// International Pro Designs\" (I.P.D.). Hurley worked for five years as a surf board shaper for various",
+    "role": "wikipedia",
+    "query": "wikipedia:Hurley International",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_Hurley",
+    "title": "Elizabeth Hurley",
+    "snippet": "Vanessa Kensington in Austin Powers: International Man of Mystery (1997) and as the Devil in Bedazzled (2000). Hurley's television roles include the E! original",
+    "role": "wikipedia",
+    "query": "wikipedia:Hurley International",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Hurley_(album)",
+    "title": "Hurley (album)",
+    "snippet": "Hurley is the eighth studio album by American rock band Weezer, released on September 10, 2010. It is Weezer's only album released by Epitaph Records.",
+    "role": "wikipedia",
+    "query": "wikipedia:Hurley International",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Hurley",
+    "title": "Hurley",
+    "snippet": "hurley in Wiktionary, the free dictionary. Hurley may refer to: Hurley , Berkshire, a village and civil parish Hurley , Warwickshire, a village Hurley Common",
+    "role": "wikipedia",
+    "query": "wikipedia:Hurley International",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Doug_Hurley",
+    "title": "Doug Hurley",
+    "snippet": "Douglas Gerald Hurley (born October 21, 1966) is an American engineer, former Marine Corps pilot, and former NASA astronaut. He piloted Space Shuttle missions",
+    "role": "wikipedia",
+    "query": "wikipedia:Hurley International",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  }
+]

@@ -1,0 +1,1182 @@
+{
+  "brand_id": "nike",
+  "display_name": "Nike",
+  "status": "ok",
+  "matched_v1": true,
+  "selected_sources": [
+    {
+      "role": "official_home",
+      "url": "https://www.nike.com/",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "title": "Nike, Inc.",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:Nike, Inc."
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/nike-logo/",
+      "title": "Nike logo history",
+      "source_type": "logo_history",
+      "trust_policy": "allow",
+      "score": 13.9,
+      "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+      "query": "generated:logo_history_alias"
+    }
+  ],
+  "source_packets": [
+    {
+      "role": "official_home",
+      "url": "https://www.nike.com/",
+      "title": "Nike 官方商店。Nike TW",
+      "source_type": "official",
+      "score": 15.7,
+      "headings": [
+        "熱血登場",
+        "'HURT FEELINGS'",
+        "馬力全開",
+        "穿對的鞋訓練",
+        "征服各種地形"
+      ],
+      "summary": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "timeline_candidates": [
+        {
+          "year": 2016,
+          "title": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+          "description": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+          "event_type": "historical_note",
+          "source_url": "https://www.nike.com/",
+          "source_kind": "source_packet",
+          "sort_key": 201610
+        }
+      ]
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "title": "Nike, Inc. - Wikipedia",
+      "source_type": "wikipedia",
+      "score": 14.2,
+      "headings": [
+        "Contents",
+        "Nike, Inc.",
+        "History",
+        "Acquisitions",
+        "Finance"
+      ],
+      "summary": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "timeline_candidates": [
+        {
+          "year": 1960,
+          "title": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 19",
+          "description": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don't care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don't believe me. In fact, I didn't like the way they felt on my feet. There was no ",
+          "event_type": "historical_note",
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "source_kind": "source_packet",
+          "sort_key": 196014
+        },
+        {
+          "year": 1964,
+          "title": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially ",
+          "description": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs",
+          "event_type": "logo_change",
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "source_kind": "source_packet",
+          "sort_key": 196411
+        },
+        {
+          "year": 1964,
+          "title": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and hi",
+          "description": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]",
+          "event_type": "brand_milestone",
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "source_kind": "source_packet",
+          "sort_key": 196413
+        }
+      ]
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/nike-logo/",
+      "title": "Nike Logo and symbol, meaning, history, PNG, brand",
+      "source_type": "logo_history",
+      "score": 13.9,
+      "headings": [
+        "Nike Logo",
+        "Meaning and history",
+        "1964 – 1971",
+        "1971 – Today",
+        "1971 – 1976"
+      ],
+      "summary": "The minimalistic tick that represents the Nike brand needs no additional introduction, because it is recognizable by everyone, which means that the legendary The Swoosh is one of the most popular logos in the modern history of visual design. And the story of the creation of this emblem is as interesting and simple as the story of the founding of the brand itself. Nike began with the introduction of Phil Knight and Bill Bowerman. Phil was a middle-distance runner and Bill was a track and field coach at the University of Oregon. Their acquaintance was the beginning of the story called Nike. Now let’s go through it all in order. What is the symbol of Nike? The symbol of Nike is an iconic Nike Swoosh, one of the most popular and successful emblems, created in the 20th century. The swoosh can be seen in various colors, yet in any shade, it looks sleek, achy, and powerful. This symbol stands for motion and speed, representing the wing of the goddess Nike, the Ancient Greek goddess of victory, who gave the name to the brand.",
+      "timeline_candidates": [
+        {
+          "year": 1957,
+          "title": "The creators of the Nike brand met in 1957 at the University of Oregon. Phil Knight enrolled at the University of Oregon",
+          "description": "The creators of the Nike brand met in 1957 at the University of Oregon. Phil Knight enrolled at the University of Oregon to be on the team of a legendary coach, Bill Bowerman, who had produced many Olympic champions from the university’s student body, focusing on their all-around development, not just physical training. Sharing the same values and vision of life, guys made friends quite fast.",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/nike-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 195713
+        },
+        {
+          "year": 1962,
+          "title": "In addition to unique training, Bill Bowerman introduced a huge number of other innovations. He was looking for the most",
+          "description": "In addition to unique training, Bill Bowerman introduced a huge number of other innovations. He was looking for the most comfortable shoes for athletes and even modernized them himself. And Phil Knight, for his part, had a serious interest in entrepreneurship. After studying the market, he came across a Japanese manufacturer of Onitsuka Tiger sneakers, which were of the highest quality and not too expensive. In 1962, Phil traveled to Japan, where he bought a test batch of these sneakers. In orde",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/nike-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 196214
+        },
+        {
+          "year": 1964,
+          "title": "1964 – 1971",
+          "description": "1964 – 1971",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/nike-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 196402
+        }
+      ]
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.nike.com.cn/",
+      "title": "耐克Nike-耐克(Nike)中国官网-NIKE 中文官方网站",
+      "source_type": "official",
+      "score": 0.0,
+      "headings": [
+        "主角登场",
+        "AFTER DARK TOUR 女子夜跑系列",
+        "耐高超新星篮球系列",
+        "'HURT FEELINGS' 史诗逆转",
+        "NIKE MOON SHOE"
+      ],
+      "summary": "登录耐克Nike中国官方网站,这里有最新的运动训练理念,自由畅快的购物体验以及更多耐克Nike最新产品信息,人气尖货集结耐克Nike官网,即刻登录耐克NIKE中文官方网站轻松GET潮流时尚穿搭.Just Do It.",
+      "timeline_candidates": []
+    },
+    {
+      "role": null,
+      "url": "https://www.nike.com",
+      "title": "Nike 官方商店。Nike TW",
+      "source_type": "official",
+      "score": null,
+      "headings": [
+        "熱血登場",
+        "'HURT FEELINGS'",
+        "馬力全開",
+        "穿對的鞋訓練",
+        "精選"
+      ],
+      "summary": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "timeline_candidates": [
+        {
+          "year": 2016,
+          "title": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+          "description": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+          "event_type": "historical_note",
+          "source_url": "https://www.nike.com",
+          "source_kind": "official_crawl",
+          "sort_key": 201608
+        }
+      ]
+    }
+  ],
+  "timeline_candidates": [
+    {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "nike_1971_1976_1971_logo_change",
+      "year": 1971,
+      "event_type": "logo_change",
+      "title": "Logo update: 1971 – 1976",
+      "description": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models.",
+      "related_logo_variant_id": "nike_1971_1976_1971",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "nike_1971_today_1971_logo_change",
+      "year": 1971,
+      "event_type": "logo_change",
+      "title": "Logo update: 1971 – Today",
+      "description": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality.",
+      "related_logo_variant_id": "nike_1971_today_1971",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "nike_1976_today_1976_logo_change",
+      "year": 1976,
+      "event_type": "logo_change",
+      "title": "Logo update: 1976 – Today",
+      "description": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look.",
+      "related_logo_variant_id": "nike_1976_today_1976",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    {
+      "event_id": "nike_acquisitions_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Acquisitions",
+      "description": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007.",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    {
+      "event_id": "nike_finance_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Finance",
+      "description": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    {
+      "event_id": "nike_logo_evolution_unknown",
+      "year": null,
+      "event_type": "logo_change",
+      "title": "Logo evolution",
+      "description": "",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    }
+  ],
+  "narrative_preview": {
+    "origin_story_summary": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+    "founding_purpose_summary": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007. Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+    "mission_or_positioning_summary": "American athletic equipment company"
+  },
+  "missing_fields": [],
+  "review_flags": [
+    "thin_official_context"
+  ],
+  "recommended_manual_actions": [
+    "人工查看 official/about/history 頁，補品牌創立初衷與定位描述。"
+  ],
+  "review": {
+    "status": "needs_manual_review",
+    "confidence": 0.7
+  },
+  "verified_facts": [
+    {
+      "brand_id": "nike",
+      "field_name": "official_website",
+      "value": "https://www.nike.com/",
+      "normalized_value": "https://www.nike.com",
+      "claim_type": "identity",
+      "source_url": "https://www.nike.com/",
+      "source_type": "official",
+      "source_tier": "official",
+      "confidence": 0.8,
+      "evidence_text": "https://www.nike.com/",
+      "evidence_locator": "https://www.nike.com/",
+      "extracted_at_utc": "2026-04-19T02:54:38.398928+00:00",
+      "status": "verified",
+      "claim_id": "nike_official_website_https_www_nike_com_https_www_nike_com",
+      "supporting_sources": [
+        "https://www.nike.com/",
+        "https://www.nike.com"
+      ]
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "wikipedia_title",
+      "value": "Nike, Inc.",
+      "normalized_value": "nike, inc.",
+      "claim_type": "identity",
+      "source_url": "https://en.wikipedia.org/wiki/Nike, Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "Nike, Inc.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike, Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.398974+00:00",
+      "status": "verified",
+      "claim_id": "nike_wikipedia_title_nike_inc_https_en_wikipedia_org_wiki_nike_inc"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "founding_year",
+      "value": 2016,
+      "normalized_value": 2016,
+      "claim_type": "history",
+      "source_url": "https://www.nike.com/",
+      "source_type": "official",
+      "source_tier": "official",
+      "confidence": 0.65,
+      "evidence_text": "Nike 官方商店。Nike TW 2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。 熱血登場 'HURT FEELINGS' 馬力全開 穿對的鞋訓練 征服各種地形 矚目焦點 Africa Americas 2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "evidence_locator": "https://www.nike.com/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399007+00:00",
+      "status": "verified",
+      "claim_id": "nike_founding_year_2016_https_www_nike_com",
+      "supporting_sources": [
+        "https://www.nike.com"
+      ]
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "official_websites",
+      "value": [
+        "https://www.nike.com/"
+      ],
+      "normalized_value": [
+        "https://www.nike.com"
+      ],
+      "claim_type": "identity",
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.8,
+      "evidence_text": "Official websites imported from v1 brand record.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399448+00:00",
+      "status": "verified",
+      "claim_id": "nike_official_websites_https_www_nike_com_https_en_wikipedia_org_wiki_nike_2c_20inc"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "origin_summary",
+      "value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+      "normalized_value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+      "claim_type": "narrative",
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399453+00:00",
+      "status": "verified",
+      "claim_id": "nike_origin_summary_nike_inc_a_is_an_american_athletic_footwear_and_apparel_corporation_headquartered_near_beaverton_oregon_it_is_the_world_s_largest_supplier_of_athletic_shoes_and"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "normalized_value": "{'event_id': 'nike_1964_1971_1964_logo_change', 'year': 1964, 'event_type': 'logo_change', 'title': 'Logo update: 1964 – 1971', 'description': 'Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.', 'related_logo_variant_id': 'nike_1964_1971_1964', 'source_refs': ['logo_history']}",
+      "claim_type": "timeline_event",
+      "source_url": "logo_history",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "evidence_locator": "logo_history",
+      "extracted_at_utc": "2026-04-19T02:54:38.399478+00:00",
+      "status": "verified",
+      "claim_id": "nike_timeline_event_event_id_nike_1964_1971_1964_logo_change_year_1964_event_type_logo_change_title_logo_update_1964_1971_description_before_the_swoosh_badge_and_the_nike_brand_its"
+    }
+  ],
+  "candidate_claims": [
+    {
+      "brand_id": "nike",
+      "field_name": "logo_history_source",
+      "value": "https://1000logos.net/nike-logo/",
+      "normalized_value": "https://1000logos.net/nike-logo/",
+      "claim_type": "source",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.6950000000000001,
+      "evidence_text": "Nike logo history",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.398979+00:00",
+      "status": "pending",
+      "claim_id": "nike_logo_history_source_https_1000logos_net_nike_logo_https_1000logos_net_nike_logo"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "origin_summary",
+      "value": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "normalized_value": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "claim_type": "narrative",
+      "source_url": "https://www.nike.com/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "evidence_locator": "https://www.nike.com/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399011+00:00",
+      "status": "pending",
+      "claim_id": "nike_origin_summary_2016_nba_3_1_https_www_nike_com",
+      "supporting_sources": [
+        "https://www.nike.com"
+      ]
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2016,
+        "title": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+        "description": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+        "event_type": "historical_note",
+        "source_url": "https://www.nike.com/",
+        "source_kind": "source_packet",
+        "sort_key": 201610
+      },
+      "normalized_value": "{'year': 2016, 'title': '2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。', 'description': '2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。', 'event_type': 'historical_note', 'source_url': 'https://www.nike.com/', 'source_kind': 'source_packet', 'sort_key': 201610}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.nike.com/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "evidence_locator": "https://www.nike.com/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399022+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_2016_title_2016_nba_3_1_description_2016_nba_3_1_event_type_historical_note_source_url_https_www_nike_com_source_kind_source_packet_sort_key_201610_https_w"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "origin_summary",
+      "value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "normalized_value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "claim_type": "narrative",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399071+00:00",
+      "status": "pending",
+      "claim_id": "nike_origin_summary_nike_inc_a_is_an_american_athletic_footwear_and_apparel_corporation_headquartered_near_beaverton_oregon_6_it_is_the_world_s_largest_supplier_of_athletic_shoes_a"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1960,
+        "title": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 19",
+        "description": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don't care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don't believe me. In fact, I didn't like the way they felt on my feet. There was no ",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196014
+      },
+      "normalized_value": "{'year': 1960, 'title': 'According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 19', 'description': 'According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don\\'t care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don\\'t believe me. In fact, I didn\\'t like the way they felt on my feet. There was no ', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196014}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "According to Otis Davis , a University of Oregon student-athlete coached by Bowerman and Olympic gold medalist at the 1960 Summer Olympics , his coach made the first pair of Nike shoes for him, contradicting a claim that they were made for Phil Knight. According to Davis, \"I told Tom Brokaw that I was the first. I don't care what all the billionaires say. Bill Bowerman made the first pair of shoes for me. People don't believe me. In fact, I didn't like the way they felt on my feet. There was no ",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399100+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1960_title_according_to_otis_davis_a_university_of_oregon_student_athlete_coached_by_bowerman_and_olympic_gold_medalist_at_the_19_description_according_to_"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1964,
+        "title": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially ",
+        "description": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs",
+        "event_type": "logo_change",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196411
+      },
+      "normalized_value": "{'year': 1964, 'title': 'The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially ', 'description': 'The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs', 'event_type': 'logo_change', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196411}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399120+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1964_title_the_company_was_founded_on_january_25_1964_as_blue_ribbon_sports_by_bill_bowerman_and_phil_knight_and_officially_description_the_company_was_fou"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1964,
+        "title": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and hi",
+        "description": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]",
+        "event_type": "brand_milestone",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196413
+      },
+      "normalized_value": "{'year': 1964, 'title': 'Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and hi', 'description': \"Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]\", 'event_type': 'brand_milestone', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196413}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, originally known as Blue Ribbon Sports (BRS), was founded by University of Oregon track athlete Phil Knight and his coach, Bill Bowerman , on January 25, 1964. [ 16 ] The company initially operated in Eugene, Oregon , as a distributor for Japanese shoemaker Onitsuka Tiger , making most sales at track meets out of Knight's automobile. [ 16 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399138+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1964_title_nike_originally_known_as_blue_ribbon_sports_brs_was_founded_by_university_of_oregon_track_athlete_phil_knight_and_hi_description_nike_originally"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1965,
+        "title": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales ha",
+        "description": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales had reached $20,000. In 1966, BRS opened its first retail store at 3107 Pico Boulevard in Santa Monica, California . In 1967, due to increasing sales, BRS expanded retail and distribution operations on the East Coast, in Wellesley, Massachusetts . [ 19 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 196515
+      },
+      "normalized_value": "{'year': 1965, 'title': 'In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales ha', 'description': 'In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales had reached $20,000. In 1966, BRS opened its first retail store at 3107 Pico Boulevard in Santa Monica, California . In 1967, due to increasing sales, BRS expanded retail and distribution operations on the East Coast, in Wellesley, Massachusetts . [ 19 ]', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 196515}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In its first year in business, BRS sold 1,300 pairs of Japanese running shoes, grossing $8,000. [ 18 ] By 1965, sales had reached $20,000. In 1966, BRS opened its first retail store at 3107 Pico Boulevard in Santa Monica, California . In 1967, due to increasing sales, BRS expanded retail and distribution operations on the East Coast, in Wellesley, Massachusetts . [ 19 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399152+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1965_title_in_its_first_year_in_business_brs_sold_1_300_pairs_of_japanese_running_shoes_grossing_8_000_18_by_1965_sales_ha_description_in_its_first_year_in"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1971,
+        "title": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would gr",
+        "description": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would grip but be lightweight and increase the runner's speed. Oregon's Hayward Field was transitioning to an artificial surface, and Bowerman wanted a sole which could grip to grass or bark dust without the use of spikes. Bowerman was talking to his wife about this puzzle over breakfast, when the waffle iron idea came into play. [ 20 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 197116
+      },
+      "normalized_value": "{'year': 1971, 'title': \"In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would gr\", 'description': \"In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would grip but be lightweight and increase the runner's speed. Oregon's Hayward Field was transitioning to an artificial surface, and Bowerman wanted a sole which could grip to grass or bark dust without the use of spikes. Bowerman was talking to his wife about this puzzle over breakfast, when the waffle iron idea came into play. [ 20 ]\", 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 197116}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1971, Bowerman used his wife's waffle iron to experiment on rubber to create a new sole for track shoes that would grip but be lightweight and increase the runner's speed. Oregon's Hayward Field was transitioning to an artificial surface, and Bowerman wanted a sole which could grip to grass or bark dust without the use of spikes. Bowerman was talking to his wife about this puzzle over breakfast, when the waffle iron idea came into play. [ 20 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399168+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1971_title_in_1971_bowerman_used_his_wife_s_waffle_iron_to_experiment_on_rubber_to_create_a_new_sole_for_track_shoes_that_would_gr_description_in_1971_bowe"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1976,
+        "title": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The follo",
+        "description": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The following year, the agency created the first \"brand ad\" for Nike, called \"There is no finish line\", in which no Nike product was shown. [ 30 ] By 1980, Nike had attained a 50% market share in the US athletic shoe market, and the company went public in December of that year. [ 31 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 197617
+      },
+      "normalized_value": "{'year': 1976, 'title': 'In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The follo', 'description': 'In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The following year, the agency created the first \"brand ad\" for Nike, called \"There is no finish line\", in which no Nike product was shown. [ 30 ] By 1980, Nike had attained a 50% market share in the US athletic shoe market, and the company went public in December of that year. [ 31 ]', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 197617}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency . [ 30 ] The following year, the agency created the first \"brand ad\" for Nike, called \"There is no finish line\", in which no Nike product was shown. [ 30 ] By 1980, Nike had attained a 50% market share in the US athletic shoe market, and the company went public in December of that year. [ 31 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399185+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1976_title_in_1976_the_company_hired_john_brown_and_partners_based_in_seattle_as_its_first_advertising_agency_30_the_follo_description_in_1976_the_company_"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2022,
+        "title": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] I",
+        "description": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 202210
+      },
+      "normalized_value": "{'year': 2022, 'title': 'Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] I', 'description': \"Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ]\", 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 202210}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399201+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_2022_title_nike_inc_a_is_an_american_athletic_footwear_and_apparel_corporation_headquartered_near_beaverton_oregon_6_i_description_nike_inc_a_is_an_america"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2024,
+        "title": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 bi",
+        "description": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. [ 13 ] Previously, in 2017, the Nike brand was valued at $29.6 billion. [ 14 ] Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by total revenue. [ 15 ] The company ranked 239th in the Forbes Global 2000 companies in 2024.",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "source_kind": "source_packet",
+        "sort_key": 202412
+      },
+      "normalized_value": "{'year': 2024, 'title': 'As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 bi', 'description': 'As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. [ 13 ] Previously, in 2017, the Nike brand was valued at $29.6 billion. [ 14 ] Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by total revenue. [ 15 ] The company ranked 239th in the Forbes Global 2000 companies in 2024.', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Nike,_Inc.', 'source_kind': 'source_packet', 'sort_key': 202412}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "As of 2024, [update] it employed 83,700 people worldwide. [ 12 ] In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. [ 13 ] Previously, in 2017, the Nike brand was valued at $29.6 billion. [ 14 ] Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by total revenue. [ 15 ] The company ranked 239th in the Forbes Global 2000 companies in 2024.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "extracted_at_utc": "2026-04-19T02:54:38.399220+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_2024_title_as_of_2024_update_it_employed_83_700_people_worldwide_12_in_2020_the_brand_alone_was_valued_in_excess_of_32_bi_description_as_of_2024_update_it_"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "origin_summary",
+      "value": "The minimalistic tick that represents the Nike brand needs no additional introduction, because it is recognizable by everyone, which means that the legendary The Swoosh is one of the most popular logos in the modern history of visual design. And the story of the creation of this emblem is as interesting and simple as the story of the founding of the brand itself. Nike began with the introduction of Phil Knight and Bill Bowerman. Phil was a middle-distance runner and Bill was a track and field coach at the University of Oregon. Their acquaintance was the beginning of the story called Nike. Now let’s go through it all in order. What is the symbol of Nike? The symbol of Nike is an iconic Nike Swoosh, one of the most popular and successful emblems, created in the 20th century. The swoosh can be seen in various colors, yet in any shade, it looks sleek, achy, and powerful. This symbol stands for motion and speed, representing the wing of the goddess Nike, the Ancient Greek goddess of victory, who gave the name to the brand.",
+      "normalized_value": "The minimalistic tick that represents the Nike brand needs no additional introduction, because it is recognizable by everyone, which means that the legendary The Swoosh is one of the most popular logos in the modern history of visual design. And the story of the creation of this emblem is as interesting and simple as the story of the founding of the brand itself. Nike began with the introduction of Phil Knight and Bill Bowerman. Phil was a middle-distance runner and Bill was a track and field coach at the University of Oregon. Their acquaintance was the beginning of the story called Nike. Now let’s go through it all in order. What is the symbol of Nike? The symbol of Nike is an iconic Nike Swoosh, one of the most popular and successful emblems, created in the 20th century. The swoosh can be seen in various colors, yet in any shade, it looks sleek, achy, and powerful. This symbol stands for motion and speed, representing the wing of the goddess Nike, the Ancient Greek goddess of victory, who gave the name to the brand.",
+      "claim_type": "narrative",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The minimalistic tick that represents the Nike brand needs no additional introduction, because it is recognizable by everyone, which means that the legendary The Swoosh is one of the most popular logos in the modern history of visual design. And the story of the creation of this emblem is as interesting and simple as the story of the founding of the brand itself. Nike began with the introduction of Phil Knight and Bill Bowerman. Phil was a middle-distance runner and Bill was a track and field coach at the University of Oregon. Their acquaintance was the beginning of the story called Nike. Now let’s go through it all in order. What is the symbol of Nike? The symbol of Nike is an iconic Nike Swoosh, one of the most popular and successful emblems, created in the 20th century. The swoosh can be seen in various colors, yet in any shade, it looks sleek, achy, and powerful. This symbol stands for motion and speed, representing the wing of the goddess Nike, the Ancient Greek goddess of victory, who gave the name to the brand.",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399285+00:00",
+      "status": "pending",
+      "claim_id": "nike_origin_summary_the_minimalistic_tick_that_represents_the_nike_brand_needs_no_additional_introduction_because_it_is_recognizable_by_everyone_which_means_that_the_legendary_the_"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1957,
+        "title": "The creators of the Nike brand met in 1957 at the University of Oregon. Phil Knight enrolled at the University of Oregon",
+        "description": "The creators of the Nike brand met in 1957 at the University of Oregon. Phil Knight enrolled at the University of Oregon to be on the team of a legendary coach, Bill Bowerman, who had produced many Olympic champions from the university’s student body, focusing on their all-around development, not just physical training. Sharing the same values and vision of life, guys made friends quite fast.",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 195713
+      },
+      "normalized_value": "{'year': 1957, 'title': 'The creators of the Nike brand met in 1957 at the University of Oregon. Phil Knight enrolled at the University of Oregon', 'description': 'The creators of the Nike brand met in 1957 at the University of Oregon. Phil Knight enrolled at the University of Oregon to be on the team of a legendary coach, Bill Bowerman, who had produced many Olympic champions from the university’s student body, focusing on their all-around development, not just physical training. Sharing the same values and vision of life, guys made friends quite fast.', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 195713}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The creators of the Nike brand met in 1957 at the University of Oregon. Phil Knight enrolled at the University of Oregon to be on the team of a legendary coach, Bill Bowerman, who had produced many Olympic champions from the university’s student body, focusing on their all-around development, not just physical training. Sharing the same values and vision of life, guys made friends quite fast.",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399311+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1957_title_the_creators_of_the_nike_brand_met_in_1957_at_the_university_of_oregon_phil_knight_enrolled_at_the_university_of_oregon_description_the_creators"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1962,
+        "title": "In addition to unique training, Bill Bowerman introduced a huge number of other innovations. He was looking for the most",
+        "description": "In addition to unique training, Bill Bowerman introduced a huge number of other innovations. He was looking for the most comfortable shoes for athletes and even modernized them himself. And Phil Knight, for his part, had a serious interest in entrepreneurship. After studying the market, he came across a Japanese manufacturer of Onitsuka Tiger sneakers, which were of the highest quality and not too expensive. In 1962, Phil traveled to Japan, where he bought a test batch of these sneakers. In orde",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 196214
+      },
+      "normalized_value": "{'year': 1962, 'title': 'In addition to unique training, Bill Bowerman introduced a huge number of other innovations. He was looking for the most', 'description': 'In addition to unique training, Bill Bowerman introduced a huge number of other innovations. He was looking for the most comfortable shoes for athletes and even modernized them himself. And Phil Knight, for his part, had a serious interest in entrepreneurship. After studying the market, he came across a Japanese manufacturer of Onitsuka Tiger sneakers, which were of the highest quality and not too expensive. In 1962, Phil traveled to Japan, where he bought a test batch of these sneakers. In orde', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 196214}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In addition to unique training, Bill Bowerman introduced a huge number of other innovations. He was looking for the most comfortable shoes for athletes and even modernized them himself. And Phil Knight, for his part, had a serious interest in entrepreneurship. After studying the market, he came across a Japanese manufacturer of Onitsuka Tiger sneakers, which were of the highest quality and not too expensive. In 1962, Phil traveled to Japan, where he bought a test batch of these sneakers. In orde",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399328+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1962_title_in_addition_to_unique_training_bill_bowerman_introduced_a_huge_number_of_other_innovations_he_was_looking_for_the_most_description_in_addition_t"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1964,
+        "title": "1964 – 1971",
+        "description": "1964 – 1971",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 196402
+      },
+      "normalized_value": "{'year': 1964, 'title': '1964 – 1971', 'description': '1964 – 1971', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 196402}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1964 – 1971",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399345+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1964_title_1964_1971_description_1964_1971_event_type_logo_change_source_url_https_1000logos_net_nike_logo_source_kind_source_packet_sort_key_196402_https_"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1964,
+        "title": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Ti",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition.",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 196417
+      },
+      "normalized_value": "{'year': 1964, 'title': 'Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Ti', 'description': 'Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition.', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 196417}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition.",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399353+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1964_title_before_the_swoosh_badge_and_the_nike_brand_itself_the_company_was_called_blue_ribbon_sports_and_only_resold_japanese_ti_description_before_the_s"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1971,
+        "title": "1971 – Today",
+        "description": "1971 – Today",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 197103
+      },
+      "normalized_value": "{'year': 1971, 'title': '1971 – Today', 'description': '1971 – Today', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 197103}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1971 – Today",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399370+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1971_title_1971_today_description_1971_today_event_type_logo_change_source_url_https_1000logos_net_nike_logo_source_kind_source_packet_sort_key_197103_http"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1971,
+        "title": "1971 – 1976",
+        "description": "1971 – 1976",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 197104
+      },
+      "normalized_value": "{'year': 1971, 'title': '1971 – 1976', 'description': '1971 – 1976', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 197104}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1971 – 1976",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399376+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1971_title_1971_1976_description_1971_1976_event_type_logo_change_source_url_https_1000logos_net_nike_logo_source_kind_source_packet_sort_key_197104_https_"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1971,
+        "title": "In 1971, Phil Knight is still working at the university to maximize the income that Blue Ribbon Sports brings in. There ",
+        "description": "In 1971, Phil Knight is still working at the university to maximize the income that Blue Ribbon Sports brings in. There he meets student Carolyn Davidson, the girl who creates Nike’s famous Swoosh emblem.",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 197115
+      },
+      "normalized_value": "{'year': 1971, 'title': 'In 1971, Phil Knight is still working at the university to maximize the income that Blue Ribbon Sports brings in. There ', 'description': 'In 1971, Phil Knight is still working at the university to maximize the income that Blue Ribbon Sports brings in. There he meets student Carolyn Davidson, the girl who creates Nike’s famous Swoosh emblem.', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 197115}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "In 1971, Phil Knight is still working at the university to maximize the income that Blue Ribbon Sports brings in. There he meets student Carolyn Davidson, the girl who creates Nike’s famous Swoosh emblem.",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399382+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1971_title_in_1971_phil_knight_is_still_working_at_the_university_to_maximize_the_income_that_blue_ribbon_sports_brings_in_there_description_in_1971_phil_k"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1976,
+        "title": "1976 – Today",
+        "description": "1976 – Today",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/nike-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 197605
+      },
+      "normalized_value": "{'year': 1976, 'title': '1976 – Today', 'description': '1976 – Today', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/nike-logo/', 'source_kind': 'source_packet', 'sort_key': 197605}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/nike-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "1976 – Today",
+      "evidence_locator": "https://1000logos.net/nike-logo/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399394+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_1976_title_1976_today_description_1976_today_event_type_logo_change_source_url_https_1000logos_net_nike_logo_source_kind_source_packet_sort_key_197605_http"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "origin_summary",
+      "value": "登录耐克Nike中国官方网站,这里有最新的运动训练理念,自由畅快的购物体验以及更多耐克Nike最新产品信息,人气尖货集结耐克Nike官网,即刻登录耐克NIKE中文官方网站轻松GET潮流时尚穿搭.Just Do It.",
+      "normalized_value": "登录耐克Nike中国官方网站,这里有最新的运动训练理念,自由畅快的购物体验以及更多耐克Nike最新产品信息,人气尖货集结耐克Nike官网,即刻登录耐克NIKE中文官方网站轻松GET潮流时尚穿搭.Just Do It.",
+      "claim_type": "narrative",
+      "source_url": "https://www.nike.com.cn/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "登录耐克Nike中国官方网站,这里有最新的运动训练理念,自由畅快的购物体验以及更多耐克Nike最新产品信息,人气尖货集结耐克Nike官网,即刻登录耐克NIKE中文官方网站轻松GET潮流时尚穿搭.Just Do It.",
+      "evidence_locator": "https://www.nike.com.cn/",
+      "extracted_at_utc": "2026-04-19T02:54:38.399411+00:00",
+      "status": "pending",
+      "claim_id": "nike_origin_summary_nike_nike_nike_nike_get_just_do_it_https_www_nike_com_cn"
+    },
+    {
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2016,
+        "title": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+        "description": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+        "event_type": "historical_note",
+        "source_url": "https://www.nike.com",
+        "source_kind": "official_crawl",
+        "sort_key": 201608
+      },
+      "normalized_value": "{'year': 2016, 'title': '2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。', 'description': '2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。', 'event_type': 'historical_note', 'source_url': 'https://www.nike.com', 'source_kind': 'official_crawl', 'sort_key': 201608}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.nike.com",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+      "evidence_locator": "https://www.nike.com",
+      "extracted_at_utc": "2026-04-19T02:54:38.399438+00:00",
+      "status": "pending",
+      "claim_id": "nike_timeline_event_year_2016_title_2016_nba_3_1_description_2016_nba_3_1_event_type_historical_note_source_url_https_www_nike_com_source_kind_official_crawl_sort_key_201608_https_"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "nike__official_website__7360399288136636586",
+      "brand_id": "nike",
+      "field_name": "official_website",
+      "verified_value": "https://www.nike.com/",
+      "conflicting_value": "https://www.nike.com.cn/",
+      "verified_source_url": "https://www.nike.com/",
+      "conflicting_source_url": "https://www.nike.com.cn/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "https://www.nike.com.cn/"
+    },
+    {
+      "conflict_id": "nike__official_website__6741024319735089943",
+      "brand_id": "nike",
+      "field_name": "official_website",
+      "verified_value": "https://www.nike.com/",
+      "conflicting_value": "https://www.nike.co.kr",
+      "verified_source_url": "https://www.nike.com/",
+      "conflicting_source_url": "https://www.nike.co.kr",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "https://www.nike.co.kr"
+    },
+    {
+      "conflict_id": "nike__founding_year__7995259360741449666",
+      "brand_id": "nike",
+      "field_name": "founding_year",
+      "verified_value": 2016,
+      "conflicting_value": 2022,
+      "verified_source_url": "https://www.nike.com/",
+      "conflicting_source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Nike, Inc. - Wikipedia Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company ta"
+    },
+    {
+      "conflict_id": "nike__founding_year__678609498848573942",
+      "brand_id": "nike",
+      "field_name": "founding_year",
+      "verified_value": 2016,
+      "conflicting_value": 1964,
+      "verified_source_url": "https://www.nike.com/",
+      "conflicting_source_url": "https://1000logos.net/nike-logo/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Nike Logo and symbol, meaning, history, PNG, brand The minimalistic tick that represents the Nike brand needs no additional introduction, because it is recognizable by everyone, which means that the legendary The Swoosh is one of the most popular logos in the modern history of visual design. And the story of the creation of this emblem is as interesting and simple as the story of the founding of the brand itself. Nike began with the introduction of Phil Knight and Bill Bowerman. Phil was a middl"
+    },
+    {
+      "conflict_id": "nike__official_website__7360399288136636586",
+      "brand_id": "nike",
+      "field_name": "official_website",
+      "verified_value": "https://www.nike.com/",
+      "conflicting_value": "https://www.nike.com.cn/",
+      "verified_source_url": "https://www.nike.com/",
+      "conflicting_source_url": "https://www.nike.com.cn/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "耐克Nike-耐克(Nike)中国官网-NIKE 中文官方网站"
+    },
+    {
+      "conflict_id": "nike__timeline_event__4228953433826275546",
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "nike_1971_1976_1971_logo_change",
+        "year": 1971,
+        "event_type": "logo_change",
+        "title": "Logo update: 1971 – 1976",
+        "description": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models.",
+        "related_logo_variant_id": "nike_1971_1976_1971",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models."
+    },
+    {
+      "conflict_id": "nike__timeline_event__2234771607300324025",
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "nike_1971_today_1971_logo_change",
+        "year": 1971,
+        "event_type": "logo_change",
+        "title": "Logo update: 1971 – Today",
+        "description": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality.",
+        "related_logo_variant_id": "nike_1971_today_1971",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality."
+    },
+    {
+      "conflict_id": "nike__timeline_event__637175022240651368",
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "nike_1976_today_1976_logo_change",
+        "year": 1976,
+        "event_type": "logo_change",
+        "title": "Logo update: 1976 – Today",
+        "description": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look.",
+        "related_logo_variant_id": "nike_1976_today_1976",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "logo_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look."
+    },
+    {
+      "conflict_id": "nike__timeline_event__6415105312821702463",
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "nike_acquisitions_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Acquisitions",
+        "description": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "wikipedia_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007."
+    },
+    {
+      "conflict_id": "nike__timeline_event__3981511334225891807",
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "nike_finance_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Finance",
+        "description": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "wikipedia_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa ."
+    },
+    {
+      "conflict_id": "nike__timeline_event__1949620155326300058",
+      "brand_id": "nike",
+      "field_name": "timeline_event",
+      "verified_value": {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "conflicting_value": {
+        "event_id": "nike_logo_evolution_unknown",
+        "year": null,
+        "event_type": "logo_change",
+        "title": "Logo evolution",
+        "description": "",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      "verified_source_url": "logo_history",
+      "conflicting_source_url": "wikipedia_history",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Logo evolution"
+    }
+  ],
+  "crawl_summary": {
+    "root_url": "https://www.nike.com/",
+    "retained_count": 1,
+    "dropped_count": 0,
+    "backend": "crawl4ai_or_requests",
+    "backend_notes": [
+      "crawl4ai_import_failed:ModuleNotFoundError",
+      "crawl4ai_subprocess_failed:unknown_error",
+      "crawl4ai_subprocess_returncode:1",
+      "requests_fallback_success"
+    ]
+  }
+}

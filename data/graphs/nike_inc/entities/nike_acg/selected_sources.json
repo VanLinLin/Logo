@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/nike-acg",
+    "title": "Nike Nike ACG",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike_ACG",
+    "title": "Nike ACG - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "generated:wikipedia_exact_alias"
+  },
+  {
+    "role": "series_overview",
+    "url": "http://www.outdoorinov8.com/nikeacghistory.html",
+    "title": "Nike ACG History - outdoorinov8.com",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 7.3,
+    "selection_reason": "role:series_overview, type:reference, hit:nike, hit:history, hit:shoes, hit:sneaker",
+    "query": "Nike ACG Nike history"
+  }
+]

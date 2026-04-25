@@ -1,0 +1,46 @@
+{
+  "brand_id": "hurley_international",
+  "company_id": "nike_inc",
+  "display_name": "Hurley International",
+  "canonical_name": "Hurley International",
+  "brand_type": "subsidiary_company",
+  "wikidata_id": "Q3266971",
+  "wikipedia_title": "Hurley International",
+  "official_websites": [
+    "https://www.hurley.com/"
+  ],
+  "description": "American multinational corporation engaged surf apparel and accessories",
+  "selected_primary_sources": [
+    {
+      "role": "official_about",
+      "url": "https://www.hurley.com/pages/about-world-of-hurley",
+      "title": "WORLD OF HURLEY",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_about, type:official, hit:about",
+      "query": "generated:official_site_navigation"
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.hurley.com/",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "title": "Hurley International",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:Hurley International"
+    }
+  ],
+  "matched": false
+}

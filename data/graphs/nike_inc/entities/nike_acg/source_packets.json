@@ -1,0 +1,75 @@
+[
+  {
+    "url": "https://www.nike.com/w/nike-acg",
+    "title": "Products. Nike.com",
+    "source_type": "official",
+    "fetch_status": "ok",
+    "description": "Find Products at Nike.com. Free delivery and returns.",
+    "headings": [
+      "All Products (13351)",
+      "Africa",
+      "Americas",
+      "Asia Pacific",
+      "Europe",
+      "Middle East"
+    ],
+    "paragraphs": [
+      "Find a Store",
+      "Help",
+      "Help",
+      "Order Status",
+      "Shipping & Delivery",
+      "Returns",
+      "Order Cancellation",
+      "Size Charts",
+      "Contact Us",
+      "Membership",
+      "Promotions & Discounts",
+      "Product Advice",
+      "Send Us Feedback",
+      "Join Us",
+      "Sign In",
+      "New & Featured",
+      "New Arrivals",
+      "Best Sellers"
+    ],
+    "text": "Products. Nike.com Find Products at Nike.com. Free delivery and returns. All Products (13351) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_ACG",
+    "title": "Nike ACG - Wikipedia",
+    "source_type": "wikipedia",
+    "fetch_status": "failed",
+    "error": "404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Nike_ACG",
+    "text": ""
+  },
+  {
+    "url": "http://www.outdoorinov8.com/nikeacghistory.html",
+    "title": "Nike ACG History",
+    "source_type": "reference",
+    "fetch_status": "ok",
+    "description": "",
+    "headings": [],
+    "paragraphs": [
+      "Nike ACG History",
+      "Profile",
+      "Images",
+      "1962",
+      "Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes",
+      "1963",
+      "takes delivery of 200 pairs of shoes and starts selling them at track meets",
+      "1964",
+      "Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each)",
+      "Company grosses $8,000",
+      "1965",
+      "first full time employee",
+      "Sales reach $20,000",
+      "1966",
+      "opens first retail store in n Santa Monica, California",
+      "1967",
+      "produce a shoe with an upper made from nylon",
+      "1970"
+    ],
+    "text": "Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970"
+  }
+]

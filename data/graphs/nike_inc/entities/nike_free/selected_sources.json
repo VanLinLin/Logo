@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/nike-free",
+    "title": "Nike Nike Free",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike_Free",
+    "title": "Nike Free - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "Nike Free Nike history"
+  },
+  {
+    "role": "series_overview",
+    "url": "https://www.gq.com/story/nikes-free-sole-re-defined-running",
+    "title": "Own A Piece of Nike History with the \"Geneaology of Free\" Pack - GQ",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 7.3,
+    "selection_reason": "role:series_overview, type:reference, hit:nike, hit:history, hit:shoes, hit:sneaker",
+    "query": "Nike Free Nike history"
+  }
+]

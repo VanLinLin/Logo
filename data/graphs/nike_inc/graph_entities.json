@@ -1,0 +1,543 @@
+[
+  {
+    "entity_id": "nike_inc",
+    "display_name": "Nike, Inc.",
+    "entity_type": "company",
+    "status": "current",
+    "canonical_name": "Nike, Inc.",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q483915",
+    "wikipedia_title": "Nike,_Inc.",
+    "official_websites": [
+      "https://www.nike.com/"
+    ],
+    "logo_asset": {},
+    "start_year": null,
+    "end_year": null,
+    "confidence": 0.95,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q483915"
+    ],
+    "notes": "Logo_v3 seed for brand graph discovery: company, brands, sub-brands, product lines, model families, and logo variants."
+  },
+  {
+    "entity_id": "converse",
+    "display_name": "Converse",
+    "entity_type": "owned_brand",
+    "status": "current",
+    "canonical_name": "Converse",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q319515",
+    "wikipedia_title": "Converse (brand)",
+    "official_websites": [
+      "https://www.converse.com/"
+    ],
+    "logo_asset": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Converse_logo.svg",
+      "source": "wikidata_p154",
+      "wikidata_id": "Q319515",
+      "filename": "Converse logo.svg",
+      "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+      "note": "Resolved from Wikidata logo image property (P154)."
+    },
+    "start_year": 2003,
+    "end_year": null,
+    "confidence": 0.9,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q319515",
+      "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "https://1000logos.net/converse-logo/"
+    ],
+    "notes": "Nike acquired Converse in 2003; verify against current filings before final publication."
+  },
+  {
+    "entity_id": "jordan_brand",
+    "display_name": "Jordan Brand",
+    "entity_type": "owned_brand",
+    "status": "current",
+    "canonical_name": "Jordan Brand",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q101144401",
+    "wikipedia_title": "Air_Jordan",
+    "official_websites": [
+      "https://www.nike.com/jordan"
+    ],
+    "logo_asset": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/37/Jumpman_logo.svg/330px-Jumpman_logo.svg.png",
+      "source": "wikipedia_summary_fallback",
+      "license_context": "remote reference; verify trademark/media rights before redistribution",
+      "note": "Jordan Brand Wikidata has no P154 logo image; fallback uses the Air Jordan page thumbnail."
+    },
+    "start_year": 1984,
+    "end_year": null,
+    "confidence": 0.9,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q101144401",
+      "https://en.wikipedia.org/wiki/Air_Jordan",
+      "https://1000logos.net/air-jordan-logo/"
+    ],
+    "notes": "Nike-created Jordan brand line that grew from Michael Jordan's Nike partnership."
+  },
+  {
+    "entity_id": "air_jordan",
+    "display_name": "Air Jordan",
+    "entity_type": "product_franchise",
+    "status": "seeded",
+    "canonical_name": "Air Jordan",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1984,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike",
+    "display_name": "Nike",
+    "entity_type": "parent_brand",
+    "status": "current",
+    "canonical_name": "Nike",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q483915",
+    "wikipedia_title": "Nike, Inc.",
+    "official_websites": [
+      "https://www.nike.com/"
+    ],
+    "logo_asset": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+      "source": "wikidata_p154",
+      "wikidata_id": "Q483915",
+      "filename": "Logo NIKE.svg",
+      "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+      "note": "Resolved from Wikidata logo image property (P154)."
+    },
+    "start_year": 1964,
+    "end_year": null,
+    "confidence": 0.95,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q483915",
+      "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "https://1000logos.net/nike-logo/"
+    ],
+    "notes": "Parent/core Nike brand. Blue Ribbon Sports was founded in 1964 and became Nike in 1971."
+  },
+  {
+    "entity_id": "nike_golf",
+    "display_name": "Nike Golf",
+    "entity_type": "product_line",
+    "status": "candidate",
+    "canonical_name": "Nike Golf",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": null,
+    "end_year": null,
+    "confidence": 0.58,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_pro",
+    "display_name": "Nike Pro",
+    "entity_type": "product_line",
+    "status": "candidate",
+    "canonical_name": "Nike Pro",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": null,
+    "end_year": null,
+    "confidence": 0.58,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_blazer",
+    "display_name": "Nike Blazer",
+    "entity_type": "model_family",
+    "status": "seeded",
+    "canonical_name": "Nike Blazer",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1973,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "air_force_1",
+    "display_name": "Air Force 1",
+    "entity_type": "model_family",
+    "status": "seeded",
+    "canonical_name": "Air Force 1",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1982,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_dunk",
+    "display_name": "Nike Dunk",
+    "entity_type": "model_family",
+    "status": "seeded",
+    "canonical_name": "Nike Dunk",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1985,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "air_max",
+    "display_name": "Air Max",
+    "entity_type": "product_franchise",
+    "status": "seeded",
+    "canonical_name": "Air Max",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1987,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "foamposite",
+    "display_name": "Foamposite",
+    "entity_type": "technology_or_model_family",
+    "status": "verified",
+    "canonical_name": "Foamposite",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1997,
+    "end_year": null,
+    "confidence": 0.84,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Foamposite",
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion. Promoted by v3 graph verifier."
+  },
+  {
+    "entity_id": "nike_sb",
+    "display_name": "Nike SB",
+    "entity_type": "sub_brand",
+    "status": "seeded",
+    "canonical_name": "Nike SB",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 2002,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_cr7",
+    "display_name": "Nike CR7",
+    "entity_type": "athlete_product_line",
+    "status": "seeded",
+    "canonical_name": "Nike CR7",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": null,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "cole_haan",
+    "display_name": "Cole Haan",
+    "entity_type": "former_owned_brand",
+    "status": "former",
+    "canonical_name": "Cole Haan",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q4356504",
+    "wikipedia_title": "Cole Haan",
+    "official_websites": [
+      "https://www.colehaan.com/"
+    ],
+    "logo_asset": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole_Haan_Logo.svg",
+      "source": "wikidata_p154",
+      "wikidata_id": "Q4356504",
+      "filename": "Cole Haan Logo.svg",
+      "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+      "note": "Resolved from Wikidata logo image property (P154)."
+    },
+    "start_year": 1988,
+    "end_year": 2013,
+    "confidence": 0.9,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q4356504",
+      "https://en.wikipedia.org/wiki/Cole_Haan",
+      "https://1000logos.net/cole-haan-logo/"
+    ],
+    "notes": "Former Nike-owned brand; sale completed in fiscal 2013."
+  },
+  {
+    "entity_id": "hurley_international",
+    "display_name": "Hurley International",
+    "entity_type": "former_owned_brand",
+    "status": "former",
+    "canonical_name": "Hurley International",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q3266971",
+    "wikipedia_title": "Hurley International",
+    "official_websites": [
+      "https://www.hurley.com/"
+    ],
+    "logo_asset": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurley_company_logo.png",
+      "source": "wikidata_p154",
+      "wikidata_id": "Q3266971",
+      "filename": "Hurley company logo.png",
+      "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+      "note": "Resolved from Wikidata logo image property (P154)."
+    },
+    "start_year": 2002,
+    "end_year": 2019,
+    "confidence": 0.9,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q3266971",
+      "https://en.wikipedia.org/wiki/Hurley_International"
+    ],
+    "notes": "Former Nike-owned surf brand; sold to Bluestar Alliance."
+  },
+  {
+    "entity_id": "nike_vision",
+    "display_name": "Nike Vision",
+    "entity_type": "licensed_product_line",
+    "status": "licensed",
+    "canonical_name": "Nike Vision",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q16873429",
+    "wikipedia_title": "Nike Vision",
+    "official_websites": [
+      "https://www.nikevision.com/"
+    ],
+    "logo_asset": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+      "source": "wikidata_p154",
+      "wikidata_id": "Q16873429",
+      "filename": "Logo NIKE.svg",
+      "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+      "note": "Resolved from Wikidata logo image property (P154)."
+    },
+    "start_year": 1999,
+    "end_year": null,
+    "confidence": 0.78,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q16873429",
+      "https://en.wikipedia.org/wiki/Nike_Vision"
+    ],
+    "notes": "Nike eyewear line/license, not modeled as a standalone owned subsidiary."
+  },
+  {
+    "entity_id": "rtfkt",
+    "display_name": "RTFKT",
+    "entity_type": "acquired_brand",
+    "status": "uncertain_or_inactive",
+    "canonical_name": "RTFKT",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q111442059",
+    "wikipedia_title": "Nike,_Inc.",
+    "official_websites": [
+      "https://rtfkt.com"
+    ],
+    "logo_asset": {
+      "url": "https://rtfkt.com/favicon.ico",
+      "source": "official_favicon_fallback",
+      "license_context": "remote reference; verify trademark/media rights before redistribution",
+      "note": "Temporary favicon fallback until a verified RTFKT logo asset is resolved."
+    },
+    "start_year": 2021,
+    "end_year": 2025,
+    "confidence": 0.62,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q111442059",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Acquired in 2021; later inactive/sale status needs stricter verification."
+  },
+  {
+    "entity_id": "umbro",
+    "display_name": "Umbro",
+    "entity_type": "former_owned_brand",
+    "status": "former",
+    "canonical_name": "Umbro",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": "Q652047",
+    "wikipedia_title": "Umbro",
+    "official_websites": [
+      "https://www.umbro.com/"
+    ],
+    "logo_asset": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umbro_2024_logo.svg",
+      "source": "wikidata_p154",
+      "wikidata_id": "Q652047",
+      "filename": "Umbro 2024 logo.svg",
+      "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+      "note": "Resolved from Wikidata logo image property (P154)."
+    },
+    "start_year": 2008,
+    "end_year": 2012,
+    "confidence": 0.9,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q652047",
+      "https://en.wikipedia.org/wiki/Umbro",
+      "https://1000logos.net/umbro-logo/"
+    ],
+    "notes": "Former Nike-owned football brand; sold to Iconix."
+  },
+  {
+    "entity_id": "nike_acg",
+    "display_name": "Nike ACG",
+    "entity_type": "sub_brand",
+    "status": "seeded",
+    "canonical_name": "Nike ACG",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1989,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_pegasus",
+    "display_name": "Nike Pegasus",
+    "entity_type": "model_family",
+    "status": "seeded",
+    "canonical_name": "Nike Pegasus",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1983,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_mercurial",
+    "display_name": "Nike Mercurial",
+    "entity_type": "model_family",
+    "status": "seeded",
+    "canonical_name": "Nike Mercurial",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 1998,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_free",
+    "display_name": "Nike Free",
+    "entity_type": "technology_or_model_family",
+    "status": "seeded",
+    "canonical_name": "Nike Free",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 2004,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  },
+  {
+    "entity_id": "nike_react",
+    "display_name": "Nike React",
+    "entity_type": "technology_or_model_family",
+    "status": "seeded",
+    "canonical_name": "Nike React",
+    "ultimate_parent_id": "nike_inc",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "official_websites": [],
+    "logo_asset": {},
+    "start_year": 2017,
+    "end_year": null,
+    "confidence": 0.72,
+    "evidence_refs": [],
+    "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+  }
+]

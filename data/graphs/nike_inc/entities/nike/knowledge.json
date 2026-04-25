@@ -1,0 +1,633 @@
+{
+  "entity_id": "nike",
+  "display_name": "Nike",
+  "canonical_name": "Nike",
+  "entity_type": "parent_brand",
+  "status": "current",
+  "confidence": 0.95,
+  "lifecycle": {
+    "start_year": 1964,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+    "source": "wikidata_p154",
+    "wikidata_id": "Q483915",
+    "filename": "Logo NIKE.svg",
+    "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+    "note": "Resolved from Wikidata logo image property (P154)."
+  },
+  "narrative": {
+    "origin_story_summary": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+    "founding_purpose_summary": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007. Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+    "mission_or_positioning_summary": "American athletic equipment company",
+    "key_milestones": [
+      {
+        "year": null,
+        "event_type": "milestone",
+        "title": "Acquisitions",
+        "description": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007."
+      },
+      {
+        "year": null,
+        "event_type": "milestone",
+        "title": "Finance",
+        "description": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa ."
+      }
+    ],
+    "narrative_sources": [
+      "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "https://www.nike.com/",
+      "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "https://1000logos.net/nike-logo/"
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ],
+      "entity_id": "nike"
+    },
+    {
+      "event_id": "nike__start__1964",
+      "entity_id": "nike",
+      "year": 1964,
+      "event_type": "entity_start",
+      "title": "Nike starts / enters graph",
+      "description": "Parent/core Nike brand. Blue Ribbon Sports was founded in 1964 and became Nike in 1971.",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q483915",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://1000logos.net/nike-logo/"
+      ]
+    },
+    {
+      "event_id": "nike_inc__is_core_brand_of__nike__relationship_start__1964",
+      "entity_id": "nike",
+      "year": 1964,
+      "event_type": "relationship_start",
+      "title": "is_core_brand_of starts",
+      "description": "Relationship is_core_brand_of between nike_inc and nike starts in 1964.",
+      "related_entity_id": "nike_inc",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q483915",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://1000logos.net/nike-logo/"
+      ]
+    },
+    {
+      "event_id": "nike_1971_1976_1971_logo_change",
+      "year": 1971,
+      "event_type": "logo_change",
+      "title": "Logo update: 1971 – 1976",
+      "description": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models.",
+      "related_logo_variant_id": "nike_1971_1976_1971",
+      "source_refs": [
+        "logo_history"
+      ],
+      "entity_id": "nike"
+    },
+    {
+      "event_id": "nike_1971_today_1971_logo_change",
+      "year": 1971,
+      "event_type": "logo_change",
+      "title": "Logo update: 1971 – Today",
+      "description": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality.",
+      "related_logo_variant_id": "nike_1971_today_1971",
+      "source_refs": [
+        "logo_history"
+      ],
+      "entity_id": "nike"
+    },
+    {
+      "event_id": "nike__has_model_family__nike_blazer__relationship_start__1973",
+      "entity_id": "nike",
+      "year": 1973,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_blazer starts in 1973.",
+      "related_entity_id": "nike_blazer",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike_1976_today_1976_logo_change",
+      "year": 1976,
+      "event_type": "logo_change",
+      "title": "Logo update: 1976 – Today",
+      "description": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look.",
+      "related_logo_variant_id": "nike_1976_today_1976",
+      "source_refs": [
+        "logo_history"
+      ],
+      "entity_id": "nike"
+    },
+    {
+      "event_id": "nike__has_model_family__air_force_1__relationship_start__1982",
+      "entity_id": "nike",
+      "year": 1982,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and air_force_1 starts in 1982.",
+      "related_entity_id": "air_force_1",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_model_family__nike_pegasus__relationship_start__1983",
+      "entity_id": "nike",
+      "year": 1983,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_pegasus starts in 1983.",
+      "related_entity_id": "nike_pegasus",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_model_family__nike_dunk__relationship_start__1985",
+      "entity_id": "nike",
+      "year": 1985,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_dunk starts in 1985.",
+      "related_entity_id": "nike_dunk",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_product_line__air_max__relationship_start__1987",
+      "entity_id": "nike",
+      "year": 1987,
+      "event_type": "relationship_start",
+      "title": "has_product_line starts",
+      "description": "Relationship has_product_line between nike and air_max starts in 1987.",
+      "related_entity_id": "air_max",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_sub_brand__nike_acg__relationship_start__1989",
+      "entity_id": "nike",
+      "year": 1989,
+      "event_type": "relationship_start",
+      "title": "has_sub_brand starts",
+      "description": "Relationship has_sub_brand between nike and nike_acg starts in 1989.",
+      "related_entity_id": "nike_acg",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_model_family__foamposite__relationship_start__1997",
+      "entity_id": "nike",
+      "year": 1997,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and foamposite starts in 1997.",
+      "related_entity_id": "foamposite",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Foamposite",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+      ]
+    },
+    {
+      "event_id": "nike__has_model_family__nike_mercurial__relationship_start__1998",
+      "entity_id": "nike",
+      "year": 1998,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_mercurial starts in 1998.",
+      "related_entity_id": "nike_mercurial",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_sub_brand__nike_sb__relationship_start__2002",
+      "entity_id": "nike",
+      "year": 2002,
+      "event_type": "relationship_start",
+      "title": "has_sub_brand starts",
+      "description": "Relationship has_sub_brand between nike and nike_sb starts in 2002.",
+      "related_entity_id": "nike_sb",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_model_family__nike_free__relationship_start__2004",
+      "entity_id": "nike",
+      "year": 2004,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_free starts in 2004.",
+      "related_entity_id": "nike_free",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_model_family__nike_react__relationship_start__2017",
+      "entity_id": "nike",
+      "year": 2017,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_react starts in 2017.",
+      "related_entity_id": "nike_react",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike_acquisitions_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Acquisitions",
+      "description": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007.",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ],
+      "entity_id": "nike"
+    },
+    {
+      "event_id": "nike_finance_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Finance",
+      "description": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ],
+      "entity_id": "nike"
+    },
+    {
+      "event_id": "nike_logo_evolution_unknown",
+      "year": null,
+      "event_type": "logo_change",
+      "title": "Logo evolution",
+      "description": "",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ],
+      "entity_id": "nike"
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike_inc",
+        "display_name": "Nike, Inc.",
+        "entity_type": "company",
+        "status": "current"
+      }
+    ],
+    "children": [
+      {
+        "entity_id": "nike_golf",
+        "display_name": "Nike Golf",
+        "entity_type": "product_line",
+        "status": "candidate"
+      },
+      {
+        "entity_id": "nike_pro",
+        "display_name": "Nike Pro",
+        "entity_type": "product_line",
+        "status": "candidate"
+      },
+      {
+        "entity_id": "nike_blazer",
+        "display_name": "Nike Blazer",
+        "entity_type": "model_family",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "air_force_1",
+        "display_name": "Air Force 1",
+        "entity_type": "model_family",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "nike_dunk",
+        "display_name": "Nike Dunk",
+        "entity_type": "model_family",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "air_max",
+        "display_name": "Air Max",
+        "entity_type": "product_franchise",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "foamposite",
+        "display_name": "Foamposite",
+        "entity_type": "technology_or_model_family",
+        "status": "verified"
+      },
+      {
+        "entity_id": "nike_sb",
+        "display_name": "Nike SB",
+        "entity_type": "sub_brand",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "nike_cr7",
+        "display_name": "Nike CR7",
+        "entity_type": "athlete_product_line",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "nike_acg",
+        "display_name": "Nike ACG",
+        "entity_type": "sub_brand",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "nike_pegasus",
+        "display_name": "Nike Pegasus",
+        "entity_type": "model_family",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "nike_mercurial",
+        "display_name": "Nike Mercurial",
+        "entity_type": "model_family",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "nike_free",
+        "display_name": "Nike Free",
+        "entity_type": "technology_or_model_family",
+        "status": "seeded"
+      },
+      {
+        "entity_id": "nike_react",
+        "display_name": "Nike React",
+        "entity_type": "technology_or_model_family",
+        "status": "seeded"
+      }
+    ],
+    "incoming_edges": [
+      {
+        "edge_id": "nike_inc__is_core_brand_of__nike",
+        "source_entity_id": "nike_inc",
+        "target_entity_id": "nike",
+        "relationship_type": "is_core_brand_of",
+        "status": "current",
+        "confidence": 0.95,
+        "start_year": 1964,
+        "end_year": null,
+        "evidence_refs": [
+          "https://www.wikidata.org/wiki/Q483915",
+          "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "https://1000logos.net/nike-logo/"
+        ],
+        "notes": "Parent/core Nike brand. Blue Ribbon Sports was founded in 1964 and became Nike in 1971."
+      }
+    ],
+    "outgoing_edges": [
+      {
+        "edge_id": "nike__has_product_line__nike_golf",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_golf",
+        "relationship_type": "has_product_line",
+        "status": "candidate",
+        "confidence": 0.58,
+        "start_year": null,
+        "end_year": null,
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike,_Inc."
+        ],
+        "notes": "Candidate edge discovered from rtfkt context."
+      },
+      {
+        "edge_id": "nike__has_product_line__nike_pro",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_pro",
+        "relationship_type": "has_product_line",
+        "status": "candidate",
+        "confidence": 0.58,
+        "start_year": null,
+        "end_year": null,
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike,_Inc."
+        ],
+        "notes": "Candidate edge discovered from rtfkt context."
+      },
+      {
+        "edge_id": "nike__has_model_family__nike_blazer",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_blazer",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1973,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_model_family__air_force_1",
+        "source_entity_id": "nike",
+        "target_entity_id": "air_force_1",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1982,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_model_family__nike_dunk",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_dunk",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1985,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_product_line__air_max",
+        "source_entity_id": "nike",
+        "target_entity_id": "air_max",
+        "relationship_type": "has_product_line",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1987,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_model_family__foamposite",
+        "source_entity_id": "nike",
+        "target_entity_id": "foamposite",
+        "relationship_type": "has_model_family",
+        "status": "verified",
+        "confidence": 0.84,
+        "start_year": 1997,
+        "end_year": null,
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Foamposite",
+          "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+        ],
+        "notes": "Candidate edge discovered from rtfkt context."
+      },
+      {
+        "edge_id": "nike__has_sub_brand__nike_sb",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_sb",
+        "relationship_type": "has_sub_brand",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 2002,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_product_line__nike_cr7",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_cr7",
+        "relationship_type": "has_product_line",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": null,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_sub_brand__nike_acg",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_acg",
+        "relationship_type": "has_sub_brand",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1989,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_model_family__nike_pegasus",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_pegasus",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1983,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_model_family__nike_mercurial",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_mercurial",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1998,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_model_family__nike_free",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_free",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 2004,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      },
+      {
+        "edge_id": "nike__has_model_family__nike_react",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_react",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 2017,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "related_entity_ids": [
+      "air_force_1",
+      "air_max",
+      "foamposite",
+      "nike_acg",
+      "nike_blazer",
+      "nike_cr7",
+      "nike_dunk",
+      "nike_free",
+      "nike_golf",
+      "nike_inc",
+      "nike_mercurial",
+      "nike_pegasus",
+      "nike_pro",
+      "nike_react",
+      "nike_sb"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike__origin_story_summary__https___www_nike_com",
+      "entity_id": "nike",
+      "field_name": "origin_story_summary",
+      "value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+      "source_url": "https://www.nike.com/",
+      "status": "verified",
+      "confidence": 0.95,
+      "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.nike.com/",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://1000logos.net/nike-logo/",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q483915",
+      "role": "graph_entity_ref"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": null,
+    "selected_sources": null,
+    "source_packets": null,
+    "verification_report": null
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": true,
+    "support_level": null,
+    "verified": true
+  }
+}

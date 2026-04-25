@@ -1,0 +1,36 @@
+{
+  "brand_id": "nike_vision",
+  "company_id": "nike_inc",
+  "display_name": "Nike Vision",
+  "canonical_name": "Nike Vision",
+  "brand_type": "subsidiary_company",
+  "wikidata_id": "Q16873429",
+  "wikipedia_title": "Nike Vision",
+  "official_websites": [
+    "https://www.nikevision.com/"
+  ],
+  "description": "athletic eyewear company",
+  "selected_primary_sources": [
+    {
+      "role": "official_home",
+      "url": "https://www.nikevision.com/",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nike_Vision",
+      "title": "Nike Vision",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:Nike Vision"
+    }
+  ],
+  "matched": false
+}

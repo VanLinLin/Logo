@@ -1,0 +1,56 @@
+{
+  "brand_id": "umbro",
+  "company_id": "nike_inc",
+  "display_name": "Umbro",
+  "canonical_name": "Umbro",
+  "brand_type": "subsidiary_company",
+  "wikidata_id": "Q652047",
+  "wikipedia_title": "Umbro",
+  "official_websites": [
+    "https://www.umbro.com/"
+  ],
+  "description": "British sportswear company",
+  "selected_primary_sources": [
+    {
+      "role": "official_about",
+      "url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "title": "Out of Line: AW25 Boot Pack We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself.\n\nThe AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beginning. It pays tribute to those who play against the tide – the creators, the culture shapers, the individuals who don't wait for permission.",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 16.9,
+      "selection_reason": "role:official_about, type:official, hit:brand, hit:mission",
+      "query": "generated:official_site_navigation"
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.umbro.com/",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Umbro",
+      "title": "Umbro",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:Umbro"
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/umbro-logo/",
+      "title": "Umbro logo history",
+      "source_type": "logo_history",
+      "trust_policy": "allow",
+      "score": 13.9,
+      "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+      "query": "generated:logo_history_alias"
+    }
+  ],
+  "matched": true
+}

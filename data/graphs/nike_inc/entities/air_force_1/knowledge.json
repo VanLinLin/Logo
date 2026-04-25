@@ -1,0 +1,326 @@
+{
+  "entity_id": "air_force_1",
+  "display_name": "Air Force 1",
+  "canonical_name": "Air Force 1",
+  "entity_type": "model_family",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 1982,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "The high-top Air Force 1s come with a velcro strap; the mid-top strap is secured to the shoe while the high-top's strap is movable and removable on some versions. Although the shoe comes in different colors and color schemes, the most common Air Force 1s sold are solid white (also referred to as \"white on white\"), the second most common being solid black (\"black on black\"). [ 3 ] Another identifying characteristic of an Air Force 1 shoe is a small medallion secured to the bottom of the laces but with holes on both sides so it can be removed by sliding it off the shoe lace.",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/air-force-1",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike_Air_Force",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://www.footlocker.com/category/shoes/nike/air-force-1.html",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "The high-top Air Force 1s come with a velcro strap; the mid-top strap is secured to the shoe while the high-top's strap is movable and removable on some versions. Although the shoe comes in different colors and color schemes, the most common Air Force 1s sold are solid white (also referred to as \"white on white\"), the second most common being solid black (\"black on black\"). [ 3 ] Another identifying characteristic of an Air Force 1 shoe is a small medallion secured to the bottom of the laces but with holes on both sides so it can be removed by sliding it off the shoe lace.",
+    "graph_context": [
+      {
+        "claim_id": "air_force_1__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "model_family"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc."
+      },
+      {
+        "claim_id": "air_force_1__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "model_family"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "air_force_1__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "model_family"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "air_force_1__verified_parent__https___en_wikipedia_org_wiki_nike_air_force",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "air_force_1__source_year__1982__the_nike_air_force_1_was_designed_by_bruce_kilgore_in_1982",
+      "entity_id": "air_force_1",
+      "year": 1982,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1982",
+      "description": "The Nike Air Force 1 was designed by Bruce Kilgore in 1982.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    },
+    {
+      "event_id": "air_force_1__source_year__1982____6___the_air_force_1_began_production_in_1982_but_was_disco",
+      "entity_id": "air_force_1",
+      "year": 1982,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1982",
+      "description": "[ 6 ] The Air Force 1 began production in 1982 but was discontinued in 1984.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    },
+    {
+      "event_id": "air_force_1__source_year__1982__little_has_changed_to_the_air_force_one_since_its_creation_i",
+      "entity_id": "air_force_1",
+      "year": 1982,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1982",
+      "description": "Little has changed to the Air Force One since its creation in 1982, although the stitching on the side panels of earlier versions is no longer present.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    },
+    {
+      "event_id": "air_force_1__start__1982",
+      "entity_id": "air_force_1",
+      "year": 1982,
+      "event_type": "entity_start",
+      "title": "Air Force 1 starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ]
+    },
+    {
+      "event_id": "nike__has_model_family__air_force_1__relationship_start__1982",
+      "entity_id": "air_force_1",
+      "year": 1982,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and air_force_1 starts in 1982.",
+      "related_entity_id": "nike",
+      "source_refs": []
+    },
+    {
+      "event_id": "air_force_1__source_year__1984____6___the_air_force_1_began_production_in_1982_but_was_disco",
+      "entity_id": "air_force_1",
+      "year": 1984,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1984",
+      "description": "[ 6 ] The Air Force 1 began production in 1982 but was discontinued in 1984.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    },
+    {
+      "event_id": "air_force_1__source_year__1987____8_____2___the_air_force_2_shoe_introduced_in_1987_is_a_new",
+      "entity_id": "air_force_1",
+      "year": 1987,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1987",
+      "description": "[ 8 ] [ 2 ] The Air Force 2 shoe introduced in 1987 is a newer variation of the original.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    },
+    {
+      "event_id": "air_force_1__source_year__1988__the_air_force_3_introduced_in_1988_was_the_most_popular_vers",
+      "entity_id": "air_force_1",
+      "year": 1988,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1988",
+      "description": "The Air Force 3 introduced in 1988 was the most popular version of the Air Force series.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    },
+    {
+      "event_id": "air_force_1__source_year__1989__the_air_force_sts__also_known_as_air_force_4_or_air_force_iv",
+      "entity_id": "air_force_1",
+      "year": 1989,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1989",
+      "description": "The Air Force STS (also known as Air Force 4 or Air Force IV) was introduced in 1989.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    },
+    {
+      "event_id": "air_force_1__source_year__1991__the_air_force_180_was_introduced_in_1991",
+      "entity_id": "air_force_1",
+      "year": 1991,
+      "event_type": "source_mentioned_year",
+      "title": "Air Force 1 source mention: 1991",
+      "description": "The Air Force 180 was introduced in 1991.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ]
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_model_family__air_force_1",
+        "source_entity_id": "nike",
+        "target_entity_id": "air_force_1",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1982,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "air_force_1__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "air_force_1",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "... and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , U..."
+    },
+    {
+      "claim_id": "air_force_1__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "air_force_1",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...hil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "air_force_1__graph_membership__seed",
+      "entity_id": "air_force_1",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Air Force 1"
+    },
+    {
+      "claim_id": "air_force_1__verified_parent__https___en_wikipedia_org_wiki_nike_air_force",
+      "entity_id": "air_force_1",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Force",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Force 1 as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/air-force-1",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_Air_Force",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://www.footlocker.com/category/shoes/nike/air-force-1.html",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes, hit:sneaker, hit:brand"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_force_1/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_force_1/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_force_1/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_force_1/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "wikipedia_candidate",
+    "verified": false
+  }
+}

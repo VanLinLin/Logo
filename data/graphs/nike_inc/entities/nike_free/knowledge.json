@@ -1,0 +1,263 @@
+{
+  "entity_id": "nike_free",
+  "display_name": "Nike Free",
+  "canonical_name": "Nike Free",
+  "entity_type": "technology_or_model_family",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 2004,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "All Products (13351) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/nike-free",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike_Free",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://www.gq.com/story/nikes-free-sole-re-defined-running",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "All Products (13351) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers",
+    "graph_context": [
+      {
+        "claim_id": "nike_free__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "technology_or_model_family"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "nike_free__verified_parent__https___en_wikipedia_org_wiki_nike_free",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike_Free"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "nike_free__start__2004",
+      "entity_id": "nike_free",
+      "year": 2004,
+      "event_type": "entity_start",
+      "title": "Nike Free starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_model_family__nike_free__relationship_start__2004",
+      "entity_id": "nike_free",
+      "year": 2004,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_free starts in 2004.",
+      "related_entity_id": "nike",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike_free__source_year__2005____2___nike_started_the_free_series_with_the_free_5_0_in_2005",
+      "entity_id": "nike_free",
+      "year": 2005,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2005",
+      "description": "[ 2 ] Nike started the Free series with the Free 5.0 in 2005 and in 2006 released a new version of the shoe, the Nike Free 5.0 V2, that addressed some durability issues.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    },
+    {
+      "event_id": "nike_free__source_year__2006____2___nike_started_the_free_series_with_the_free_5_0_in_2005",
+      "entity_id": "nike_free",
+      "year": 2006,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2006",
+      "description": "[ 2 ] Nike started the Free series with the Free 5.0 in 2005 and in 2006 released a new version of the shoe, the Nike Free 5.0 V2, that addressed some durability issues.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    },
+    {
+      "event_id": "nike_free__source_year__2007____citation_needed___since_then__the_nike_free_5_0_v3__2007",
+      "entity_id": "nike_free",
+      "year": 2007,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2007",
+      "description": "[ citation needed ] Since then, the Nike Free 5.0 V3 (2007), Free 5.0 V4 (2009), and Free 5.0 V5 (2013) have been released along with other models, such as the Free 3.0 V1–V5 and the Free 7.0 V1 and V2.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    },
+    {
+      "event_id": "nike_free__source_year__2009____citation_needed___since_then__the_nike_free_5_0_v3__2007",
+      "entity_id": "nike_free",
+      "year": 2009,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2009",
+      "description": "[ citation needed ] Since then, the Nike Free 5.0 V3 (2007), Free 5.0 V4 (2009), and Free 5.0 V5 (2013) have been released along with other models, such as the Free 3.0 V1–V5 and the Free 7.0 V1 and V2.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    },
+    {
+      "event_id": "nike_free__source_year__2011__in_2021__around_10_years_after_the_first_release_in_2011__th",
+      "entity_id": "nike_free",
+      "year": 2011,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2011",
+      "description": "In 2021, around 10 years after the first release in 2011, the Free Run 2 was available again.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    },
+    {
+      "event_id": "nike_free__source_year__2013____citation_needed___since_then__the_nike_free_5_0_v3__2007",
+      "entity_id": "nike_free",
+      "year": 2013,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2013",
+      "description": "[ citation needed ] Since then, the Nike Free 5.0 V3 (2007), Free 5.0 V4 (2009), and Free 5.0 V5 (2013) have been released along with other models, such as the Free 3.0 V1–V5 and the Free 7.0 V1 and V2.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    },
+    {
+      "event_id": "nike_free__source_year__2019__in_2019__nike_brought_back_the_numbering_system_in_the_new_n",
+      "entity_id": "nike_free",
+      "year": 2019,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2019",
+      "description": "In 2019, Nike brought back the numbering system in the new Nike Free RN 5.0 and the Free RN 3.0.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    },
+    {
+      "event_id": "nike_free__source_year__2021__in_2021__around_10_years_after_the_first_release_in_2011__th",
+      "entity_id": "nike_free",
+      "year": 2021,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Free source mention: 2021",
+      "description": "In 2021, around 10 years after the first release in 2011, the Free Run 2 was available again.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free"
+      ]
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_model_family__nike_free",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_free",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 2004,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike_free__graph_membership__seed",
+      "entity_id": "nike_free",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "technology_or_model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Free"
+    },
+    {
+      "claim_id": "nike_free__verified_parent__https___en_wikipedia_org_wiki_nike_free",
+      "entity_id": "nike_free",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Free",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Free as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/nike-free",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_Free",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://www.gq.com/story/nikes-free-sole-re-defined-running",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:history, hit:shoes, hit:sneaker"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_free/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_free/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_free/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_free/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "wikipedia_candidate",
+    "verified": false
+  }
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "value": "https://www.umbro.com/",
+    "normalized_value": "https://www.umbro.com",
+    "claim_type": "identity",
+    "source_url": "https://www.umbro.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://www.umbro.com/",
+    "evidence_locator": "https://www.umbro.com/",
+    "extracted_at_utc": "2026-04-19T02:56:39.617508+00:00",
+    "status": "verified",
+    "claim_id": "umbro_official_website_https_www_umbro_com_https_www_umbro_com",
+    "supporting_sources": [
+      "https://www.umbro.com/",
+      "https://www.umbro.com"
+    ]
+  },
+  {
+    "brand_id": "umbro",
+    "field_name": "wikipedia_title",
+    "value": "Umbro",
+    "normalized_value": "umbro",
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Umbro",
+    "source_type": "wikipedia",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Umbro",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+    "extracted_at_utc": "2026-04-19T02:56:39.617553+00:00",
+    "status": "verified",
+    "claim_id": "umbro_wikipedia_title_umbro_https_en_wikipedia_org_wiki_umbro"
+  },
+  {
+    "brand_id": "umbro",
+    "field_name": "founding_year",
+    "value": 2025,
+    "normalized_value": 2025,
+    "claim_type": "history",
+    "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.65,
+    "evidence_text": "Out of Line: AW25 Boot Pack - Umbro We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself. The AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beg",
+    "evidence_locator": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "extracted_at_utc": "2026-04-19T02:56:39.617637+00:00",
+    "status": "verified",
+    "claim_id": "umbro_founding_year_2025_https_www_umbro_com_en_football_campaigns_out_of_line_aw25_boot_pack"
+  },
+  {
+    "brand_id": "umbro",
+    "field_name": "official_websites",
+    "value": [
+      "https://www.umbro.com/"
+    ],
+    "normalized_value": [
+      "https://www.umbro.com"
+    ],
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Umbro",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.8,
+    "evidence_text": "Official websites imported from v1 brand record.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+    "extracted_at_utc": "2026-04-19T02:56:39.618397+00:00",
+    "status": "verified",
+    "claim_id": "umbro_official_websites_https_www_umbro_com_https_en_wikipedia_org_wiki_umbro"
+  },
+  {
+    "brand_id": "umbro",
+    "field_name": "origin_summary",
+    "value": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+    "normalized_value": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+    "claim_type": "narrative",
+    "source_url": "https://en.wikipedia.org/wiki/Umbro",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Umbro",
+    "extracted_at_utc": "2026-04-19T02:56:39.618402+00:00",
+    "status": "verified",
+    "claim_id": "umbro_origin_summary_umbro_com_au_umbro_is_an_english_sports_equipment_manufacturer_founded_in_1924_in_wilmslow_cheshire_and_based_in_manchester_they_specialise_in_football_and_rug"
+  },
+  {
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "normalized_value": "{'event_id': 'umbro_1924_1930_1924_logo_change', 'year': 1924, 'event_type': 'logo_change', 'title': 'Logo update: 1924 – 1930', 'description': 'The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.', 'related_logo_variant_id': 'umbro_1924_1930_1924', 'source_refs': ['logo_history']}",
+    "claim_type": "timeline_event",
+    "source_url": "logo_history",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+    "evidence_locator": "logo_history",
+    "extracted_at_utc": "2026-04-19T02:56:39.618412+00:00",
+    "status": "verified",
+    "claim_id": "umbro_timeline_event_event_id_umbro_1924_1930_1924_logo_change_year_1924_event_type_logo_change_title_logo_update_1924_1930_description_the_original_umbro_logo_already_features_the"
+  }
+]

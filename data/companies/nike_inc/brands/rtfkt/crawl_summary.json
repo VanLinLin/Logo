@@ -1,0 +1,14 @@
+{
+  "root_url": "https://rtfkt.com",
+  "backend": "crawl4ai_or_requests",
+  "backend_notes": [
+    "crawl4ai_subprocess_returncode:0",
+    "crawl4ai_subprocess_success_html"
+  ],
+  "retained_count": 1,
+  "dropped_count": 0,
+  "max_depth": 2,
+  "max_pages": 8,
+  "max_fetches": 16,
+  "fetched_count": 1
+}

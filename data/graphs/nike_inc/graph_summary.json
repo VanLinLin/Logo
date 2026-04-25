@@ -1,0 +1,2104 @@
+{
+  "schema_version": "logo_schema_v3_brand_graph",
+  "generated_at_utc": "2026-04-19T03:03:36.346580+00:00",
+  "graph_id": "nike_inc",
+  "root_entity_id": "nike_inc",
+  "entity_count": 24,
+  "edge_count": 23,
+  "claim_count": 58,
+  "entity_type_counts": {
+    "acquired_brand": 1,
+    "athlete_product_line": 1,
+    "company": 1,
+    "former_owned_brand": 3,
+    "licensed_product_line": 1,
+    "model_family": 5,
+    "owned_brand": 2,
+    "parent_brand": 1,
+    "product_franchise": 2,
+    "product_line": 2,
+    "sub_brand": 2,
+    "technology_or_model_family": 3
+  },
+  "status_counts": {
+    "candidate": 2,
+    "current": 4,
+    "former": 3,
+    "licensed": 1,
+    "seeded": 12,
+    "uncertain_or_inactive": 1,
+    "verified": 1
+  },
+  "relationship_type_counts": {
+    "acquired_brand": 1,
+    "formerly_owned_brand": 3,
+    "has_model_family": 8,
+    "has_product_line": 5,
+    "has_sub_brand": 2,
+    "is_core_brand_of": 1,
+    "licenses_brand_line": 1,
+    "owns_brand": 2
+  },
+  "lookup_by_name": {
+    "nike__inc": "nike_inc",
+    "nike_inc": "nike_inc",
+    "converse": "converse",
+    "jordan_brand": "jordan_brand",
+    "air_jordan": "air_jordan",
+    "nike": "nike",
+    "nike_golf": "nike_golf",
+    "nike_pro": "nike_pro",
+    "nike_blazer": "nike_blazer",
+    "air_force_1": "air_force_1",
+    "nike_dunk": "nike_dunk",
+    "air_max": "air_max",
+    "foamposite": "foamposite",
+    "nike_sb": "nike_sb",
+    "nike_cr7": "nike_cr7",
+    "cole_haan": "cole_haan",
+    "hurley_international": "hurley_international",
+    "nike_vision": "nike_vision",
+    "rtfkt": "rtfkt",
+    "umbro": "umbro",
+    "nike_acg": "nike_acg",
+    "nike_pegasus": "nike_pegasus",
+    "nike_mercurial": "nike_mercurial",
+    "nike_free": "nike_free",
+    "nike_react": "nike_react"
+  },
+  "verification": {
+    "generated_at_utc": "2026-04-19T03:03:36.346598+00:00",
+    "target_count": 15,
+    "verified_count": 1,
+    "candidate_supported_count": 11,
+    "reports": [
+      {
+        "entity_id": "air_jordan",
+        "display_name": "Air Jordan",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Air_Jordan"
+        ],
+        "selected_source_count": 2,
+        "packet_count": 2,
+        "claims": [
+          {
+            "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air_jordan",
+            "entity_id": "air_jordan",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "jordan_brand",
+              "relationship_type": "has_product_line",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Air Jordan as child of jordan_brand."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:01:57.444118+00:00"
+      },
+      {
+        "entity_id": "nike_golf",
+        "display_name": "Nike Golf",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike_Golf"
+        ],
+        "selected_source_count": 2,
+        "packet_count": 2,
+        "claims": [
+          {
+            "claim_id": "nike_golf__verified_parent__https___en_wikipedia_org_wiki_nike_golf",
+            "entity_id": "nike_golf",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_product_line",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike_Golf",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Nike Golf as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:04.451485+00:00"
+      },
+      {
+        "entity_id": "nike_pro",
+        "display_name": "Nike Pro",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike,_Inc."
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "nike_pro__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+            "entity_id": "nike_pro",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_product_line",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Nike Pro as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:12.082420+00:00"
+      },
+      {
+        "entity_id": "nike_blazer",
+        "display_name": "Nike Blazer",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike_Blazer"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "nike_blazer__verified_parent__https___en_wikipedia_org_wiki_nike_blazer",
+            "entity_id": "nike_blazer",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_model_family",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike_Blazer",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Nike Blazer as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:18.128544+00:00"
+      },
+      {
+        "entity_id": "air_force_1",
+        "display_name": "Air Force 1",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike_Air_Force"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "air_force_1__verified_parent__https___en_wikipedia_org_wiki_nike_air_force",
+            "entity_id": "air_force_1",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_model_family",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Force",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Air Force 1 as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:25.690036+00:00"
+      },
+      {
+        "entity_id": "nike_dunk",
+        "display_name": "Nike Dunk",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike_Dunk"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike_dunk",
+            "entity_id": "nike_dunk",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_model_family",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Nike Dunk as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:33.067197+00:00"
+      },
+      {
+        "entity_id": "air_max",
+        "display_name": "Air Max",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike_Air_Max"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "air_max__verified_parent__https___en_wikipedia_org_wiki_nike_air_max",
+            "entity_id": "air_max",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_product_line",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Air Max as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:40.561132+00:00"
+      },
+      {
+        "entity_id": "foamposite",
+        "display_name": "Foamposite",
+        "verified": true,
+        "confidence": 0.84,
+        "support_level": "official",
+        "evidence_refs": [
+          "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+          "https://en.wikipedia.org/wiki/Foamposite"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "foamposite__verified_parent__https___www_nike_com_w_foamposite_shoes_5j7dazy7ok",
+            "entity_id": "foamposite",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_model_family",
+              "support_level": "official"
+            },
+            "source_url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+            "status": "verified",
+            "confidence": 0.84,
+            "evidence_text": "Verifier support for Foamposite as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:49.364292+00:00"
+      },
+      {
+        "entity_id": "nike_sb",
+        "display_name": "Nike SB",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike_skateboarding",
+            "entity_id": "nike_sb",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_sub_brand",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Nike SB as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:02:55.742488+00:00"
+      },
+      {
+        "entity_id": "nike_cr7",
+        "display_name": "Nike CR7",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "https://soccerwearhouse.com/collections/cristiano-ronaldo-soccer-cleats"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "nike_cr7__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+            "entity_id": "nike_cr7",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_product_line",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Nike CR7 as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:03:02.218951+00:00"
+      },
+      {
+        "entity_id": "nike_acg",
+        "display_name": "Nike ACG",
+        "verified": false,
+        "confidence": 0.62,
+        "support_level": "reference",
+        "evidence_refs": [
+          "http://www.outdoorinov8.com/nikeacghistory.html"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "nike_acg__verified_parent__http___www_outdoorinov8_com_nikeacghistory_html",
+            "entity_id": "nike_acg",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_sub_brand",
+              "support_level": "reference"
+            },
+            "source_url": "http://www.outdoorinov8.com/nikeacghistory.html",
+            "status": "candidate",
+            "confidence": 0.62,
+            "evidence_text": "Verifier support for Nike ACG as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:03:08.605718+00:00"
+      },
+      {
+        "entity_id": "nike_pegasus",
+        "display_name": "Nike Pegasus",
+        "verified": false,
+        "confidence": 0.23,
+        "support_level": "none",
+        "evidence_refs": [],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [],
+        "generated_at_utc": "2026-04-19T03:03:16.628024+00:00"
+      },
+      {
+        "entity_id": "nike_mercurial",
+        "display_name": "Nike Mercurial",
+        "verified": false,
+        "confidence": 0.23,
+        "support_level": "none",
+        "evidence_refs": [],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [],
+        "generated_at_utc": "2026-04-19T03:03:23.243937+00:00"
+      },
+      {
+        "entity_id": "nike_free",
+        "display_name": "Nike Free",
+        "verified": false,
+        "confidence": 0.76,
+        "support_level": "wikipedia_candidate",
+        "evidence_refs": [
+          "https://en.wikipedia.org/wiki/Nike_Free",
+          "https://www.gq.com/story/nikes-free-sole-re-defined-running"
+        ],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [
+          {
+            "claim_id": "nike_free__verified_parent__https___en_wikipedia_org_wiki_nike_free",
+            "entity_id": "nike_free",
+            "field_name": "verified_parent_relationship",
+            "value": {
+              "parent_id": "nike",
+              "relationship_type": "has_model_family",
+              "support_level": "wikipedia_candidate"
+            },
+            "source_url": "https://en.wikipedia.org/wiki/Nike_Free",
+            "status": "candidate",
+            "confidence": 0.76,
+            "evidence_text": "Verifier support for Nike Free as child of nike."
+          }
+        ],
+        "generated_at_utc": "2026-04-19T03:03:29.676507+00:00"
+      },
+      {
+        "entity_id": "nike_react",
+        "display_name": "Nike React",
+        "verified": false,
+        "confidence": 0.23,
+        "support_level": "none",
+        "evidence_refs": [],
+        "selected_source_count": 3,
+        "packet_count": 3,
+        "claims": [],
+        "generated_at_utc": "2026-04-19T03:03:36.346468+00:00"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "entity_id": "nike_inc",
+      "display_name": "Nike, Inc.",
+      "entity_type": "company",
+      "status": "current",
+      "canonical_name": "Nike, Inc.",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q483915",
+      "wikipedia_title": "Nike,_Inc.",
+      "official_websites": [
+        "https://www.nike.com/"
+      ],
+      "logo_asset": {},
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.95,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q483915"
+      ],
+      "notes": "Logo_v3 seed for brand graph discovery: company, brands, sub-brands, product lines, model families, and logo variants."
+    },
+    {
+      "entity_id": "converse",
+      "display_name": "Converse",
+      "entity_type": "owned_brand",
+      "status": "current",
+      "canonical_name": "Converse",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q319515",
+      "wikipedia_title": "Converse (brand)",
+      "official_websites": [
+        "https://www.converse.com/"
+      ],
+      "logo_asset": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Converse_logo.svg",
+        "source": "wikidata_p154",
+        "wikidata_id": "Q319515",
+        "filename": "Converse logo.svg",
+        "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+        "note": "Resolved from Wikidata logo image property (P154)."
+      },
+      "start_year": 2003,
+      "end_year": null,
+      "confidence": 0.9,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q319515",
+        "https://en.wikipedia.org/wiki/Converse_(brand)",
+        "https://1000logos.net/converse-logo/"
+      ],
+      "notes": "Nike acquired Converse in 2003; verify against current filings before final publication."
+    },
+    {
+      "entity_id": "jordan_brand",
+      "display_name": "Jordan Brand",
+      "entity_type": "owned_brand",
+      "status": "current",
+      "canonical_name": "Jordan Brand",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q101144401",
+      "wikipedia_title": "Air_Jordan",
+      "official_websites": [
+        "https://www.nike.com/jordan"
+      ],
+      "logo_asset": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/37/Jumpman_logo.svg/330px-Jumpman_logo.svg.png",
+        "source": "wikipedia_summary_fallback",
+        "license_context": "remote reference; verify trademark/media rights before redistribution",
+        "note": "Jordan Brand Wikidata has no P154 logo image; fallback uses the Air Jordan page thumbnail."
+      },
+      "start_year": 1984,
+      "end_year": null,
+      "confidence": 0.9,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q101144401",
+        "https://en.wikipedia.org/wiki/Air_Jordan",
+        "https://1000logos.net/air-jordan-logo/"
+      ],
+      "notes": "Nike-created Jordan brand line that grew from Michael Jordan's Nike partnership."
+    },
+    {
+      "entity_id": "air_jordan",
+      "display_name": "Air Jordan",
+      "entity_type": "product_franchise",
+      "status": "seeded",
+      "canonical_name": "Air Jordan",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1984,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike",
+      "display_name": "Nike",
+      "entity_type": "parent_brand",
+      "status": "current",
+      "canonical_name": "Nike",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q483915",
+      "wikipedia_title": "Nike, Inc.",
+      "official_websites": [
+        "https://www.nike.com/"
+      ],
+      "logo_asset": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+        "source": "wikidata_p154",
+        "wikidata_id": "Q483915",
+        "filename": "Logo NIKE.svg",
+        "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+        "note": "Resolved from Wikidata logo image property (P154)."
+      },
+      "start_year": 1964,
+      "end_year": null,
+      "confidence": 0.95,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q483915",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://1000logos.net/nike-logo/"
+      ],
+      "notes": "Parent/core Nike brand. Blue Ribbon Sports was founded in 1964 and became Nike in 1971."
+    },
+    {
+      "entity_id": "nike_golf",
+      "display_name": "Nike Golf",
+      "entity_type": "product_line",
+      "status": "candidate",
+      "canonical_name": "Nike Golf",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.58,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_pro",
+      "display_name": "Nike Pro",
+      "entity_type": "product_line",
+      "status": "candidate",
+      "canonical_name": "Nike Pro",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.58,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_blazer",
+      "display_name": "Nike Blazer",
+      "entity_type": "model_family",
+      "status": "seeded",
+      "canonical_name": "Nike Blazer",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1973,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "air_force_1",
+      "display_name": "Air Force 1",
+      "entity_type": "model_family",
+      "status": "seeded",
+      "canonical_name": "Air Force 1",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1982,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_dunk",
+      "display_name": "Nike Dunk",
+      "entity_type": "model_family",
+      "status": "seeded",
+      "canonical_name": "Nike Dunk",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1985,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "air_max",
+      "display_name": "Air Max",
+      "entity_type": "product_franchise",
+      "status": "seeded",
+      "canonical_name": "Air Max",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1987,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "foamposite",
+      "display_name": "Foamposite",
+      "entity_type": "technology_or_model_family",
+      "status": "verified",
+      "canonical_name": "Foamposite",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1997,
+      "end_year": null,
+      "confidence": 0.84,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Foamposite",
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion. Promoted by v3 graph verifier."
+    },
+    {
+      "entity_id": "nike_sb",
+      "display_name": "Nike SB",
+      "entity_type": "sub_brand",
+      "status": "seeded",
+      "canonical_name": "Nike SB",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 2002,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_cr7",
+      "display_name": "Nike CR7",
+      "entity_type": "athlete_product_line",
+      "status": "seeded",
+      "canonical_name": "Nike CR7",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "cole_haan",
+      "display_name": "Cole Haan",
+      "entity_type": "former_owned_brand",
+      "status": "former",
+      "canonical_name": "Cole Haan",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q4356504",
+      "wikipedia_title": "Cole Haan",
+      "official_websites": [
+        "https://www.colehaan.com/"
+      ],
+      "logo_asset": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole_Haan_Logo.svg",
+        "source": "wikidata_p154",
+        "wikidata_id": "Q4356504",
+        "filename": "Cole Haan Logo.svg",
+        "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+        "note": "Resolved from Wikidata logo image property (P154)."
+      },
+      "start_year": 1988,
+      "end_year": 2013,
+      "confidence": 0.9,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q4356504",
+        "https://en.wikipedia.org/wiki/Cole_Haan",
+        "https://1000logos.net/cole-haan-logo/"
+      ],
+      "notes": "Former Nike-owned brand; sale completed in fiscal 2013."
+    },
+    {
+      "entity_id": "hurley_international",
+      "display_name": "Hurley International",
+      "entity_type": "former_owned_brand",
+      "status": "former",
+      "canonical_name": "Hurley International",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q3266971",
+      "wikipedia_title": "Hurley International",
+      "official_websites": [
+        "https://www.hurley.com/"
+      ],
+      "logo_asset": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurley_company_logo.png",
+        "source": "wikidata_p154",
+        "wikidata_id": "Q3266971",
+        "filename": "Hurley company logo.png",
+        "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+        "note": "Resolved from Wikidata logo image property (P154)."
+      },
+      "start_year": 2002,
+      "end_year": 2019,
+      "confidence": 0.9,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q3266971",
+        "https://en.wikipedia.org/wiki/Hurley_International"
+      ],
+      "notes": "Former Nike-owned surf brand; sold to Bluestar Alliance."
+    },
+    {
+      "entity_id": "nike_vision",
+      "display_name": "Nike Vision",
+      "entity_type": "licensed_product_line",
+      "status": "licensed",
+      "canonical_name": "Nike Vision",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q16873429",
+      "wikipedia_title": "Nike Vision",
+      "official_websites": [
+        "https://www.nikevision.com/"
+      ],
+      "logo_asset": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+        "source": "wikidata_p154",
+        "wikidata_id": "Q16873429",
+        "filename": "Logo NIKE.svg",
+        "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+        "note": "Resolved from Wikidata logo image property (P154)."
+      },
+      "start_year": 1999,
+      "end_year": null,
+      "confidence": 0.78,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q16873429",
+        "https://en.wikipedia.org/wiki/Nike_Vision"
+      ],
+      "notes": "Nike eyewear line/license, not modeled as a standalone owned subsidiary."
+    },
+    {
+      "entity_id": "rtfkt",
+      "display_name": "RTFKT",
+      "entity_type": "acquired_brand",
+      "status": "uncertain_or_inactive",
+      "canonical_name": "RTFKT",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q111442059",
+      "wikipedia_title": "Nike,_Inc.",
+      "official_websites": [
+        "https://rtfkt.com"
+      ],
+      "logo_asset": {
+        "url": "https://rtfkt.com/favicon.ico",
+        "source": "official_favicon_fallback",
+        "license_context": "remote reference; verify trademark/media rights before redistribution",
+        "note": "Temporary favicon fallback until a verified RTFKT logo asset is resolved."
+      },
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.62,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q111442059",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Acquired in 2021; later inactive/sale status needs stricter verification."
+    },
+    {
+      "entity_id": "umbro",
+      "display_name": "Umbro",
+      "entity_type": "former_owned_brand",
+      "status": "former",
+      "canonical_name": "Umbro",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": "Q652047",
+      "wikipedia_title": "Umbro",
+      "official_websites": [
+        "https://www.umbro.com/"
+      ],
+      "logo_asset": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umbro_2024_logo.svg",
+        "source": "wikidata_p154",
+        "wikidata_id": "Q652047",
+        "filename": "Umbro 2024 logo.svg",
+        "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+        "note": "Resolved from Wikidata logo image property (P154)."
+      },
+      "start_year": 2008,
+      "end_year": 2012,
+      "confidence": 0.9,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q652047",
+        "https://en.wikipedia.org/wiki/Umbro",
+        "https://1000logos.net/umbro-logo/"
+      ],
+      "notes": "Former Nike-owned football brand; sold to Iconix."
+    },
+    {
+      "entity_id": "nike_acg",
+      "display_name": "Nike ACG",
+      "entity_type": "sub_brand",
+      "status": "seeded",
+      "canonical_name": "Nike ACG",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1989,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_pegasus",
+      "display_name": "Nike Pegasus",
+      "entity_type": "model_family",
+      "status": "seeded",
+      "canonical_name": "Nike Pegasus",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1983,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_mercurial",
+      "display_name": "Nike Mercurial",
+      "entity_type": "model_family",
+      "status": "seeded",
+      "canonical_name": "Nike Mercurial",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 1998,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_free",
+      "display_name": "Nike Free",
+      "entity_type": "technology_or_model_family",
+      "status": "seeded",
+      "canonical_name": "Nike Free",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 2004,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    },
+    {
+      "entity_id": "nike_react",
+      "display_name": "Nike React",
+      "entity_type": "technology_or_model_family",
+      "status": "seeded",
+      "canonical_name": "Nike React",
+      "ultimate_parent_id": "nike_inc",
+      "wikidata_id": null,
+      "wikipedia_title": null,
+      "official_websites": [],
+      "logo_asset": {},
+      "start_year": 2017,
+      "end_year": null,
+      "confidence": 0.72,
+      "evidence_refs": [],
+      "notes": "Series-level candidate in v3 graph. Needs official-source verification before promotion."
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "nike_inc__owns_brand__converse",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "converse",
+      "relationship_type": "owns_brand",
+      "status": "current",
+      "confidence": 0.9,
+      "start_year": 2003,
+      "end_year": null,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q319515",
+        "https://en.wikipedia.org/wiki/Converse_(brand)",
+        "https://1000logos.net/converse-logo/"
+      ],
+      "notes": "Nike acquired Converse in 2003; verify against current filings before final publication."
+    },
+    {
+      "edge_id": "nike_inc__owns_brand__jordan_brand",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "jordan_brand",
+      "relationship_type": "owns_brand",
+      "status": "current",
+      "confidence": 0.9,
+      "start_year": 1984,
+      "end_year": null,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q101144401",
+        "https://en.wikipedia.org/wiki/Air_Jordan",
+        "https://1000logos.net/air-jordan-logo/"
+      ],
+      "notes": "Nike-created Jordan brand line that grew from Michael Jordan's Nike partnership."
+    },
+    {
+      "edge_id": "jordan_brand__has_product_line__air_jordan",
+      "source_entity_id": "jordan_brand",
+      "target_entity_id": "air_jordan",
+      "relationship_type": "has_product_line",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1984,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike_inc__is_core_brand_of__nike",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "nike",
+      "relationship_type": "is_core_brand_of",
+      "status": "current",
+      "confidence": 0.95,
+      "start_year": 1964,
+      "end_year": null,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q483915",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://1000logos.net/nike-logo/"
+      ],
+      "notes": "Parent/core Nike brand. Blue Ribbon Sports was founded in 1964 and became Nike in 1971."
+    },
+    {
+      "edge_id": "nike__has_product_line__nike_golf",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_golf",
+      "relationship_type": "has_product_line",
+      "status": "candidate",
+      "confidence": 0.58,
+      "start_year": null,
+      "end_year": null,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Candidate edge discovered from rtfkt context."
+    },
+    {
+      "edge_id": "nike__has_product_line__nike_pro",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_pro",
+      "relationship_type": "has_product_line",
+      "status": "candidate",
+      "confidence": 0.58,
+      "start_year": null,
+      "end_year": null,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Candidate edge discovered from rtfkt context."
+    },
+    {
+      "edge_id": "nike__has_model_family__nike_blazer",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_blazer",
+      "relationship_type": "has_model_family",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1973,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_model_family__air_force_1",
+      "source_entity_id": "nike",
+      "target_entity_id": "air_force_1",
+      "relationship_type": "has_model_family",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1982,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_model_family__nike_dunk",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_dunk",
+      "relationship_type": "has_model_family",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1985,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_product_line__air_max",
+      "source_entity_id": "nike",
+      "target_entity_id": "air_max",
+      "relationship_type": "has_product_line",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1987,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_model_family__foamposite",
+      "source_entity_id": "nike",
+      "target_entity_id": "foamposite",
+      "relationship_type": "has_model_family",
+      "status": "verified",
+      "confidence": 0.84,
+      "start_year": 1997,
+      "end_year": null,
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Foamposite",
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+      ],
+      "notes": "Candidate edge discovered from rtfkt context."
+    },
+    {
+      "edge_id": "nike__has_sub_brand__nike_sb",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_sb",
+      "relationship_type": "has_sub_brand",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 2002,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_product_line__nike_cr7",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_cr7",
+      "relationship_type": "has_product_line",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": null,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike_inc__formerly_owned_brand__cole_haan",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "cole_haan",
+      "relationship_type": "formerly_owned_brand",
+      "status": "former",
+      "confidence": 0.9,
+      "start_year": 1988,
+      "end_year": 2013,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q4356504",
+        "https://en.wikipedia.org/wiki/Cole_Haan",
+        "https://1000logos.net/cole-haan-logo/"
+      ],
+      "notes": "Former Nike-owned brand; sale completed in fiscal 2013."
+    },
+    {
+      "edge_id": "nike_inc__formerly_owned_brand__hurley_international",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "hurley_international",
+      "relationship_type": "formerly_owned_brand",
+      "status": "former",
+      "confidence": 0.9,
+      "start_year": 2002,
+      "end_year": 2019,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q3266971",
+        "https://en.wikipedia.org/wiki/Hurley_International"
+      ],
+      "notes": "Former Nike-owned surf brand; sold to Bluestar Alliance."
+    },
+    {
+      "edge_id": "nike_inc__licenses_brand_line__nike_vision",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "nike_vision",
+      "relationship_type": "licenses_brand_line",
+      "status": "licensed",
+      "confidence": 0.78,
+      "start_year": 1999,
+      "end_year": null,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q16873429",
+        "https://en.wikipedia.org/wiki/Nike_Vision"
+      ],
+      "notes": "Nike eyewear line/license, not modeled as a standalone owned subsidiary."
+    },
+    {
+      "edge_id": "nike_inc__acquired_brand__rtfkt",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "rtfkt",
+      "relationship_type": "acquired_brand",
+      "status": "uncertain_or_inactive",
+      "confidence": 0.62,
+      "start_year": 2021,
+      "end_year": 2025,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q111442059",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "notes": "Acquired in 2021; later inactive/sale status needs stricter verification."
+    },
+    {
+      "edge_id": "nike_inc__formerly_owned_brand__umbro",
+      "source_entity_id": "nike_inc",
+      "target_entity_id": "umbro",
+      "relationship_type": "formerly_owned_brand",
+      "status": "former",
+      "confidence": 0.9,
+      "start_year": 2008,
+      "end_year": 2012,
+      "evidence_refs": [
+        "https://www.wikidata.org/wiki/Q652047",
+        "https://en.wikipedia.org/wiki/Umbro",
+        "https://1000logos.net/umbro-logo/"
+      ],
+      "notes": "Former Nike-owned football brand; sold to Iconix."
+    },
+    {
+      "edge_id": "nike__has_sub_brand__nike_acg",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_acg",
+      "relationship_type": "has_sub_brand",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1989,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_model_family__nike_pegasus",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_pegasus",
+      "relationship_type": "has_model_family",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1983,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_model_family__nike_mercurial",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_mercurial",
+      "relationship_type": "has_model_family",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 1998,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_model_family__nike_free",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_free",
+      "relationship_type": "has_model_family",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 2004,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    },
+    {
+      "edge_id": "nike__has_model_family__nike_react",
+      "source_entity_id": "nike",
+      "target_entity_id": "nike_react",
+      "relationship_type": "has_model_family",
+      "status": "seeded",
+      "confidence": 0.72,
+      "start_year": 2017,
+      "end_year": null,
+      "evidence_refs": [],
+      "notes": "Candidate edge discovered from seed context."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "converse__origin_story_summary__https___www_conversecolombia_org_about_3",
+      "entity_id": "converse",
+      "field_name": "origin_story_summary",
+      "value": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles.",
+      "source_url": "https://www.conversecolombia.org/about-3",
+      "status": "verified",
+      "confidence": 0.9,
+      "evidence_text": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles."
+    },
+    {
+      "claim_id": "jordan_brand__origin_story_summary__https___www_nike_com_jordan",
+      "entity_id": "jordan_brand",
+      "field_name": "origin_story_summary",
+      "value": "Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The shoes, related apparel and accessories are now marketed under Jordan Brand . The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. The shoes were designed for Nike by Peter Moore , Tinker Hatfield , and Bruce Kilgore. The brand's logo, known as the \" Jumpman \", originated from a photograph by Co Rentmeester that was taken before Jordan played for Team USA in the 1984 Summer Olympics .",
+      "source_url": "https://www.nike.com/jordan",
+      "status": "verified",
+      "confidence": 0.9,
+      "evidence_text": "Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The shoes, related apparel and accessories are now marketed under Jordan Brand . The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. The shoes were designed for Nike by Peter Moore , Tinker Hatfield , and Bruce Kilgore. The brand's logo, known as the \" Jumpman \", originated from a photograph by Co Rentmeester that was taken before Jordan played for Team USA in the 1984 Summer Olympics ."
+    },
+    {
+      "claim_id": "air_jordan__graph_membership__seed",
+      "entity_id": "air_jordan",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Air Jordan"
+    },
+    {
+      "claim_id": "nike__origin_story_summary__https___www_nike_com",
+      "entity_id": "nike",
+      "field_name": "origin_story_summary",
+      "value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+      "source_url": "https://www.nike.com/",
+      "status": "verified",
+      "confidence": 0.95,
+      "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo."
+    },
+    {
+      "claim_id": "nike_golf__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_golf",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...4, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 19..."
+    },
+    {
+      "claim_id": "nike_pro__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_pro",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "... Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008..."
+    },
+    {
+      "claim_id": "nike_blazer__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_blazer",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...y Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned..."
+    },
+    {
+      "claim_id": "air_force_1__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "air_force_1",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "... and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , U..."
+    },
+    {
+      "claim_id": "nike_dunk__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_dunk",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...ht , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and H..."
+    },
+    {
+      "claim_id": "air_max__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "air_max",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...icially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley Inte..."
+    },
+    {
+      "claim_id": "foamposite__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "foamposite",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "technology_or_model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...came Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . I..."
+    },
+    {
+      "claim_id": "nike_sb__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_sb",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...nc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufa..."
+    },
+    {
+      "claim_id": "nike_cr7__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_cr7",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "athlete_product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...e company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sport..."
+    },
+    {
+      "claim_id": "air_jordan__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "air_jordan",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...ss of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail store..."
+    },
+    {
+      "claim_id": "cole_haan__origin_story_summary__https___www_colehaan_com_pages_brand_protection",
+      "entity_id": "cole_haan",
+      "field_name": "origin_story_summary",
+      "value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+      "source_url": "https://www.colehaan.com/pages/brand-protection",
+      "status": "verified",
+      "confidence": 0.9,
+      "evidence_text": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire ."
+    },
+    {
+      "claim_id": "hurley_international__origin_story_summary__https___www_hurley_com_pages_about_world_of_hurley",
+      "entity_id": "hurley_international",
+      "field_name": "origin_story_summary",
+      "value": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living.",
+      "source_url": "https://www.hurley.com/pages/about-world-of-hurley",
+      "status": "verified",
+      "confidence": 0.9,
+      "evidence_text": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living."
+    },
+    {
+      "claim_id": "nike_vision__origin_story_summary__https___www_nikevision_com",
+      "entity_id": "nike_vision",
+      "field_name": "origin_story_summary",
+      "value": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability.",
+      "source_url": "https://www.nikevision.com/",
+      "status": "candidate",
+      "confidence": 0.78,
+      "evidence_text": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability."
+    },
+    {
+      "claim_id": "rtfkt__origin_story_summary__https___rtfkt_com",
+      "entity_id": "rtfkt",
+      "field_name": "origin_story_summary",
+      "value": "RTFKT official page.",
+      "source_url": "https://rtfkt.com",
+      "status": "candidate",
+      "confidence": 0.62,
+      "evidence_text": "RTFKT official page."
+    },
+    {
+      "claim_id": "nike_golf__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_golf",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...\"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_pro__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_pro",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...n Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_blazer__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_blazer",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "... Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "air_force_1__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "air_force_1",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...hil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_dunk__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_dunk",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...nd officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "air_max__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "air_max",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...y became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "foamposite__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "foamposite",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "technology_or_model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...ike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_sb__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_sb",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "... May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_cr7__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_cr7",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "athlete_product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...any takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "air_jordan__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "air_jordan",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": ".... [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "umbro__origin_story_summary__https___www_umbro_com_en_football_campaigns_out_of_line_aw25_boot_pack",
+      "entity_id": "umbro",
+      "field_name": "origin_story_summary",
+      "value": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+      "source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+      "status": "verified",
+      "confidence": 0.9,
+      "evidence_text": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries."
+    },
+    {
+      "claim_id": "nike_sb__graph_membership__seed",
+      "entity_id": "nike_sb",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike SB"
+    },
+    {
+      "claim_id": "nike_acg__graph_membership__seed",
+      "entity_id": "nike_acg",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike ACG"
+    },
+    {
+      "claim_id": "air_max__graph_membership__seed",
+      "entity_id": "air_max",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Air Max"
+    },
+    {
+      "claim_id": "air_force_1__graph_membership__seed",
+      "entity_id": "air_force_1",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Air Force 1"
+    },
+    {
+      "claim_id": "nike_dunk__graph_membership__seed",
+      "entity_id": "nike_dunk",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Dunk"
+    },
+    {
+      "claim_id": "nike_blazer__graph_membership__seed",
+      "entity_id": "nike_blazer",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Blazer"
+    },
+    {
+      "claim_id": "nike_pegasus__graph_membership__seed",
+      "entity_id": "nike_pegasus",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Pegasus"
+    },
+    {
+      "claim_id": "nike_mercurial__graph_membership__seed",
+      "entity_id": "nike_mercurial",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Mercurial"
+    },
+    {
+      "claim_id": "nike_free__graph_membership__seed",
+      "entity_id": "nike_free",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "technology_or_model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Free"
+    },
+    {
+      "claim_id": "nike_react__graph_membership__seed",
+      "entity_id": "nike_react",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "technology_or_model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike React"
+    },
+    {
+      "claim_id": "nike_cr7__graph_membership__seed",
+      "entity_id": "nike_cr7",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "athlete_product_line"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike CR7"
+    },
+    {
+      "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air__2023_american_film",
+      "entity_id": "air_jordan",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Air_(2023_American_film)",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Jordan as child of jordan_brand."
+    },
+    {
+      "claim_id": "nike_golf__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_golf",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Golf as child of nike."
+    },
+    {
+      "claim_id": "nike_pro__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_pro",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Pro as child of nike."
+    },
+    {
+      "claim_id": "nike_blazer__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_blazer",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Blazer as child of nike."
+    },
+    {
+      "claim_id": "air_force_1__verified_parent__https___en_wikipedia_org_wiki_nike_air_force",
+      "entity_id": "air_force_1",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Force",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Force 1 as child of nike."
+    },
+    {
+      "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_dunk",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Dunk as child of nike."
+    },
+    {
+      "claim_id": "air_max__verified_parent__https___en_wikipedia_org_wiki_nike_air_max",
+      "entity_id": "air_max",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Max as child of nike."
+    },
+    {
+      "claim_id": "foamposite__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "foamposite",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Foamposite as child of nike."
+    },
+    {
+      "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_sb",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "official"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.6,
+      "evidence_text": "Verifier support for Nike SB as child of nike."
+    },
+    {
+      "claim_id": "nike_cr7__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_cr7",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike CR7 as child of nike."
+    },
+    {
+      "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air_jordan",
+      "entity_id": "air_jordan",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Jordan as child of jordan_brand."
+    },
+    {
+      "claim_id": "nike_golf__verified_parent__https___en_wikipedia_org_wiki_nike_golf",
+      "entity_id": "nike_golf",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Golf",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Golf as child of nike."
+    },
+    {
+      "claim_id": "nike_blazer__verified_parent__https___en_wikipedia_org_wiki_nike_blazer",
+      "entity_id": "nike_blazer",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Blazer",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Blazer as child of nike."
+    },
+    {
+      "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike_dunk",
+      "entity_id": "nike_dunk",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Dunk as child of nike."
+    },
+    {
+      "claim_id": "foamposite__verified_parent__https___www_nike_com_w_foamposite_shoes_5j7dazy7ok",
+      "entity_id": "foamposite",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "official"
+      },
+      "source_url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+      "status": "verified",
+      "confidence": 0.84,
+      "evidence_text": "Verifier support for Foamposite as child of nike."
+    },
+    {
+      "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike_skateboarding",
+      "entity_id": "nike_sb",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike SB as child of nike."
+    },
+    {
+      "claim_id": "nike_acg__verified_parent__http___www_outdoorinov8_com_nikeacghistory_html",
+      "entity_id": "nike_acg",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "reference"
+      },
+      "source_url": "http://www.outdoorinov8.com/nikeacghistory.html",
+      "status": "candidate",
+      "confidence": 0.62,
+      "evidence_text": "Verifier support for Nike ACG as child of nike."
+    },
+    {
+      "claim_id": "nike_free__verified_parent__https___en_wikipedia_org_wiki_nike_free",
+      "entity_id": "nike_free",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Free",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Free as child of nike."
+    }
+  ]
+}

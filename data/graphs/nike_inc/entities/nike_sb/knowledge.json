@@ -1,0 +1,351 @@
+{
+  "entity_id": "nike_sb",
+  "display_name": "Nike SB",
+  "canonical_name": "Nike SB",
+  "entity_type": "sub_brand",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 2002,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "Nike Skateboarding - Wikipedia Nike Skateboarding - Wikipedia Contents Nike Skateboarding History Competitions Special editions Team Videography References Nike Skateboarding , primarily known as Nike SB , is the Nike brand for its line of shoes, clothing, and equipment for skateboarding . [ 2 ] In 2002, Nike introduced the \"SB\" brand. The Nike SB Dunk Low model was released, featuring a padded tongue and collar, along with \"Zoom Air\" insoles; the shoe was more similar to other skate shoe styles than the corporation's previous attempts.",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/nike-sb",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://www.hibbett.com/blog-expert-advice/what-does-the-sb-on-nike-mean-skateboardings-footprint-in-sneaker-lore.html",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "Nike Skateboarding - Wikipedia Nike Skateboarding - Wikipedia Contents Nike Skateboarding History Competitions Special editions Team Videography References Nike Skateboarding , primarily known as Nike SB , is the Nike brand for its line of shoes, clothing, and equipment for skateboarding . [ 2 ] In 2002, Nike introduced the \"SB\" brand. The Nike SB Dunk Low model was released, featuring a padded tongue and collar, along with \"Zoom Air\" insoles; the shoe was more similar to other skate shoe styles than the corporation's previous attempts.",
+    "graph_context": [
+      {
+        "claim_id": "nike_sb__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_sub_brand",
+          "entity_type": "sub_brand"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc."
+      },
+      {
+        "claim_id": "nike_sb__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_sub_brand",
+          "entity_type": "sub_brand"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "nike_sb__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_sub_brand",
+          "entity_type": "sub_brand"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_sub_brand",
+          "support_level": "official"
+        },
+        "status": "candidate",
+        "confidence": 0.6,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike_skateboarding",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_sub_brand",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "nike_sb__source_year__2002____2___in_2002__nike_introduced_the__sb__brand",
+      "entity_id": "nike_sb",
+      "year": 2002,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2002",
+      "description": "[ 2 ] In 2002, Nike introduced the \"SB\" brand.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    },
+    {
+      "event_id": "nike_sb__start__2002",
+      "entity_id": "nike_sb",
+      "year": 2002,
+      "event_type": "entity_start",
+      "title": "Nike SB starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ]
+    },
+    {
+      "event_id": "nike__has_sub_brand__nike_sb__relationship_start__2002",
+      "entity_id": "nike_sb",
+      "year": 2002,
+      "event_type": "relationship_start",
+      "title": "has_sub_brand starts",
+      "description": "Relationship has_sub_brand between nike and nike_sb starts in 2002.",
+      "related_entity_id": "nike",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike_sb__source_year__2004____3___in_2004__nike_sb_signed_paul_rodriguez_as_a_figurehead",
+      "entity_id": "nike_sb",
+      "year": 2004,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2004",
+      "description": "[ 3 ] In 2004, Nike SB signed Paul Rodriguez as a figurehead for the brand and recruited Lewis Marnell as the sole Australian team rider during the same period.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    },
+    {
+      "event_id": "nike_sb__source_year__2005__in_2005__rodriguez_released_a_signature_shoe_model_named_the",
+      "entity_id": "nike_sb",
+      "year": 2005,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2005",
+      "description": "In 2005, Rodriguez released a signature shoe model named the \"Nike SB Paul Rodriguez Zoom Air Low\".",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    },
+    {
+      "event_id": "nike_sb__source_year__2007__mountain_previously_rode_for_adidas___6___and_then_joined_ni",
+      "entity_id": "nike_sb",
+      "year": 2007,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2007",
+      "description": "Mountain previously rode for Adidas [ 6 ] and then joined Nike SB in 2007.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    },
+    {
+      "event_id": "nike_sb__source_year__2007__nike_sb_released_its_first_video_nothing_but_the_truth_in_20",
+      "entity_id": "nike_sb",
+      "year": 2007,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2007",
+      "description": "Nike SB released its first video Nothing But The Truth in 2007 and held the premiere at in New York City, U.S.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    },
+    {
+      "event_id": "nike_sb__source_year__2009____9___in_2009__eric_koston_left_lakai_limited_footwear_to_jo",
+      "entity_id": "nike_sb",
+      "year": 2009,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2009",
+      "description": "[ 9 ] In 2009, Eric Koston left Lakai Limited Footwear to join Nike [ 10 ] and a video featuring the Nike SB amateur team, called Debacle , was released later in the year.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    },
+    {
+      "event_id": "nike_sb__source_year__2011____11___in_december_2011__the_video_sb_chronicles_vol",
+      "entity_id": "nike_sb",
+      "year": 2011,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2011",
+      "description": "[ 11 ] In December 2011, the video SB Chronicles Vol.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    },
+    {
+      "event_id": "nike_sb__source_year__2012____12___in_2012__professional_sean_malto__riding_for_girl__le",
+      "entity_id": "nike_sb",
+      "year": 2012,
+      "event_type": "source_mentioned_year",
+      "title": "Nike SB source mention: 2012",
+      "description": "[ 12 ] In 2012, professional Sean Malto (riding for Girl) left Etnies for Nike SB, shortly after his 2011 street league skateboarding win.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ]
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_sub_brand__nike_sb",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_sb",
+        "relationship_type": "has_sub_brand",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 2002,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike_sb__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_sb",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...nc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufa..."
+    },
+    {
+      "claim_id": "nike_sb__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_sb",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "... May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_sb__graph_membership__seed",
+      "entity_id": "nike_sb",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike SB"
+    },
+    {
+      "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_sb",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "official"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.6,
+      "evidence_text": "Verifier support for Nike SB as child of nike."
+    },
+    {
+      "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike_skateboarding",
+      "entity_id": "nike_sb",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike SB as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/nike-sb",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://www.hibbett.com/blog-expert-advice/what-does-the-sb-on-nike-mean-skateboardings-footprint-in-sneaker-lore.html",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:history, hit:shoes, hit:sneaker"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_sb/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_sb/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_sb/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_sb/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "wikipedia_candidate",
+    "verified": false
+  }
+}

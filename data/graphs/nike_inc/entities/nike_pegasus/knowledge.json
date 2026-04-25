@@ -1,0 +1,150 @@
+{
+  "entity_id": "nike_pegasus",
+  "display_name": "Nike Pegasus",
+  "canonical_name": "Nike Pegasus",
+  "entity_type": "model_family",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 1983,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "All Products (13351) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/nike-pegasus",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike_timeline",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://www.nflshop.com/nike-footwear/br-2984+d-2337446640+z-9679-614745150",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "All Products (13351) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers",
+    "graph_context": [
+      {
+        "claim_id": "nike_pegasus__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "model_family"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "nike_pegasus__start__1983",
+      "entity_id": "nike_pegasus",
+      "year": 1983,
+      "event_type": "entity_start",
+      "title": "Nike Pegasus starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_model_family__nike_pegasus__relationship_start__1983",
+      "entity_id": "nike_pegasus",
+      "year": 1983,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_pegasus starts in 1983.",
+      "related_entity_id": "nike",
+      "source_refs": []
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_model_family__nike_pegasus",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_pegasus",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1983,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike_pegasus__graph_membership__seed",
+      "entity_id": "nike_pegasus",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Pegasus"
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/nike-pegasus",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_timeline",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://www.nflshop.com/nike-footwear/br-2984+d-2337446640+z-9679-614745150",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes, hit:sneaker, hit:brand"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_pegasus/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_pegasus/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_pegasus/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_pegasus/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "none",
+    "verified": false
+  }
+}

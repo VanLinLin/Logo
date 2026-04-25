@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.nike.com/w/air-jordan",
+    "title": "Nike Air Jordan",
+    "snippet": "Generated Nike official collection URL candidate.",
+    "role": "official_series",
+    "query": "generated:official_series_alias",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.nike.com",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+  },
+  {
+    "url": "https://www.nike.com/w?q=Air+Jordan",
+    "title": "Nike search for Air Jordan",
+    "snippet": "Generated Nike official search URL.",
+    "role": "official_series",
+    "query": "generated:official_series_alias",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.nike.com",
+    "score": 16.9,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "title": "Air Jordan - Wikipedia",
+    "snippet": "Generated exact Wikipedia URL candidate.",
+    "role": "wikipedia",
+    "query": "generated:wikipedia_exact_alias",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  }
+]

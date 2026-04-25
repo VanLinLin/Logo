@@ -1,0 +1,15 @@
+{
+  "company_name": "Nike, Inc.",
+  "company_id": "nike_inc",
+  "wikidata_id": "Q483915",
+  "wikipedia_title": "Nike,_Inc.",
+  "official_websites": [
+    "https://www.nike.com/"
+  ],
+  "priority_brands": [
+    "Nike",
+    "Jordan Brand",
+    "Converse"
+  ],
+  "notes": "Initial v3 seed focused on company-to-brand-family knowledge discovery."
+}

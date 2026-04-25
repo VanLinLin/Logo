@@ -1,0 +1,210 @@
+{
+  "entity_id": "nike_cr7",
+  "display_name": "Nike CR7",
+  "canonical_name": "Nike CR7",
+  "entity_type": "athlete_product_line",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": null,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "[ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7.",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/nike-cr7",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://soccerwearhouse.com/collections/cristiano-ronaldo-soccer-cleats",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "[ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7.",
+    "graph_context": [
+      {
+        "claim_id": "nike_cr7__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "entity_type": "athlete_product_line"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc."
+      },
+      {
+        "claim_id": "nike_cr7__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "entity_type": "athlete_product_line"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "nike_cr7__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "entity_type": "athlete_product_line"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "nike_cr7__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      }
+    ]
+  },
+  "timeline": [],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_product_line__nike_cr7",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_cr7",
+        "relationship_type": "has_product_line",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": null,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike_cr7__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_cr7",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "athlete_product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...e company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sport..."
+    },
+    {
+      "claim_id": "nike_cr7__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_cr7",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "athlete_product_line"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...any takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_cr7__graph_membership__seed",
+      "entity_id": "nike_cr7",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "athlete_product_line"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike CR7"
+    },
+    {
+      "claim_id": "nike_cr7__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_cr7",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike CR7 as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/nike-cr7",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://soccerwearhouse.com/collections/cristiano-ronaldo-soccer-cleats",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_cr7/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_cr7/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_cr7/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_cr7/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": false,
+    "has_logo": false,
+    "support_level": "wikipedia_candidate",
+    "verified": false
+  }
+}

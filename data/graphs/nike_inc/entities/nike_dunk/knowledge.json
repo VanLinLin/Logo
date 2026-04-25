@@ -1,0 +1,274 @@
+{
+  "entity_id": "nike_dunk",
+  "display_name": "Nike Dunk",
+  "canonical_name": "Nike Dunk",
+  "entity_type": "model_family",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 1985,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "Nike Dunk - Wikipedia Nike Dunk - Wikipedia Contents Nike Dunk Overview Models References External links Nike Dunk is a line of shoes released by Nike in 1985. [ 2 ] A version of the dunk that features the original upper of the shoe but with the sole of the Nike Air Train that contains the company's air technology. SB Dunk was used by Nike to enter the skateboarding market, launching a variant of the shoe made exclusively for skateboarding.",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/nike-dunk",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://www.footlocker.com/category/shoes/nike/dunk.html",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "Nike Dunk - Wikipedia Nike Dunk - Wikipedia Contents Nike Dunk Overview Models References External links Nike Dunk is a line of shoes released by Nike in 1985. [ 2 ] A version of the dunk that features the original upper of the shoe but with the sole of the Nike Air Train that contains the company's air technology. SB Dunk was used by Nike to enter the skateboarding market, launching a variant of the shoe made exclusively for skateboarding.",
+    "graph_context": [
+      {
+        "claim_id": "nike_dunk__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "model_family"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc."
+      },
+      {
+        "claim_id": "nike_dunk__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "model_family"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "nike_dunk__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "entity_type": "model_family"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike_dunk",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_model_family",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike_Dunk"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "nike_dunk__source_year__1985__nike_dunk___wikipedia_nike_dunk___wikipedia_contents_nike_du",
+      "entity_id": "nike_dunk",
+      "year": 1985,
+      "event_type": "source_mentioned_year",
+      "title": "Nike Dunk source mention: 1985",
+      "description": "Nike Dunk - Wikipedia Nike Dunk - Wikipedia Contents Nike Dunk Overview Models References External links Nike Dunk is a line of shoes released by Nike in 1985.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Dunk"
+      ]
+    },
+    {
+      "event_id": "nike_dunk__start__1985",
+      "entity_id": "nike_dunk",
+      "year": 1985,
+      "event_type": "entity_start",
+      "title": "Nike Dunk starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ]
+    },
+    {
+      "event_id": "nike__has_model_family__nike_dunk__relationship_start__1985",
+      "entity_id": "nike_dunk",
+      "year": 1985,
+      "event_type": "relationship_start",
+      "title": "has_model_family starts",
+      "description": "Relationship has_model_family between nike and nike_dunk starts in 1985.",
+      "related_entity_id": "nike",
+      "source_refs": []
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_model_family__nike_dunk",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_dunk",
+        "relationship_type": "has_model_family",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1985,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike_dunk__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "nike_dunk",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...ht , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and H..."
+    },
+    {
+      "claim_id": "nike_dunk__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_dunk",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...nd officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "nike_dunk__graph_membership__seed",
+      "entity_id": "nike_dunk",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "entity_type": "model_family"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike Dunk"
+    },
+    {
+      "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_dunk",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Dunk as child of nike."
+    },
+    {
+      "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike_dunk",
+      "entity_id": "nike_dunk",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Dunk as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/nike-dunk",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://www.footlocker.com/category/shoes/nike/dunk.html",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes, hit:sneaker, hit:brand"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_dunk/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_dunk/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_dunk/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_dunk/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "wikipedia_candidate",
+    "verified": false
+  }
+}

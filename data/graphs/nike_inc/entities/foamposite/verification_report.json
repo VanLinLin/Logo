@@ -1,0 +1,30 @@
+{
+  "entity_id": "foamposite",
+  "display_name": "Foamposite",
+  "verified": true,
+  "confidence": 0.84,
+  "support_level": "official",
+  "evidence_refs": [
+    "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+    "https://en.wikipedia.org/wiki/Foamposite"
+  ],
+  "selected_source_count": 3,
+  "packet_count": 3,
+  "claims": [
+    {
+      "claim_id": "foamposite__verified_parent__https___www_nike_com_w_foamposite_shoes_5j7dazy7ok",
+      "entity_id": "foamposite",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "official"
+      },
+      "source_url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+      "status": "verified",
+      "confidence": 0.84,
+      "evidence_text": "Verifier support for Foamposite as child of nike."
+    }
+  ],
+  "generated_at_utc": "2026-04-19T03:02:49.364292+00:00"
+}

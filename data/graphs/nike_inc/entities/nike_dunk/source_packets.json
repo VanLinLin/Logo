@@ -1,0 +1,71 @@
+[
+  {
+    "url": "https://www.nike.com/w/nike-dunk",
+    "title": "Products. Nike.com",
+    "source_type": "official",
+    "fetch_status": "ok",
+    "description": "Find Products at Nike.com. Free delivery and returns.",
+    "headings": [
+      "All Products (13351)",
+      "Africa",
+      "Americas",
+      "Asia Pacific",
+      "Europe",
+      "Middle East"
+    ],
+    "paragraphs": [
+      "Find a Store",
+      "Help",
+      "Help",
+      "Order Status",
+      "Shipping & Delivery",
+      "Returns",
+      "Order Cancellation",
+      "Size Charts",
+      "Contact Us",
+      "Membership",
+      "Promotions & Discounts",
+      "Product Advice",
+      "Send Us Feedback",
+      "Join Us",
+      "Sign In",
+      "New & Featured",
+      "New Arrivals",
+      "Best Sellers"
+    ],
+    "text": "Products. Nike.com Find Products at Nike.com. Free delivery and returns. All Products (13351) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+    "title": "Nike Dunk - Wikipedia",
+    "source_type": "wikipedia",
+    "fetch_status": "ok",
+    "description": "",
+    "headings": [
+      "Contents",
+      "Nike Dunk",
+      "Overview",
+      "Models",
+      "References",
+      "External links"
+    ],
+    "paragraphs": [
+      "Nike Dunk is a line of shoes released by Nike in 1985. Originally released as a basketball shoe, the popularity of the shoe among the skating community also led to the creation of a variant used for skateboarding. The shoe is offered in low-, mid- and high-top styles.",
+      "Originally called the College Color High , the shoe was designed by Peter Moore and took elements from the Legend, Terminator , and Air Force 1 shoes. [ 1 ] The shoe was popular when it was first released due in part to the different color schemes that were released. These were created to represent the different colors of universities and their basketball teams. [ 2 ]",
+      "A version of the dunk that features the original upper of the shoe but with the sole of the Nike Air Train that contains the company's air technology.",
+      "SB Dunk was used by Nike to enter the skateboarding market, launching a variant of the shoe made exclusively for skateboarding. [ 3 ] In establishing itself, Nike signed famous skaters such as Reese Forbes, Richard Mulder, Gino Ianucci, and Danny Supa to the first Nike SB skate team. [ 4 ] The shoe was successful among skateboarders and eventually achieved mainstream popularity and kept the line popular well into the 2000s. [ 5 ]",
+      "A chunkier version of the shoe that features premium suede materials in the upper with a bigger tongue and the sole includes the company's air technology to make it more comfortable to wear. It was released in 2022. [ 6 ]",
+      "Nike has collaborated with various companies and artists on the release of Dunk colorways. [ 7 ]",
+      "Collaborations with Chocolate Skateboards and Zoo York released in 2002. [ 8 ] Collaborations with Supreme , Futura , Bernard Buffet , and Eric Haze were released in 2003. [ 8 ] A collaboration with Unkle was released in 2004. [ 8 ] Collaborations with Stash and Stüssy were released in 2005. [ 8 ] A collaboration with Michael Lau was released in 2006. [ 8 ] A collaboration with MF Doom was released in 2007. [ 8 ] A collaboration with Comme des Garçons was released in 2017. [ 7 ] Collaborations with Travis Scott , and Ben & Jerry's released in 2020. [ 7 ] [ 8 ] Collaborations with Stranger Things and Kirkland Signature were released in 2025. [ 9 ] [ 10 ]"
+    ],
+    "text": "Nike Dunk - Wikipedia Contents Nike Dunk Overview Models References External links Nike Dunk is a line of shoes released by Nike in 1985. Originally released as a basketball shoe, the popularity of the shoe among the skating community also led to the creation of a variant used for skateboarding. The shoe is offered in low-, mid- and high-top styles. Originally called the College Color High , the shoe was designed by Peter Moore and took elements from the Legend, Terminator , and Air Force 1 shoes. [ 1 ] The shoe was popular when it was first released due in part to the different color schemes that were released. These were created to represent the different colors of universities and their basketball teams. [ 2 ] A version of the dunk that features the original upper of the shoe but with the sole of the Nike Air Train that contains the company's air technology. SB Dunk was used by Nike to enter the skateboarding market, launching a variant of the shoe made exclusively for skateboarding. [ 3 ] In establishing itself, Nike signed famous skaters such as Reese Forbes, Richard Mulder, Gino Ianucci, and Danny Supa to the first Nike SB skate team. [ 4 ] The shoe was successful among skateboarders and eventually achieved mainstream popularity and kept the line popular well into the 2000s. [ 5 ] A chunkier version of the shoe that features premium suede materials in the upper with a bigger tongue and the sole includes the company's air technology to make it more comfortable to wear. It was released in 2022. [ 6 ] Nike has collaborated with various companies and artists on the release of Dunk colorways. [ 7 ] Collaborations with Chocolate Skateboards and Zoo York released in 2002. [ 8 ] Collaborations with Supreme , Futura , Bernard Buffet , and Eric Haze were released in 2003. [ 8 ] A collaboration with Unkle was released in 2004. [ 8 ] Collaborations with Stash and Stüssy were released in 2005. [ 8 ] A collaboration with Michael Lau was released in 2006. [ 8 ] A collaboration with MF Doom was released in 2007. [ 8 ] A collaboration with Comme des Garçons was released in 2017. [ 7 ] Collaborations with Travis Scott , and Ben & Jerry's released in 2020. [ 7 ] [ 8 ] Collaborations with Stranger Things and Kirkland Signature were released in 2025. [ 9 ] [ 10 ]"
+  },
+  {
+    "url": "https://www.footlocker.com/category/shoes/nike/dunk.html",
+    "title": "Nike Dunk Shoes | Foot Locker",
+    "source_type": "reference",
+    "fetch_status": "failed",
+    "error": "403 Client Error: Forbidden for url: https://www.footlocker.com/category/shoes/nike/dunk.html",
+    "text": ""
+  }
+]

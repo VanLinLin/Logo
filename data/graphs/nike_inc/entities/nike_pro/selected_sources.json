@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/nike-pro",
+    "title": "Nike Nike Pro",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "title": "Nike, Inc. - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "Nike Pro Nike history"
+  },
+  {
+    "role": "series_overview",
+    "url": "https://www.champssports.com/category/clothing/nike/pro.html",
+    "title": "Nike Pro | Champs Sports",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 6.1,
+    "selection_reason": "role:series_overview, type:reference, hit:nike, hit:sneaker, hit:brand",
+    "query": "Nike Pro Nike official"
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "edge_id": "nike_inc__owns_brand__converse",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "converse",
+    "relationship_type": "owns_brand",
+    "status": "current",
+    "confidence": 0.9,
+    "start_year": 2003,
+    "end_year": null,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q319515",
+      "https://en.wikipedia.org/wiki/Converse_(brand)",
+      "https://1000logos.net/converse-logo/"
+    ],
+    "notes": "Nike acquired Converse in 2003; verify against current filings before final publication."
+  },
+  {
+    "edge_id": "nike_inc__owns_brand__jordan_brand",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "jordan_brand",
+    "relationship_type": "owns_brand",
+    "status": "current",
+    "confidence": 0.9,
+    "start_year": 1984,
+    "end_year": null,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q101144401",
+      "https://en.wikipedia.org/wiki/Air_Jordan",
+      "https://1000logos.net/air-jordan-logo/"
+    ],
+    "notes": "Nike-created Jordan brand line that grew from Michael Jordan's Nike partnership."
+  },
+  {
+    "edge_id": "jordan_brand__has_product_line__air_jordan",
+    "source_entity_id": "jordan_brand",
+    "target_entity_id": "air_jordan",
+    "relationship_type": "has_product_line",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1984,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike_inc__is_core_brand_of__nike",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "nike",
+    "relationship_type": "is_core_brand_of",
+    "status": "current",
+    "confidence": 0.95,
+    "start_year": 1964,
+    "end_year": null,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q483915",
+      "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "https://1000logos.net/nike-logo/"
+    ],
+    "notes": "Parent/core Nike brand. Blue Ribbon Sports was founded in 1964 and became Nike in 1971."
+  },
+  {
+    "edge_id": "nike__has_product_line__nike_golf",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_golf",
+    "relationship_type": "has_product_line",
+    "status": "candidate",
+    "confidence": 0.58,
+    "start_year": null,
+    "end_year": null,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Candidate edge discovered from rtfkt context."
+  },
+  {
+    "edge_id": "nike__has_product_line__nike_pro",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_pro",
+    "relationship_type": "has_product_line",
+    "status": "candidate",
+    "confidence": 0.58,
+    "start_year": null,
+    "end_year": null,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Candidate edge discovered from rtfkt context."
+  },
+  {
+    "edge_id": "nike__has_model_family__nike_blazer",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_blazer",
+    "relationship_type": "has_model_family",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1973,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_model_family__air_force_1",
+    "source_entity_id": "nike",
+    "target_entity_id": "air_force_1",
+    "relationship_type": "has_model_family",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1982,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_model_family__nike_dunk",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_dunk",
+    "relationship_type": "has_model_family",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1985,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_product_line__air_max",
+    "source_entity_id": "nike",
+    "target_entity_id": "air_max",
+    "relationship_type": "has_product_line",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1987,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_model_family__foamposite",
+    "source_entity_id": "nike",
+    "target_entity_id": "foamposite",
+    "relationship_type": "has_model_family",
+    "status": "verified",
+    "confidence": 0.84,
+    "start_year": 1997,
+    "end_year": null,
+    "evidence_refs": [
+      "https://en.wikipedia.org/wiki/Foamposite",
+      "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok"
+    ],
+    "notes": "Candidate edge discovered from rtfkt context."
+  },
+  {
+    "edge_id": "nike__has_sub_brand__nike_sb",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_sb",
+    "relationship_type": "has_sub_brand",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 2002,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_product_line__nike_cr7",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_cr7",
+    "relationship_type": "has_product_line",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": null,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike_inc__formerly_owned_brand__cole_haan",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "cole_haan",
+    "relationship_type": "formerly_owned_brand",
+    "status": "former",
+    "confidence": 0.9,
+    "start_year": 1988,
+    "end_year": 2013,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q4356504",
+      "https://en.wikipedia.org/wiki/Cole_Haan",
+      "https://1000logos.net/cole-haan-logo/"
+    ],
+    "notes": "Former Nike-owned brand; sale completed in fiscal 2013."
+  },
+  {
+    "edge_id": "nike_inc__formerly_owned_brand__hurley_international",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "hurley_international",
+    "relationship_type": "formerly_owned_brand",
+    "status": "former",
+    "confidence": 0.9,
+    "start_year": 2002,
+    "end_year": 2019,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q3266971",
+      "https://en.wikipedia.org/wiki/Hurley_International"
+    ],
+    "notes": "Former Nike-owned surf brand; sold to Bluestar Alliance."
+  },
+  {
+    "edge_id": "nike_inc__licenses_brand_line__nike_vision",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "nike_vision",
+    "relationship_type": "licenses_brand_line",
+    "status": "licensed",
+    "confidence": 0.78,
+    "start_year": 1999,
+    "end_year": null,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q16873429",
+      "https://en.wikipedia.org/wiki/Nike_Vision"
+    ],
+    "notes": "Nike eyewear line/license, not modeled as a standalone owned subsidiary."
+  },
+  {
+    "edge_id": "nike_inc__acquired_brand__rtfkt",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "rtfkt",
+    "relationship_type": "acquired_brand",
+    "status": "uncertain_or_inactive",
+    "confidence": 0.62,
+    "start_year": 2021,
+    "end_year": 2025,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q111442059",
+      "https://en.wikipedia.org/wiki/Nike,_Inc."
+    ],
+    "notes": "Acquired in 2021; later inactive/sale status needs stricter verification."
+  },
+  {
+    "edge_id": "nike_inc__formerly_owned_brand__umbro",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "umbro",
+    "relationship_type": "formerly_owned_brand",
+    "status": "former",
+    "confidence": 0.9,
+    "start_year": 2008,
+    "end_year": 2012,
+    "evidence_refs": [
+      "https://www.wikidata.org/wiki/Q652047",
+      "https://en.wikipedia.org/wiki/Umbro",
+      "https://1000logos.net/umbro-logo/"
+    ],
+    "notes": "Former Nike-owned football brand; sold to Iconix."
+  },
+  {
+    "edge_id": "nike__has_sub_brand__nike_acg",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_acg",
+    "relationship_type": "has_sub_brand",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1989,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_model_family__nike_pegasus",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_pegasus",
+    "relationship_type": "has_model_family",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1983,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_model_family__nike_mercurial",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_mercurial",
+    "relationship_type": "has_model_family",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 1998,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_model_family__nike_free",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_free",
+    "relationship_type": "has_model_family",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 2004,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  },
+  {
+    "edge_id": "nike__has_model_family__nike_react",
+    "source_entity_id": "nike",
+    "target_entity_id": "nike_react",
+    "relationship_type": "has_model_family",
+    "status": "seeded",
+    "confidence": 0.72,
+    "start_year": 2017,
+    "end_year": null,
+    "evidence_refs": [],
+    "notes": "Candidate edge discovered from seed context."
+  }
+]

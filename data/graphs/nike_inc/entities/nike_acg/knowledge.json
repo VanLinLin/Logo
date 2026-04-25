@@ -1,0 +1,252 @@
+{
+  "entity_id": "nike_acg",
+  "display_name": "Nike ACG",
+  "canonical_name": "Nike ACG",
+  "entity_type": "sub_brand",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 1989,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/nike-acg",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike_ACG",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "http://www.outdoorinov8.com/nikeacghistory.html",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+    "graph_context": [
+      {
+        "claim_id": "nike_acg__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_sub_brand",
+          "entity_type": "sub_brand"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "nike_acg__verified_parent__http___www_outdoorinov8_com_nikeacghistory_html",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_sub_brand",
+          "support_level": "reference"
+        },
+        "status": "candidate",
+        "confidence": 0.62,
+        "source_url": "http://www.outdoorinov8.com/nikeacghistory.html"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "nike_acg__source_year__1962__nike_acg_history_nike_acg_history_nike_acg_history_profile_i",
+      "entity_id": "nike_acg",
+      "year": 1962,
+      "event_type": "source_mentioned_year",
+      "title": "Nike ACG source mention: 1962",
+      "description": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+      "source_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ]
+    },
+    {
+      "event_id": "nike_acg__source_year__1963__nike_acg_history_nike_acg_history_nike_acg_history_profile_i",
+      "entity_id": "nike_acg",
+      "year": 1963,
+      "event_type": "source_mentioned_year",
+      "title": "Nike ACG source mention: 1963",
+      "description": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+      "source_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ]
+    },
+    {
+      "event_id": "nike_acg__source_year__1964__nike_acg_history_nike_acg_history_nike_acg_history_profile_i",
+      "entity_id": "nike_acg",
+      "year": 1964,
+      "event_type": "source_mentioned_year",
+      "title": "Nike ACG source mention: 1964",
+      "description": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+      "source_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ]
+    },
+    {
+      "event_id": "nike_acg__source_year__1965__nike_acg_history_nike_acg_history_nike_acg_history_profile_i",
+      "entity_id": "nike_acg",
+      "year": 1965,
+      "event_type": "source_mentioned_year",
+      "title": "Nike ACG source mention: 1965",
+      "description": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+      "source_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ]
+    },
+    {
+      "event_id": "nike_acg__source_year__1966__nike_acg_history_nike_acg_history_nike_acg_history_profile_i",
+      "entity_id": "nike_acg",
+      "year": 1966,
+      "event_type": "source_mentioned_year",
+      "title": "Nike ACG source mention: 1966",
+      "description": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+      "source_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ]
+    },
+    {
+      "event_id": "nike_acg__source_year__1967__nike_acg_history_nike_acg_history_nike_acg_history_profile_i",
+      "entity_id": "nike_acg",
+      "year": 1967,
+      "event_type": "source_mentioned_year",
+      "title": "Nike ACG source mention: 1967",
+      "description": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+      "source_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ]
+    },
+    {
+      "event_id": "nike_acg__source_year__1970__nike_acg_history_nike_acg_history_nike_acg_history_profile_i",
+      "entity_id": "nike_acg",
+      "year": 1970,
+      "event_type": "source_mentioned_year",
+      "title": "Nike ACG source mention: 1970",
+      "description": "Nike ACG History Nike ACG History Nike ACG History Profile Images 1962 Phil Knight, track athlete and business graduate, contacts Japanese Onitsuka Co to import their Tiger athletic shoes 1963 takes delivery of 200 pairs of shoes and starts selling them at track meets 1964 Blue Ribbon Sports (BRS), was co-founded by Knight and his coach Bill Bowerman ($500 each) Company grosses $8,000 1965 first full time employee Sales reach $20,000 1966 opens first retail store in n Santa Monica, California 1967 produce a shoe with an upper made from nylon 1970",
+      "source_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ]
+    },
+    {
+      "event_id": "nike_acg__start__1989",
+      "entity_id": "nike_acg",
+      "year": 1989,
+      "event_type": "entity_start",
+      "title": "Nike ACG starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": []
+    },
+    {
+      "event_id": "nike__has_sub_brand__nike_acg__relationship_start__1989",
+      "entity_id": "nike_acg",
+      "year": 1989,
+      "event_type": "relationship_start",
+      "title": "has_sub_brand starts",
+      "description": "Relationship has_sub_brand between nike and nike_acg starts in 1989.",
+      "related_entity_id": "nike",
+      "source_refs": []
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_sub_brand__nike_acg",
+        "source_entity_id": "nike",
+        "target_entity_id": "nike_acg",
+        "relationship_type": "has_sub_brand",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1989,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike_acg__graph_membership__seed",
+      "entity_id": "nike_acg",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "entity_type": "sub_brand"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Nike ACG"
+    },
+    {
+      "claim_id": "nike_acg__verified_parent__http___www_outdoorinov8_com_nikeacghistory_html",
+      "entity_id": "nike_acg",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "reference"
+      },
+      "source_url": "http://www.outdoorinov8.com/nikeacghistory.html",
+      "status": "candidate",
+      "confidence": 0.62,
+      "evidence_text": "Verifier support for Nike ACG as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/nike-acg",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_ACG",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "http://www.outdoorinov8.com/nikeacghistory.html",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:history, hit:shoes, hit:sneaker"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_acg/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_acg/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_acg/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/nike_acg/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "reference",
+    "verified": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "brand_id": "nike",
+  "company_id": "nike_inc",
+  "display_name": "Nike",
+  "canonical_name": "Nike",
+  "brand_type": "priority_brand",
+  "wikidata_id": "Q483915",
+  "wikipedia_title": "Nike, Inc.",
+  "official_websites": [
+    "https://www.nike.com/"
+  ],
+  "description": "American athletic equipment company",
+  "selected_primary_sources": [
+    {
+      "role": "official_home",
+      "url": "https://www.nike.com/",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "title": "Nike, Inc.",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:Nike, Inc."
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/nike-logo/",
+      "title": "Nike logo history",
+      "source_type": "logo_history",
+      "trust_policy": "allow",
+      "score": 13.9,
+      "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+      "query": "generated:logo_history_alias"
+    }
+  ],
+  "matched": true
+}

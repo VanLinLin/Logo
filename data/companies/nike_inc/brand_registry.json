@@ -1,0 +1,126 @@
+[
+  {
+    "brand_id": "converse",
+    "company_id": "nike_inc",
+    "canonical_name": "Converse",
+    "display_name": "Converse",
+    "brand_type": "priority_brand",
+    "status": "seeded_and_discovered",
+    "relationship_hint": "owns_brand",
+    "official_websites": [
+      "https://www.converse.com/"
+    ],
+    "discovery_notes": "American shoe company and brand",
+    "source_refs": [
+      "Q319515"
+    ]
+  },
+  {
+    "brand_id": "jordan_brand",
+    "company_id": "nike_inc",
+    "canonical_name": "Jordan Brand",
+    "display_name": "Jordan Brand",
+    "brand_type": "priority_brand",
+    "status": "seeded_and_discovered",
+    "relationship_hint": "owns_brand",
+    "official_websites": [
+      "https://www.nike.com/jordan"
+    ],
+    "discovery_notes": "sub-brand owned by Nike",
+    "source_refs": [
+      "Q101144401"
+    ]
+  },
+  {
+    "brand_id": "nike",
+    "company_id": "nike_inc",
+    "canonical_name": "Nike",
+    "display_name": "Nike",
+    "brand_type": "priority_brand",
+    "status": "seeded",
+    "relationship_hint": "owns_brand",
+    "official_websites": [],
+    "discovery_notes": "Priority brand provided by seed input.",
+    "source_refs": []
+  },
+  {
+    "brand_id": "cole_haan",
+    "company_id": "nike_inc",
+    "canonical_name": "Cole Haan",
+    "display_name": "Cole Haan",
+    "brand_type": "subsidiary_company",
+    "status": "discovered",
+    "relationship_hint": "owns_brand",
+    "official_websites": [
+      "https://www.colehaan.com/"
+    ],
+    "discovery_notes": "American footwear company",
+    "source_refs": [
+      "Q4356504"
+    ]
+  },
+  {
+    "brand_id": "hurley_international",
+    "company_id": "nike_inc",
+    "canonical_name": "Hurley International",
+    "display_name": "Hurley International",
+    "brand_type": "subsidiary_company",
+    "status": "discovered",
+    "relationship_hint": "owns_brand",
+    "official_websites": [
+      "https://www.hurley.com/"
+    ],
+    "discovery_notes": "American multinational corporation engaged surf apparel and accessories",
+    "source_refs": [
+      "Q3266971"
+    ]
+  },
+  {
+    "brand_id": "nike_vision",
+    "company_id": "nike_inc",
+    "canonical_name": "Nike Vision",
+    "display_name": "Nike Vision",
+    "brand_type": "subsidiary_company",
+    "status": "discovered",
+    "relationship_hint": "owns_brand",
+    "official_websites": [
+      "https://www.nikevision.com/"
+    ],
+    "discovery_notes": "athletic eyewear company",
+    "source_refs": [
+      "Q16873429"
+    ]
+  },
+  {
+    "brand_id": "rtfkt",
+    "company_id": "nike_inc",
+    "canonical_name": "RTFKT",
+    "display_name": "RTFKT",
+    "brand_type": "related_entity",
+    "status": "discovered",
+    "relationship_hint": "owns_brand",
+    "official_websites": [
+      "https://rtfkt.com"
+    ],
+    "discovery_notes": null,
+    "source_refs": [
+      "Q111442059"
+    ]
+  },
+  {
+    "brand_id": "umbro",
+    "company_id": "nike_inc",
+    "canonical_name": "Umbro",
+    "display_name": "Umbro",
+    "brand_type": "subsidiary_company",
+    "status": "discovered",
+    "relationship_hint": "owns_brand",
+    "official_websites": [
+      "https://www.umbro.com/"
+    ],
+    "discovery_notes": "British sportswear company",
+    "source_refs": [
+      "Q652047"
+    ]
+  }
+]

@@ -1,0 +1,784 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-19T02:56:39.565383+00:00",
+    "mode": "strict",
+    "query": "Umbro",
+    "brand_entity": {
+      "brand_id": "umbro",
+      "canonical_name": "Umbro",
+      "display_name": "Umbro",
+      "aliases": [
+        "Umbro plc",
+        "Umbro AU"
+      ],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1920,
+        "date": null,
+        "location_text": null,
+        "location_country": "United Kingdom",
+        "founders": []
+      },
+      "headquarters": {
+        "location_text": "Manchester",
+        "country": "United Kingdom"
+      },
+      "ownership": {
+        "parent_company": "Iconix Brand Group",
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [
+          "textile industry",
+          "sports industry"
+        ],
+        "product_categories": [],
+        "target_markets": [],
+        "main_products_or_services": []
+      },
+      "history": {
+        "brand_summary": "umbro.com.au Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries.",
+        "growth_story_summary": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ] On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ] In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012.",
+        "key_milestones": [
+          {
+            "year": null,
+            "event_type": "milestone",
+            "title": "Beginning and expansion",
+            "description": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ]"
+          },
+          {
+            "year": null,
+            "event_type": "milestone",
+            "title": "Iconix Brand Group",
+            "description": "In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012."
+          },
+          {
+            "year": null,
+            "event_type": "milestone",
+            "title": "Nike agreement",
+            "description": "On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ]"
+          }
+        ]
+      },
+      "brand_identity": {
+        "official_colors": [
+          "black",
+          "white"
+        ],
+        "slogans": [],
+        "official_websites": [
+          "https://www.umbro.com/"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q652047",
+        "wikipedia_title": "Umbro",
+        "mode": "strict",
+        "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro",
+        "schema_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/support",
+        "documents_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/support/documents",
+        "discovered_images_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/support/discovered_images",
+        "search_provider": null,
+        "search_languages": [],
+        "official_domains": [],
+        "source_policy": {
+          "allowed_source_types": [
+            "official",
+            "official_subpage",
+            "official_document",
+            "wikipedia",
+            "wikidata",
+            "logo_history",
+            "reference",
+            "pdf"
+          ],
+          "blocked_source_types": [
+            "forum",
+            "social",
+            "news",
+            "video",
+            "job",
+            "marketplace",
+            "blocked"
+          ]
+        },
+        "secondary_discovery_depth": 0,
+        "selected_official_url": "https://www.umbro.com/",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Umbro",
+        "selected_logo_history_url": "https://1000logos.net/umbro-logo/",
+        "logo_history_extraction_backend": "heuristic",
+        "search_queries": [],
+        "candidate_results": [],
+        "selected_secondary_urls": [],
+        "selected_secondary_candidates": [],
+        "secondary_candidate_results": [],
+        "secondary_page_summaries": [],
+        "document_candidates": [],
+        "document_summaries": [],
+        "image_candidates": [],
+        "image_asset_summaries": [],
+        "image_candidate_pool": 18,
+        "image_validation_mode": "auto",
+        "image_validation_provider": "ollama/qwen3.5:27b",
+        "modality_inventory": {
+          "html_pages": 2,
+          "documents": 0,
+          "images": 0
+        },
+        "comparison_results": {},
+        "logo_history_image_urls": [
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo.png",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-history.png",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1924.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1930.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1960.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1974.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1980.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1992.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1999.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-2008.jpg",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-2013.png",
+          "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo.jpg"
+        ],
+        "downloaded_asset_files": [
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1924_1930_1924/reference_01.jpg",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1930_1960_1930/reference_01.jpg",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1960_1974_1960/reference_01.jpg",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1974_2002_1974/reference_01.jpg",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1980_1996_1980/reference_01.jpg",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_2008_2024_2008/reference_01.jpg",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_2013_2024_2013/reference_01.png",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/support/logo_history_overview_01.png"
+        ],
+        "support_files": [
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/support/logo_history_overview_01.png"
+        ],
+        "logo_llm_provider": null,
+        "logo_llm_comparison": {},
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Umbro",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Umbro#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](https://en.wikipedi",
+            "markdown_length": 92540,
+            "error": null
+          },
+          {
+            "url": "https://1000logos.net/umbro-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![](https://1000logos.net/umbro-logo/) ![](https://1000logos.net/umbro-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/umbro-logo/) ![](https://1000logos.net/umbro-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/umbro-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/umbro-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/umbro-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/umbro-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/umbro-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000logos.net/flag-quiz/)\n\n\n[ ![](https://1000log",
+            "markdown_length": 15217,
+            "error": null
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Umbro",
+          "https://1000logos.net/umbro-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "umbro_1924_1930_1924",
+        "brand_id": "umbro",
+        "variant_name": "1924 – 1930",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1924,
+          "end_year": 1930,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The original Umbro logo already features the rhombus."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1924.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1924_1930_1924/reference_01.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": "umbro_1930_1960_1930"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_1930_1960_1930",
+        "brand_id": "umbro",
+        "variant_name": "1930 – 1960",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1930,
+          "end_year": 1960,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The filling of the rhombus is now black, while the writing is white. It now features a custom sans serif type. The size of the letters is adjusted to better fill the rhombus.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The filling of the rhombus is now black, while the writing is white."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1930.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1930_1960_1930/reference_01.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "umbro_1924_1930_1924",
+          "next_variant_id": "umbro_1960_1974_1960"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_1960_1974_1960",
+        "brand_id": "umbro",
+        "variant_name": "1960 – 1974",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1960,
+          "end_year": 1974,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The diamond is still black, and the shape of the letters looks the same as in the previous design. The glyphs have grown smaller, though.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The diamond is still black, and the shape of the letters looks the same as in the previous design."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1960.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1960_1974_1960/reference_01.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "umbro_1930_1960_1930",
+          "next_variant_id": "umbro_1974_2002_1974"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_1974_2002_1974",
+        "brand_id": "umbro",
+        "variant_name": "1974 – 2002",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1974,
+          "end_year": 2002,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "This is the year when the now-iconic “double-diamond” logo was born. Here, there are two white rhombuses with bold black trim. The rhombuses are placed one inside the other.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "This is the year when the now-iconic “double-diamond” logo was born."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1974.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1974_2002_1974/reference_01.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "umbro_1960_1974_1960",
+          "next_variant_id": "umbro_1980_1996_1980"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_1980_1996_1980",
+        "brand_id": "umbro",
+        "variant_name": "1980 – 1996",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1980,
+          "end_year": 1996,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The word “Umbro” in bold lowercase letters has been added below the double diamond. The glyphs stand pretty close to one another, which slightly damages the legibility.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The word “Umbro” in bold lowercase letters has been added below the double diamond."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-1980.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_1980_1996_1980/reference_01.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "umbro_1974_2002_1974",
+          "next_variant_id": "umbro_1990_2002_1990"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_1990_2002_1990",
+        "brand_id": "umbro",
+        "variant_name": "1990 – 2002",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1990,
+          "end_year": 2002,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The lettering has been capitalized and has grown wider. The space between the characters is now more generous, which makes the logo better legible even at smaller sizes.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The lettering has been capitalized and has grown wider."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "umbro_1980_1996_1980",
+          "next_variant_id": "umbro_2000_2012_2000"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_2000_2012_2000",
+        "brand_id": "umbro",
+        "variant_name": "2000 – 2012",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2000,
+          "end_year": 2012,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The logo has grown flatter. Also, the letters have grown lighter. As a result, the company name has become hardly legible. The double diamond is still recognizable, though.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The logo has grown flatter."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "umbro_1990_2002_1990",
+          "next_variant_id": "umbro_2008_2024_2008"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_2008_2024_2008",
+        "brand_id": "umbro",
+        "variant_name": "2008 – 2024",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2008,
+          "end_year": 2024,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Experiments on the logo go on. This time, the design forces behind the brand decided to return the rhombus shape its original proportions. However, to retain the overall height of the logo, they got rid of the company name altogether.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Experiments on the logo go on."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-2008.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_2008_2024_2008/reference_01.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "umbro_2000_2012_2000",
+          "next_variant_id": "umbro_2013_2024_2013"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_2013_2024_2013",
+        "brand_id": "umbro",
+        "variant_name": "2013 – 2024",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2013,
+          "end_year": 2024,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo. So, Umbro eventually decided to return the company name. They placed it below the design and chose a lowercase type. The shape of the glyphs reminds that of the 1980 wordmark but is not as bold as in the old version.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2020/06/Umbro-Logo-2013.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_data/umbro/assets/logo_variants/umbro_2013_2024_2013/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "umbro_2008_2024_2008",
+          "next_variant_id": "umbro_2024_today_2024"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "umbro_2024_today_2024",
+        "brand_id": "umbro",
+        "variant_name": "2024 – Today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2024,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red. This addition of color captures attention and may represent passion, energy, and vitality—qualities closely associated with sports and athleticism. The red center also provides a focal point, drawing the eye directly to the heart of the logo. The use of red against the stark contrast of the black and white outer diamonds makes the logo pop, which is effective for branding on sports apparel and equipment where visibility is key. The word “umbro” remains consistent in style with the previously logo, maintaining brand recognition.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "umbro_2013_2024_2013",
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "umbro_1924_1930_1924_logo_change",
+        "year": 1924,
+        "event_type": "logo_change",
+        "title": "Logo update: 1924 – 1930",
+        "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+        "related_logo_variant_id": "umbro_1924_1930_1924",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_1930_1960_1930_logo_change",
+        "year": 1930,
+        "event_type": "logo_change",
+        "title": "Logo update: 1930 – 1960",
+        "description": "The filling of the rhombus is now black, while the writing is white. It now features a custom sans serif type. The size of the letters is adjusted to better fill the rhombus.",
+        "related_logo_variant_id": "umbro_1930_1960_1930",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_1960_1974_1960_logo_change",
+        "year": 1960,
+        "event_type": "logo_change",
+        "title": "Logo update: 1960 – 1974",
+        "description": "The diamond is still black, and the shape of the letters looks the same as in the previous design. The glyphs have grown smaller, though.",
+        "related_logo_variant_id": "umbro_1960_1974_1960",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_1974_2002_1974_logo_change",
+        "year": 1974,
+        "event_type": "logo_change",
+        "title": "Logo update: 1974 – 2002",
+        "description": "This is the year when the now-iconic “double-diamond” logo was born. Here, there are two white rhombuses with bold black trim. The rhombuses are placed one inside the other.",
+        "related_logo_variant_id": "umbro_1974_2002_1974",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_1980_1996_1980_logo_change",
+        "year": 1980,
+        "event_type": "logo_change",
+        "title": "Logo update: 1980 – 1996",
+        "description": "The word “Umbro” in bold lowercase letters has been added below the double diamond. The glyphs stand pretty close to one another, which slightly damages the legibility.",
+        "related_logo_variant_id": "umbro_1980_1996_1980",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_1990_2002_1990_logo_change",
+        "year": 1990,
+        "event_type": "logo_change",
+        "title": "Logo update: 1990 – 2002",
+        "description": "The lettering has been capitalized and has grown wider. The space between the characters is now more generous, which makes the logo better legible even at smaller sizes.",
+        "related_logo_variant_id": "umbro_1990_2002_1990",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_2000_2012_2000_logo_change",
+        "year": 2000,
+        "event_type": "logo_change",
+        "title": "Logo update: 2000 – 2012",
+        "description": "The logo has grown flatter. Also, the letters have grown lighter. As a result, the company name has become hardly legible. The double diamond is still recognizable, though.",
+        "related_logo_variant_id": "umbro_2000_2012_2000",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_2008_2024_2008_logo_change",
+        "year": 2008,
+        "event_type": "logo_change",
+        "title": "Logo update: 2008 – 2024",
+        "description": "Experiments on the logo go on. This time, the design forces behind the brand decided to return the rhombus shape its original proportions. However, to retain the overall height of the logo, they got rid of the company name altogether.",
+        "related_logo_variant_id": "umbro_2008_2024_2008",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_2013_2024_2013_logo_change",
+        "year": 2013,
+        "event_type": "logo_change",
+        "title": "Logo update: 2013 – 2024",
+        "description": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo. So, Umbro eventually decided to return the company name. They placed it below the design and chose a lowercase type. The shape of the glyphs reminds that of the 1980 wordmark but is not as bold as in the old version.",
+        "related_logo_variant_id": "umbro_2013_2024_2013",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_2024_today_2024_logo_change",
+        "year": 2024,
+        "event_type": "logo_change",
+        "title": "Logo update: 2024 – Today",
+        "description": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red. This addition of color captures attention and may represent passion, energy, and vitality—qualities closely associated with sports and athleticism. The red center also provides a focal point, drawing the eye directly to the heart of the logo. The use of red against the stark contrast of the black and white outer diamonds makes the logo pop, which is effective for branding on sports apparel and equipment where visibility is key. The word “umbro” remains consistent in style with the previously logo, maintaining brand recognition.",
+        "related_logo_variant_id": "umbro_2024_today_2024",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "umbro_beginning_and_expansion_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Beginning and expansion",
+        "description": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ]",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "umbro_iconix_brand_group_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Iconix Brand Group",
+        "description": "In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "umbro_nike_agreement_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Nike agreement",
+        "description": "On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ]",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      }
+    ],
+    "product_lines": [],
+    "matched": true
+  }
+]

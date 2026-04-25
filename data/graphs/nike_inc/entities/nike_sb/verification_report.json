@@ -1,0 +1,29 @@
+{
+  "entity_id": "nike_sb",
+  "display_name": "Nike SB",
+  "verified": false,
+  "confidence": 0.76,
+  "support_level": "wikipedia_candidate",
+  "evidence_refs": [
+    "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+  ],
+  "selected_source_count": 3,
+  "packet_count": 3,
+  "claims": [
+    {
+      "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike_skateboarding",
+      "entity_id": "nike_sb",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_sub_brand",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike SB as child of nike."
+    }
+  ],
+  "generated_at_utc": "2026-04-19T03:02:55.742488+00:00"
+}

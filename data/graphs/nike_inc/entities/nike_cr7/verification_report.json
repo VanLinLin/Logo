@@ -1,0 +1,30 @@
+{
+  "entity_id": "nike_cr7",
+  "display_name": "Nike CR7",
+  "verified": false,
+  "confidence": 0.76,
+  "support_level": "wikipedia_candidate",
+  "evidence_refs": [
+    "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "https://soccerwearhouse.com/collections/cristiano-ronaldo-soccer-cleats"
+  ],
+  "selected_source_count": 3,
+  "packet_count": 3,
+  "claims": [
+    {
+      "claim_id": "nike_cr7__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "nike_cr7",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike CR7 as child of nike."
+    }
+  ],
+  "generated_at_utc": "2026-04-19T03:03:02.218951+00:00"
+}

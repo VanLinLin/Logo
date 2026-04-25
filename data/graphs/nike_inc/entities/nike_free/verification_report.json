@@ -1,0 +1,30 @@
+{
+  "entity_id": "nike_free",
+  "display_name": "Nike Free",
+  "verified": false,
+  "confidence": 0.76,
+  "support_level": "wikipedia_candidate",
+  "evidence_refs": [
+    "https://en.wikipedia.org/wiki/Nike_Free",
+    "https://www.gq.com/story/nikes-free-sole-re-defined-running"
+  ],
+  "selected_source_count": 3,
+  "packet_count": 3,
+  "claims": [
+    {
+      "claim_id": "nike_free__verified_parent__https___en_wikipedia_org_wiki_nike_free",
+      "entity_id": "nike_free",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_model_family",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Free",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Nike Free as child of nike."
+    }
+  ],
+  "generated_at_utc": "2026-04-19T03:03:29.676507+00:00"
+}

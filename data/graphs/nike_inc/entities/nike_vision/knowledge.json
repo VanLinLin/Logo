@@ -1,0 +1,131 @@
+{
+  "entity_id": "nike_vision",
+  "display_name": "Nike Vision",
+  "canonical_name": "Nike Vision",
+  "entity_type": "licensed_product_line",
+  "status": "licensed",
+  "confidence": 0.78,
+  "lifecycle": {
+    "start_year": 1999,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+    "source": "wikidata_p154",
+    "wikidata_id": "Q16873429",
+    "filename": "Logo NIKE.svg",
+    "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+    "note": "Resolved from Wikidata logo image property (P154)."
+  },
+  "narrative": {
+    "origin_story_summary": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability.",
+    "founding_purpose_summary": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability.",
+    "mission_or_positioning_summary": "athletic eyewear company",
+    "narrative_sources": [
+      null,
+      "https://www.nikevision.com/",
+      "https://en.wikipedia.org/wiki/Nike_Vision"
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "nike_vision__start__1999",
+      "entity_id": "nike_vision",
+      "year": 1999,
+      "event_type": "entity_start",
+      "title": "Nike Vision starts / enters graph",
+      "description": "Nike eyewear line/license, not modeled as a standalone owned subsidiary.",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q16873429",
+        "https://en.wikipedia.org/wiki/Nike_Vision"
+      ]
+    },
+    {
+      "event_id": "nike_inc__licenses_brand_line__nike_vision__relationship_start__1999",
+      "entity_id": "nike_vision",
+      "year": 1999,
+      "event_type": "relationship_start",
+      "title": "licenses_brand_line starts",
+      "description": "Relationship licenses_brand_line between nike_inc and nike_vision starts in 1999.",
+      "related_entity_id": "nike_inc",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q16873429",
+        "https://en.wikipedia.org/wiki/Nike_Vision"
+      ]
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike_inc",
+        "display_name": "Nike, Inc.",
+        "entity_type": "company",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike_inc__licenses_brand_line__nike_vision",
+        "source_entity_id": "nike_inc",
+        "target_entity_id": "nike_vision",
+        "relationship_type": "licenses_brand_line",
+        "status": "licensed",
+        "confidence": 0.78,
+        "start_year": 1999,
+        "end_year": null,
+        "evidence_refs": [
+          "https://www.wikidata.org/wiki/Q16873429",
+          "https://en.wikipedia.org/wiki/Nike_Vision"
+        ],
+        "notes": "Nike eyewear line/license, not modeled as a standalone owned subsidiary."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike_inc"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "nike_vision__origin_story_summary__https___www_nikevision_com",
+      "entity_id": "nike_vision",
+      "field_name": "origin_story_summary",
+      "value": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability.",
+      "source_url": "https://www.nikevision.com/",
+      "status": "candidate",
+      "confidence": 0.78,
+      "evidence_text": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nikevision.com/",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_Vision",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q16873429",
+      "role": "graph_entity_ref"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": null,
+    "selected_sources": null,
+    "source_packets": null,
+    "verification_report": null
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": true,
+    "support_level": null,
+    "verified": false
+  }
+}

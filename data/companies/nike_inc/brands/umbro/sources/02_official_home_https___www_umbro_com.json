@@ -1,0 +1,40 @@
+{
+  "role": "official_home",
+  "url": "https://www.umbro.com/",
+  "source_type": "official",
+  "trust_policy": "allow",
+  "score": 15.7,
+  "title": "Umbro",
+  "meta_description": "The official website of Umbro.",
+  "headings": [
+    "SS26 Home Collection",
+    "Stories",
+    "The Léopards are 90+ Minutes from History",
+    "Tocco VI Pro",
+    "The Thread That Binds SS26 17-3 Collection",
+    "Adam Jones x Umbro",
+    "Mertra x Umbro",
+    "Wasted Paris x Umbro AW25"
+  ],
+  "summary": "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, movement and grit. Our latest campaign looks beyond boarders to celebrate that global Irish spirit through three different trailblazers. From Venice Beach to Icelandic volcanoes, from inner-city studios to international stages, the Thread That Binds celebrates Irishness as a living, travelling, ever-evolving force with a new edition of our 17-3 collection.",
+  "paragraphs": [
+    "Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy.",
+    "The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control.",
+    "Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, movement and grit. Our latest campaign looks beyond boarders to celebrate that global Irish spirit through three different trailblazers. From Venice Beach to Icelandic volcanoes, from inner-city studios to international stages, the Thread That Binds celebrates Irishness as a living, travelling, ever-evolving force with a new edition of our 17-3 collection.",
+    "We tapped into British designer Adam Jones to reimagine some of our old designs into a capsule collection laced with nostalgia. The limited collection was made up from deadstock Umbro product revitalized with Jones’ unmistakable sentimental lens. Drawing on Jones’ distinctive blend of fashion and humor, the designer found inspiration for the collection in the eccentricity of British style – specifically the outfits sported by his own grandfather. His blend of utility over urbanity was irresistible, wearing a dress shirt and cardigan over grey joggers, or a sweatshirt teamed with formal trousers and shoes. There is an undeniable beauty in the juxtaposition.",
+    "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+    "Inspired by the quiet resilience of those who live their lives outdoors—through sun, rain, and snow —our new WASTED capsule is a celebration of movement, adaptability, and the culture of training outside in all conditions. Each piece is designed to transition seamlessly across the four seasons, offering comfort and adaptability no matter the weather. The collection features statement pieces like the nylon windbreaker and pants printed from full-scale scans of real denim."
+  ],
+  "timeline_candidates": [
+    {
+      "year": 2000,
+      "title": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pullin",
+      "description": "FIRST TIME WORLDIE. Australian fashion brand Mertra has joined forces with us for their first ever collaboration, pulling inspiration from our early 2000’s and 90’s training wear archive to unite our century-long sporting history with their own disruptive design-led aesthetic.",
+      "event_type": "historical_note",
+      "source_url": "https://www.umbro.com/",
+      "source_kind": "source_packet",
+      "sort_key": 200014
+    }
+  ],
+  "fetched_at_utc": "2026-04-19T02:56:25.974733+00:00"
+}

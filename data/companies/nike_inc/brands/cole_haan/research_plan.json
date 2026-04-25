@@ -1,0 +1,58 @@
+{
+  "brand_id": "cole_haan",
+  "display_name": "Cole Haan",
+  "canonical_name": "Cole Haan",
+  "aliases": [
+    "Cole Haan"
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "Cole Haan official",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    },
+    {
+      "role": "official_history",
+      "query": "Cole Haan official history",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    },
+    {
+      "role": "official_about",
+      "query": "Cole Haan about brand official",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Cole Haan founding purpose brand history",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Cole Haan brand history",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Cole Haan wikipedia",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    },
+    {
+      "role": "logo_history",
+      "query": "Cole Haan logo history",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. Cole Haan acquisition history",
+      "priority": 0,
+      "alias_used": "Cole Haan"
+    }
+  ]
+}

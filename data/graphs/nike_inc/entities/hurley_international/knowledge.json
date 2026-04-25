@@ -1,0 +1,274 @@
+{
+  "entity_id": "hurley_international",
+  "display_name": "Hurley International",
+  "canonical_name": "Hurley International",
+  "entity_type": "former_owned_brand",
+  "status": "former",
+  "confidence": 0.9,
+  "lifecycle": {
+    "start_year": 2002,
+    "end_year": 2019,
+    "is_current": false
+  },
+  "logo_asset": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurley_company_logo.png",
+    "source": "wikidata_p154",
+    "wikidata_id": "Q3266971",
+    "filename": "Hurley company logo.png",
+    "license_context": "remote Wikimedia/Commons reference; verify trademark/media rights before redistribution",
+    "note": "Resolved from Wikidata logo image property (P154)."
+  },
+  "narrative": {
+    "origin_story_summary": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living.",
+    "founding_purpose_summary": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living.",
+    "mission_or_positioning_summary": "American multinational corporation engaged surf apparel and accessories",
+    "key_milestones": [
+      {
+        "year": 1979,
+        "title": "Hurley was founded in 1979 by 24-year-old Bob Hurley (along with partner Bob Rowland and Business Manager Joe Knoernschi",
+        "description": "Hurley was founded in 1979 by 24-year-old Bob Hurley (along with partner Bob Rowland and Business Manager Joe Knoernschild) as \"Hurley Surfboards//International Pro Designs\" (I.P.D.). Hurley worked for five years as a surf board shaper for various companies; including Lightning Bolt; Wind-an-Sea and Wave Tools. While making surfboards in Southern California, Hurley licensed the U.S. rights to the up-and-coming Australian surf brand Billabong , and formed Billabong USA in 1983. [ 6 ] Founding par",
+        "event_type": "brand_milestone",
+        "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+        "source_kind": "source_packet"
+      },
+      {
+        "year": 1979,
+        "title": "Hurley, Inc. is an American company that sells clothes and accessories marketed towards surfing and swimming. Establishe",
+        "description": "Hurley, Inc. is an American company that sells clothes and accessories marketed towards surfing and swimming. Established in 1979 as a distributor for Billabong clothing in the United States, Hurley was sold to Nike, Inc. in 2002 for an undisclosed price and then to Bluestar Alliance LLC in 2019 for an undisclosed price. [ 4 ] [ 5 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+        "source_kind": "source_packet"
+      },
+      {
+        "year": 1998,
+        "title": "In 1998, the U.S. licensing rights for Billabong were up for renewal after the company had grown to over $70 million in ",
+        "description": "In 1998, the U.S. licensing rights for Billabong were up for renewal after the company had grown to over $70 million in sales in America. The USA management team decided to not renew the USA license for Billabong USA, and in 1999 Hurley International was born. Founding working partners of Billabong USA Hurley, Knoernschild, Ochsner and Bill Hurley transitioned over to Hurley International. Billabong USA's designer Lian Murray also became a partner with the newly created Hurley International. [ c",
+        "event_type": "brand_milestone",
+        "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+        "source_kind": "source_packet"
+      },
+      {
+        "year": 2002,
+        "title": "On February 22, 2002, the company was sold to Nike, Inc. for an undisclosed amount. [ 7 ]",
+        "description": "On February 22, 2002, the company was sold to Nike, Inc. for an undisclosed amount. [ 7 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+        "source_kind": "source_packet"
+      },
+      {
+        "year": 2012,
+        "title": "On June 4, 2012, Bob Hurley assumed the interim CEO role at Hurley International, LLC. replacing Michael Egeck who had d",
+        "description": "On June 4, 2012, Bob Hurley assumed the interim CEO role at Hurley International, LLC. replacing Michael Egeck who had decided to leave the company. [ 8 ] Hurley stepped down as CEO in 2015 and was replaced by Bob Coombes. In June 2019, Nike Inc. appointed John Schweitzer as CEO and CFO of the Hurley brand. [ 9 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+        "source_kind": "source_packet"
+      }
+    ],
+    "narrative_sources": [
+      null,
+      "https://www.hurley.com/pages/about-world-of-hurley",
+      "https://www.hurley.com/",
+      "https://en.wikipedia.org/wiki/Hurley_International"
+    ]
+  },
+  "timeline": [
+    {
+      "year": 1979,
+      "title": "Hurley was founded in 1979 by 24-year-old Bob Hurley (along with partner Bob Rowland and Business Manager Joe Knoernschi",
+      "description": "Hurley was founded in 1979 by 24-year-old Bob Hurley (along with partner Bob Rowland and Business Manager Joe Knoernschild) as \"Hurley Surfboards//International Pro Designs\" (I.P.D.). Hurley worked for five years as a surf board shaper for various companies; including Lightning Bolt; Wind-an-Sea and Wave Tools. While making surfboards in Southern California, Hurley licensed the U.S. rights to the up-and-coming Australian surf brand Billabong , and formed Billabong USA in 1983. [ 6 ] Founding par",
+      "event_type": "brand_milestone",
+      "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "source_kind": "source_packet",
+      "entity_id": "hurley_international",
+      "event_id": "hurley_international__hurley_was_founded_in_1979_by_24_year_old_bob_hurley__along_with_partner_bob_rowland_and_business_manager_joe_knoernschi__1979"
+    },
+    {
+      "year": 1979,
+      "title": "Hurley, Inc. is an American company that sells clothes and accessories marketed towards surfing and swimming. Establishe",
+      "description": "Hurley, Inc. is an American company that sells clothes and accessories marketed towards surfing and swimming. Established in 1979 as a distributor for Billabong clothing in the United States, Hurley was sold to Nike, Inc. in 2002 for an undisclosed price and then to Bluestar Alliance LLC in 2019 for an undisclosed price. [ 4 ] [ 5 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "source_kind": "source_packet",
+      "entity_id": "hurley_international",
+      "event_id": "hurley_international__hurley__inc__is_an_american_company_that_sells_clothes_and_accessories_marketed_towards_surfing_and_swimming__establishe__1979"
+    },
+    {
+      "year": 1998,
+      "title": "In 1998, the U.S. licensing rights for Billabong were up for renewal after the company had grown to over $70 million in ",
+      "description": "In 1998, the U.S. licensing rights for Billabong were up for renewal after the company had grown to over $70 million in sales in America. The USA management team decided to not renew the USA license for Billabong USA, and in 1999 Hurley International was born. Founding working partners of Billabong USA Hurley, Knoernschild, Ochsner and Bill Hurley transitioned over to Hurley International. Billabong USA's designer Lian Murray also became a partner with the newly created Hurley International. [ c",
+      "event_type": "brand_milestone",
+      "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "source_kind": "source_packet",
+      "entity_id": "hurley_international",
+      "event_id": "hurley_international__in_1998__the_u_s__licensing_rights_for_billabong_were_up_for_renewal_after_the_company_had_grown_to_over__70_million_in___1998"
+    },
+    {
+      "event_id": "hurley_international__start__2002",
+      "entity_id": "hurley_international",
+      "year": 2002,
+      "event_type": "entity_start",
+      "title": "Hurley International starts / enters graph",
+      "description": "Former Nike-owned surf brand; sold to Bluestar Alliance.",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q3266971",
+        "https://en.wikipedia.org/wiki/Hurley_International"
+      ]
+    },
+    {
+      "year": 2002,
+      "title": "On February 22, 2002, the company was sold to Nike, Inc. for an undisclosed amount. [ 7 ]",
+      "description": "On February 22, 2002, the company was sold to Nike, Inc. for an undisclosed amount. [ 7 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "source_kind": "source_packet",
+      "entity_id": "hurley_international",
+      "event_id": "hurley_international__on_february_22__2002__the_company_was_sold_to_nike__inc__for_an_undisclosed_amount____7____2002"
+    },
+    {
+      "event_id": "nike_inc__formerly_owned_brand__hurley_international__relationship_start__2002",
+      "entity_id": "hurley_international",
+      "year": 2002,
+      "event_type": "relationship_start",
+      "title": "formerly_owned_brand starts",
+      "description": "Relationship formerly_owned_brand between nike_inc and hurley_international starts in 2002.",
+      "related_entity_id": "nike_inc",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q3266971",
+        "https://en.wikipedia.org/wiki/Hurley_International"
+      ]
+    },
+    {
+      "year": 2012,
+      "title": "On June 4, 2012, Bob Hurley assumed the interim CEO role at Hurley International, LLC. replacing Michael Egeck who had d",
+      "description": "On June 4, 2012, Bob Hurley assumed the interim CEO role at Hurley International, LLC. replacing Michael Egeck who had decided to leave the company. [ 8 ] Hurley stepped down as CEO in 2015 and was replaced by Bob Coombes. In June 2019, Nike Inc. appointed John Schweitzer as CEO and CFO of the Hurley brand. [ 9 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "source_kind": "source_packet",
+      "entity_id": "hurley_international",
+      "event_id": "hurley_international__on_june_4__2012__bob_hurley_assumed_the_interim_ceo_role_at_hurley_international__llc__replacing_michael_egeck_who_had_d__2012"
+    },
+    {
+      "event_id": "hurley_international__end__2019",
+      "entity_id": "hurley_international",
+      "year": 2019,
+      "event_type": "entity_end",
+      "title": "Hurley International leaves current lifecycle",
+      "description": "Former Nike-owned surf brand; sold to Bluestar Alliance.",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q3266971",
+        "https://en.wikipedia.org/wiki/Hurley_International"
+      ]
+    },
+    {
+      "year": 2019,
+      "title": "On October 29, 2019, Nike announced the sale of Hurley to Bluestar Alliance LLC for an undisclosed amount. [ 10 ] On Dec",
+      "description": "On October 29, 2019, Nike announced the sale of Hurley to Bluestar Alliance LLC for an undisclosed amount. [ 10 ] On December 28, 2019, surf publication Beach Grit reported that Hurley would not renew the contracts of professional surfers it sponsors. [ 11 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "source_kind": "source_packet",
+      "entity_id": "hurley_international",
+      "event_id": "hurley_international__on_october_29__2019__nike_announced_the_sale_of_hurley_to_bluestar_alliance_llc_for_an_undisclosed_amount____10___on_dec__2019"
+    },
+    {
+      "event_id": "nike_inc__formerly_owned_brand__hurley_international__relationship_end__2019",
+      "entity_id": "hurley_international",
+      "year": 2019,
+      "event_type": "relationship_end",
+      "title": "formerly_owned_brand ends",
+      "description": "Relationship formerly_owned_brand between nike_inc and hurley_international ends in 2019.",
+      "related_entity_id": "nike_inc",
+      "source_refs": [
+        "https://www.wikidata.org/wiki/Q3266971",
+        "https://en.wikipedia.org/wiki/Hurley_International"
+      ]
+    },
+    {
+      "year": 2020,
+      "title": "On the 23rd January 2020, Conquest Sports, the licensee for the Converse brand in Australia and New Zealand announced a ",
+      "description": "On the 23rd January 2020, Conquest Sports, the licensee for the Converse brand in Australia and New Zealand announced a joint venture partnership with Blue Star Alliance LLC (USA) to distribute the Hurley brand in Australia and New Zealand. The Hurley brand trades under the company Hurley Australasia PTY Ltd since March 1, 2020 for Australia & New Zealand. [ 12 ] Hurley then launched its first Australian focused site ( https://www.hurley.com.au/ ) in July 2021.",
+      "event_type": "brand_milestone",
+      "source_url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "source_kind": "source_packet",
+      "entity_id": "hurley_international",
+      "event_id": "hurley_international__on_the_23rd_january_2020__conquest_sports__the_licensee_for_the_converse_brand_in_australia_and_new_zealand_announced_a___2020"
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike_inc",
+        "display_name": "Nike, Inc.",
+        "entity_type": "company",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike_inc__formerly_owned_brand__hurley_international",
+        "source_entity_id": "nike_inc",
+        "target_entity_id": "hurley_international",
+        "relationship_type": "formerly_owned_brand",
+        "status": "former",
+        "confidence": 0.9,
+        "start_year": 2002,
+        "end_year": 2019,
+        "evidence_refs": [
+          "https://www.wikidata.org/wiki/Q3266971",
+          "https://en.wikipedia.org/wiki/Hurley_International"
+        ],
+        "notes": "Former Nike-owned surf brand; sold to Bluestar Alliance."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike_inc"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "hurley_international__origin_story_summary__https___www_hurley_com_pages_about_world_of_hurley",
+      "entity_id": "hurley_international",
+      "field_name": "origin_story_summary",
+      "value": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living.",
+      "source_url": "https://www.hurley.com/pages/about-world-of-hurley",
+      "status": "verified",
+      "confidence": 0.9,
+      "evidence_text": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.hurley.com/pages/about-world-of-hurley",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.hurley.com/",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hurley_International",
+      "role": "brand_narrative",
+      "source_type": null
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q3266971",
+      "role": "graph_entity_ref"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": null,
+    "selected_sources": null,
+    "source_packets": null,
+    "verification_report": null
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": true,
+    "support_level": null,
+    "verified": true
+  }
+}

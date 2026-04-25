@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/nike-sb",
+    "title": "Nike Nike SB",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+    "title": "Nike Skateboarding - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "Nike SB Nike official"
+  },
+  {
+    "role": "series_overview",
+    "url": "https://www.hibbett.com/blog-expert-advice/what-does-the-sb-on-nike-mean-skateboardings-footprint-in-sneaker-lore.html",
+    "title": "What Does Nike SB Mean? A History - Hibbett",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 7.3,
+    "selection_reason": "role:series_overview, type:reference, hit:nike, hit:history, hit:shoes, hit:sneaker",
+    "query": "Nike SB Nike history"
+  }
+]

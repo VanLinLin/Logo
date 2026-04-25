@@ -1,0 +1,11 @@
+{
+  "root_url": "https://www.converse.com/",
+  "backend": "crawl4ai_or_requests",
+  "backend_notes": [],
+  "retained_count": 0,
+  "dropped_count": 1,
+  "max_depth": 2,
+  "max_pages": 8,
+  "max_fetches": 16,
+  "fetched_count": 1
+}

@@ -1,0 +1,101 @@
+{
+  "brand_id": "nike",
+  "display_name": "Nike",
+  "canonical_name": "Nike",
+  "aliases": [
+    "Nike",
+    "Nike, Inc."
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "Nike official",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "official_history",
+      "query": "Nike official history",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "official_about",
+      "query": "Nike about brand official",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Nike founding purpose brand history",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Nike brand history",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Nike wikipedia",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "logo_history",
+      "query": "Nike logo history",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. Nike acquisition history",
+      "priority": 0,
+      "alias_used": "Nike"
+    },
+    {
+      "role": "official_home",
+      "query": "Nike, Inc. official",
+      "priority": 1,
+      "alias_used": "Nike, Inc."
+    },
+    {
+      "role": "official_history",
+      "query": "Nike, Inc. official history",
+      "priority": 1,
+      "alias_used": "Nike, Inc."
+    },
+    {
+      "role": "official_about",
+      "query": "Nike, Inc. about brand official",
+      "priority": 1,
+      "alias_used": "Nike, Inc."
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Nike, Inc. founding purpose brand history",
+      "priority": 1,
+      "alias_used": "Nike, Inc."
+    },
+    {
+      "role": "brand_overview",
+      "query": "Nike, Inc. brand history",
+      "priority": 1,
+      "alias_used": "Nike, Inc."
+    },
+    {
+      "role": "wikipedia",
+      "query": "Nike, Inc. wikipedia",
+      "priority": 1,
+      "alias_used": "Nike, Inc."
+    },
+    {
+      "role": "logo_history",
+      "query": "Nike, Inc. logo history",
+      "priority": 1,
+      "alias_used": "Nike, Inc."
+    }
+  ]
+}

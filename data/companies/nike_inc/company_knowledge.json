@@ -1,0 +1,411 @@
+{
+  "schema_version": "logo_schema_v2_company_knowledge",
+  "generated_at_utc": "2026-04-19T02:56:39.621401+00:00",
+  "company_id": "nike_inc",
+  "company_name": "Nike, Inc.",
+  "brand_count": 8,
+  "brands_succeeded": 8,
+  "brands_failed": 0,
+  "brands": [
+    {
+      "brand_id": "converse",
+      "display_name": "Converse",
+      "wikidata_id": "Q319515",
+      "wikipedia_title": "Converse (brand)",
+      "logo_history_url": "https://1000logos.net/converse-logo/",
+      "status": "ok",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/converse/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/converse",
+      "matched": true,
+      "selected_sources": [
+        {
+          "role": "official_about",
+          "url": "https://www.conversecolombia.org/about-3",
+          "title": "Política",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_about, type:official, hit:about",
+          "query": "generated:official_site_navigation"
+        },
+        {
+          "role": "official_home",
+          "url": "https://www.converse.com/",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+          "title": "Converse (brand) - Wikipedia",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "Converse wikipedia"
+        },
+        {
+          "role": "logo_history",
+          "url": "https://1000logos.net/converse-logo/",
+          "title": "Converse logo history",
+          "source_type": "logo_history",
+          "trust_policy": "allow",
+          "score": 13.9,
+          "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+          "query": "generated:logo_history_alias"
+        },
+        {
+          "role": "brand_overview",
+          "url": "https://fashionilliteracy.com/en/converse/",
+          "title": "The History of Converse: 17 Facts About All Star Sneakers",
+          "source_type": "reference",
+          "trust_policy": "review",
+          "score": 4.9,
+          "selection_reason": "role:brand_overview, type:reference, hit:brand, hit:history",
+          "query": "Converse brand history"
+        },
+        {
+          "role": "founding_purpose",
+          "url": "https://wearablyweird.com/converse-history-guide-timeline-faqs/",
+          "title": "Converse History Guide & Timeline (FAQs) - Wearably Weird",
+          "source_type": "reference",
+          "trust_policy": "review",
+          "score": 4.9,
+          "selection_reason": "role:founding_purpose, type:reference, hit:history, hit:story",
+          "query": "Converse founding purpose brand history"
+        },
+        {
+          "role": "official_history",
+          "url": "https://www.company-histories.com/Converse-Inc-Company-History.html",
+          "title": "Converse Inc. -- Company History",
+          "source_type": "reference",
+          "trust_policy": "review",
+          "score": 3.7,
+          "selection_reason": "role:official_history, type:reference, hit:history",
+          "query": "Converse official history"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/converse/review_packet.json",
+      "error": null
+    },
+    {
+      "brand_id": "jordan_brand",
+      "display_name": "Jordan Brand",
+      "wikidata_id": "Q101144401",
+      "wikipedia_title": "Air_Jordan",
+      "logo_history_url": "https://1000logos.net/air-jordan-logo/",
+      "status": "ok",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/jordan_brand/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/jordan_brand",
+      "matched": true,
+      "selected_sources": [
+        {
+          "role": "official_home",
+          "url": "https://www.nike.com/jordan",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+          "title": "Air Jordan",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "wikipedia:Jordan"
+        },
+        {
+          "role": "logo_history",
+          "url": "https://1000logos.net/air-jordan-logo/",
+          "title": "Air Jordan logo history",
+          "source_type": "logo_history",
+          "trust_policy": "allow",
+          "score": 13.9,
+          "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+          "query": "generated:logo_history_alias"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/jordan_brand/review_packet.json",
+      "error": null
+    },
+    {
+      "brand_id": "nike",
+      "display_name": "Nike",
+      "wikidata_id": "Q483915",
+      "wikipedia_title": "Nike, Inc.",
+      "logo_history_url": "https://1000logos.net/nike-logo/",
+      "status": "ok",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike",
+      "matched": true,
+      "selected_sources": [
+        {
+          "role": "official_home",
+          "url": "https://www.nike.com/",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "title": "Nike, Inc.",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "wikipedia:Nike, Inc."
+        },
+        {
+          "role": "logo_history",
+          "url": "https://1000logos.net/nike-logo/",
+          "title": "Nike logo history",
+          "source_type": "logo_history",
+          "trust_policy": "allow",
+          "score": 13.9,
+          "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+          "query": "generated:logo_history_alias"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/review_packet.json",
+      "error": null
+    },
+    {
+      "brand_id": "cole_haan",
+      "display_name": "Cole Haan",
+      "wikidata_id": "Q4356504",
+      "wikipedia_title": "Cole Haan",
+      "logo_history_url": "https://1000logos.net/cole-haan-logo/",
+      "status": "ok",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/cole_haan/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/cole_haan",
+      "matched": true,
+      "selected_sources": [
+        {
+          "role": "official_about",
+          "url": "https://www.colehaan.com/pages/brand-protection",
+          "title": "Brand Protection",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_about, type:official, hit:brand",
+          "query": "generated:official_site_navigation"
+        },
+        {
+          "role": "official_home",
+          "url": "https://www.colehaan.com/",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cole_Haan",
+          "title": "Cole Haan",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "wikipedia:Cole Haan"
+        },
+        {
+          "role": "logo_history",
+          "url": "https://1000logos.net/cole-haan-logo/",
+          "title": "Cole Haan logo history",
+          "source_type": "logo_history",
+          "trust_policy": "allow",
+          "score": 13.9,
+          "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+          "query": "generated:logo_history_alias"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/cole_haan/review_packet.json",
+      "error": null
+    },
+    {
+      "brand_id": "hurley_international",
+      "display_name": "Hurley International",
+      "wikidata_id": "Q3266971",
+      "wikipedia_title": "Hurley International",
+      "logo_history_url": null,
+      "status": "partial",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/hurley_international/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/hurley_international",
+      "matched": false,
+      "selected_sources": [
+        {
+          "role": "official_about",
+          "url": "https://www.hurley.com/pages/about-world-of-hurley",
+          "title": "WORLD OF HURLEY",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_about, type:official, hit:about",
+          "query": "generated:official_site_navigation"
+        },
+        {
+          "role": "official_home",
+          "url": "https://www.hurley.com/",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hurley_International",
+          "title": "Hurley International",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "wikipedia:Hurley International"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/hurley_international/review_packet.json",
+      "error": null
+    },
+    {
+      "brand_id": "nike_vision",
+      "display_name": "Nike Vision",
+      "wikidata_id": "Q16873429",
+      "wikipedia_title": "Nike Vision",
+      "logo_history_url": null,
+      "status": "partial",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike_vision/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike_vision",
+      "matched": false,
+      "selected_sources": [
+        {
+          "role": "official_home",
+          "url": "https://www.nikevision.com/",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nike_Vision",
+          "title": "Nike Vision",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "wikipedia:Nike Vision"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike_vision/review_packet.json",
+      "error": null
+    },
+    {
+      "brand_id": "rtfkt",
+      "display_name": "RTFKT",
+      "wikidata_id": "Q111442059",
+      "wikipedia_title": "Nike,_Inc.",
+      "logo_history_url": null,
+      "status": "partial",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/rtfkt/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/rtfkt",
+      "matched": false,
+      "selected_sources": [
+        {
+          "role": "official_home",
+          "url": "https://rtfkt.com",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "title": "Nike, Inc.",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "wikipedia:RTFKT"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/rtfkt/review_packet.json",
+      "error": null
+    },
+    {
+      "brand_id": "umbro",
+      "display_name": "Umbro",
+      "wikidata_id": "Q652047",
+      "wikipedia_title": "Umbro",
+      "logo_history_url": "https://1000logos.net/umbro-logo/",
+      "status": "ok",
+      "output_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/brand_core_v1.json",
+      "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro",
+      "matched": true,
+      "selected_sources": [
+        {
+          "role": "official_about",
+          "url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+          "title": "Out of Line: AW25 Boot Pack We're returning to the pitch in Autumn/Winter 2025 with a new boot pack that embodies the true essence of football – uncompromisingly raw, tirelessly authentic, and created for those who play not for cameras or contracts, but for the love of the game itself.\n\nThe AW25 set features the brand new Velocita Decima and Tocco V boots. This will all take place within the \"Out of Line\" campaign, a tribute to the rebellious spirit that has defined football since the beginning. It pays tribute to those who play against the tide – the creators, the culture shapers, the individuals who don't wait for permission.",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 16.9,
+          "selection_reason": "role:official_about, type:official, hit:brand, hit:mission",
+          "query": "generated:official_site_navigation"
+        },
+        {
+          "role": "official_home",
+          "url": "https://www.umbro.com/",
+          "title": "Official website",
+          "source_type": "official",
+          "trust_policy": "allow",
+          "score": 15.7,
+          "selection_reason": "role:official_home, type:official, hit:official",
+          "query": "seed:official"
+        },
+        {
+          "role": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Umbro",
+          "title": "Umbro",
+          "source_type": "wikipedia",
+          "trust_policy": "allow",
+          "score": 14.2,
+          "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+          "query": "wikipedia:Umbro"
+        },
+        {
+          "role": "logo_history",
+          "url": "https://1000logos.net/umbro-logo/",
+          "title": "Umbro logo history",
+          "source_type": "logo_history",
+          "trust_policy": "allow",
+          "score": 13.9,
+          "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+          "query": "generated:logo_history_alias"
+        }
+      ],
+      "review_packet_path": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/umbro/review_packet.json",
+      "error": null
+    }
+  ]
+}

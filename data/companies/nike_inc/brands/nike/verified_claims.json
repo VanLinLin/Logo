@@ -1,0 +1,119 @@
+[
+  {
+    "brand_id": "nike",
+    "field_name": "official_website",
+    "value": "https://www.nike.com/",
+    "normalized_value": "https://www.nike.com",
+    "claim_type": "identity",
+    "source_url": "https://www.nike.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://www.nike.com/",
+    "evidence_locator": "https://www.nike.com/",
+    "extracted_at_utc": "2026-04-19T02:54:38.398928+00:00",
+    "status": "verified",
+    "claim_id": "nike_official_website_https_www_nike_com_https_www_nike_com",
+    "supporting_sources": [
+      "https://www.nike.com/",
+      "https://www.nike.com"
+    ]
+  },
+  {
+    "brand_id": "nike",
+    "field_name": "wikipedia_title",
+    "value": "Nike, Inc.",
+    "normalized_value": "nike, inc.",
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Nike, Inc.",
+    "source_type": "wikipedia",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Nike, Inc.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Nike, Inc.",
+    "extracted_at_utc": "2026-04-19T02:54:38.398974+00:00",
+    "status": "verified",
+    "claim_id": "nike_wikipedia_title_nike_inc_https_en_wikipedia_org_wiki_nike_inc"
+  },
+  {
+    "brand_id": "nike",
+    "field_name": "founding_year",
+    "value": 2016,
+    "normalized_value": 2016,
+    "claim_type": "history",
+    "source_url": "https://www.nike.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.65,
+    "evidence_text": "Nike 官方商店。Nike TW 2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。 熱血登場 'HURT FEELINGS' 馬力全開 穿對的鞋訓練 征服各種地形 矚目焦點 Africa Americas 2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+    "evidence_locator": "https://www.nike.com/",
+    "extracted_at_utc": "2026-04-19T02:54:38.399007+00:00",
+    "status": "verified",
+    "claim_id": "nike_founding_year_2016_https_www_nike_com",
+    "supporting_sources": [
+      "https://www.nike.com"
+    ]
+  },
+  {
+    "brand_id": "nike",
+    "field_name": "official_websites",
+    "value": [
+      "https://www.nike.com/"
+    ],
+    "normalized_value": [
+      "https://www.nike.com"
+    ],
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.8,
+    "evidence_text": "Official websites imported from v1 brand record.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+    "extracted_at_utc": "2026-04-19T02:54:38.399448+00:00",
+    "status": "verified",
+    "claim_id": "nike_official_websites_https_www_nike_com_https_en_wikipedia_org_wiki_nike_2c_20inc"
+  },
+  {
+    "brand_id": "nike",
+    "field_name": "origin_summary",
+    "value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+    "normalized_value": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+    "claim_type": "narrative",
+    "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+    "extracted_at_utc": "2026-04-19T02:54:38.399453+00:00",
+    "status": "verified",
+    "claim_id": "nike_origin_summary_nike_inc_a_is_an_american_athletic_footwear_and_apparel_corporation_headquartered_near_beaverton_oregon_it_is_the_world_s_largest_supplier_of_athletic_shoes_and"
+  },
+  {
+    "brand_id": "nike",
+    "field_name": "timeline_event",
+    "value": {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "normalized_value": "{'event_id': 'nike_1964_1971_1964_logo_change', 'year': 1964, 'event_type': 'logo_change', 'title': 'Logo update: 1964 – 1971', 'description': 'Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.', 'related_logo_variant_id': 'nike_1964_1971_1964', 'source_refs': ['logo_history']}",
+    "claim_type": "timeline_event",
+    "source_url": "logo_history",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+    "evidence_locator": "logo_history",
+    "extracted_at_utc": "2026-04-19T02:54:38.399478+00:00",
+    "status": "verified",
+    "claim_id": "nike_timeline_event_event_id_nike_1964_1971_1964_logo_change_year_1964_event_type_logo_change_title_logo_update_1964_1971_description_before_the_swoosh_badge_and_the_nike_brand_its"
+  }
+]

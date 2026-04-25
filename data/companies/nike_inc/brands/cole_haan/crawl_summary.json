@@ -1,0 +1,16 @@
+{
+  "root_url": "https://www.colehaan.com/",
+  "backend": "crawl4ai_or_requests",
+  "backend_notes": [
+    "crawl4ai_import_failed:ModuleNotFoundError",
+    "crawl4ai_subprocess_failed:unknown_error",
+    "crawl4ai_subprocess_returncode:1",
+    "requests_fallback_success"
+  ],
+  "retained_count": 3,
+  "dropped_count": 0,
+  "max_depth": 2,
+  "max_pages": 8,
+  "max_fetches": 16,
+  "fetched_count": 3
+}

@@ -1,0 +1,854 @@
+{
+  "brand_id": "cole_haan",
+  "display_name": "Cole Haan",
+  "status": "ok",
+  "matched_v1": true,
+  "selected_sources": [
+    {
+      "role": "official_about",
+      "url": "https://www.colehaan.com/pages/brand-protection",
+      "title": "Brand Protection",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_about, type:official, hit:brand",
+      "query": "generated:official_site_navigation"
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.colehaan.com/",
+      "title": "Official website",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "score": 15.7,
+      "selection_reason": "role:official_home, type:official, hit:official",
+      "query": "seed:official"
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "title": "Cole Haan",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "score": 14.2,
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+      "query": "wikipedia:Cole Haan"
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/cole-haan-logo/",
+      "title": "Cole Haan logo history",
+      "source_type": "logo_history",
+      "trust_policy": "allow",
+      "score": 13.9,
+      "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+      "query": "generated:logo_history_alias"
+    }
+  ],
+  "source_packets": [
+    {
+      "role": "official_about",
+      "url": "https://www.colehaan.com/pages/brand-protection",
+      "title": "Brand Protection – Cole Haan",
+      "source_type": "official",
+      "score": 15.7,
+      "headings": [
+        "Customer Care",
+        "Brand Protection"
+      ],
+      "summary": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+      "timeline_candidates": []
+    },
+    {
+      "role": "official_home",
+      "url": "https://www.colehaan.com/",
+      "title": "Cole Haan | Shoes, Bags and Accessories for Men and Women",
+      "source_type": "official",
+      "score": 15.7,
+      "headings": [
+        "Men’s Sneakers",
+        "Men’s Sandals",
+        "Men’s Golf",
+        "Men’s Oxfords",
+        "Men’s Bags"
+      ],
+      "summary": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores. Carry your essentials into the sunnier days ahead. By submitting your email address, you agree to receive promotional email from Cole Haan. You can unsubscribe at any time. View Terms & Privacy .",
+      "timeline_candidates": [
+        {
+          "year": 2026,
+          "title": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 ",
+          "description": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.",
+          "event_type": "historical_note",
+          "source_url": "https://www.colehaan.com/",
+          "source_kind": "source_packet",
+          "sort_key": 202610
+        }
+      ]
+    },
+    {
+      "role": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "title": "Cole Haan - Wikipedia",
+      "source_type": "wikipedia",
+      "score": 14.2,
+      "headings": [
+        "Contents",
+        "Cole Haan",
+        "History",
+        "Retail stores",
+        "Sustainability"
+      ],
+      "summary": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ] The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Rood & Haan\" when the company was strictly a men's footwear label. Today it offers many products, including men's and women's dress and casual footwear, belts, hosiery, handbags, gloves, scarves, hats, outerwear, and sunglasses. Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+      "timeline_candidates": [
+        {
+          "year": 1928,
+          "title": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicag",
+          "description": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ]",
+          "event_type": "historical_note",
+          "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+          "source_kind": "source_packet",
+          "sort_key": 192808
+        },
+        {
+          "year": 1975,
+          "title": "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation es",
+          "description": "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+          "event_type": "brand_milestone",
+          "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+          "source_kind": "source_packet",
+          "sort_key": 197510
+        },
+        {
+          "year": 1988,
+          "title": "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental desi",
+          "description": "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental designs and achieved critical acclaim. In 2004, creative director Gordon Thompson III received the Accessory Designer of the Year from the Accessories Council. [ 5 ] Nike announced on May 31, 2012, that it was divesting Cole Haan and Umbro to focus on the Nike brand and other complementary brands. [ 6 ] [ 7 ]",
+          "event_type": "historical_note",
+          "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+          "source_kind": "source_packet",
+          "sort_key": 198811
+        }
+      ]
+    },
+    {
+      "role": "logo_history",
+      "url": "https://1000logos.net/cole-haan-logo/",
+      "title": "Cole Haan Logo and symbol, meaning, history, PNG, brand",
+      "source_type": "logo_history",
+      "score": 13.9,
+      "headings": [
+        "Cole Haan Logo",
+        "Meaning and History",
+        "???? – 2014",
+        "2014 – Today",
+        "Font and Color"
+      ],
+      "summary": "The American footwear and accessory company Cole Haan is renowned for producing high-end purses, shoes, and other leather goods. It is especially well-known for combining traditional designs with advanced technology to improve footwear comfort and functionality. In recent years, the business has also prioritized using eco-friendly materials and sustainable production methods. The company has made a name for itself in the highly competitive footwear market, blending style, luxury, and innovation. Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold Cole Haan to Apex Partners in 2012, providing the brand with more freedom to reestablish its identity. What is Cole Haan? The American lifestyle brand Cole Haan is renowned for producing outerwear, ac",
+      "timeline_candidates": [
+        {
+          "year": 1928,
+          "title": "Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the bus",
+          "description": "Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold C",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/cole-haan-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 192806
+        },
+        {
+          "year": 2014,
+          "title": "???? – 2014",
+          "description": "???? – 2014",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/cole-haan-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 201402
+        },
+        {
+          "year": 2014,
+          "title": "2014 – Today",
+          "description": "2014 – Today",
+          "event_type": "logo_change",
+          "source_url": "https://1000logos.net/cole-haan-logo/",
+          "source_kind": "source_packet",
+          "sort_key": 201403
+        }
+      ]
+    },
+    {
+      "role": null,
+      "url": "https://www.colehaan.com",
+      "title": "Cole Haan | Shoes, Bags and Accessories for Men and Women",
+      "source_type": "official",
+      "score": null,
+      "headings": [
+        "Men’s Sneakers",
+        "Men’s Sandals",
+        "Men’s Golf",
+        "Men’s Oxfords",
+        "Men’s Bags"
+      ],
+      "summary": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores. Carry your essentials into the sunnier days ahead. By submitting your email address, you agree to receive promotional email from Cole Haan. You can unsubscribe at any time. View Terms & Privacy .",
+      "timeline_candidates": [
+        {
+          "year": 2026,
+          "title": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 ",
+          "description": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.",
+          "event_type": "historical_note",
+          "source_url": "https://www.colehaan.com",
+          "source_kind": "official_crawl",
+          "sort_key": 202608
+        }
+      ]
+    },
+    {
+      "role": null,
+      "url": "https://www.colehaan.com/pages/brand-protection",
+      "title": "Brand Protection – Cole Haan",
+      "source_type": "official",
+      "score": null,
+      "headings": [
+        "Customer Care",
+        "Brand Protection"
+      ],
+      "summary": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+      "timeline_candidates": []
+    },
+    {
+      "role": null,
+      "url": "https://www.colehaan.com/pages/about-us",
+      "title": "About Us | Cole Haan",
+      "source_type": "official",
+      "score": null,
+      "headings": [],
+      "summary": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic. For nearly 100 years, we’ve disrupted the industry; creating innovations in footwear that responded to changing American lives and reshaped the category. Yes, we honor the established, but it’s our irresistible urge to challenge convention that defines us. We believe traditions begin with the audacity to create and celebrate something new. Always inspired by the possibilities of the future, we take the best of timeless American style and reinvent it to make it something better.",
+      "timeline_candidates": [
+        {
+          "year": 1928,
+          "title": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and c",
+          "description": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic.",
+          "event_type": "historical_note",
+          "source_url": "https://www.colehaan.com/pages/about-us",
+          "source_kind": "official_crawl",
+          "sort_key": 192800
+        }
+      ]
+    }
+  ],
+  "timeline_candidates": [
+    {
+      "event_id": "cole_haan_2014_today_2014_logo_change",
+      "year": 2014,
+      "event_type": "logo_change",
+      "title": "Logo update: 2014 – Today",
+      "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+      "related_logo_variant_id": "cole_haan_2014_today_2014",
+      "source_refs": [
+        "logo_history"
+      ]
+    }
+  ],
+  "narrative_preview": {
+    "origin_story_summary": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+    "founding_purpose_summary": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+    "mission_or_positioning_summary": "American footwear company"
+  },
+  "missing_fields": [],
+  "review_flags": [],
+  "recommended_manual_actions": [
+    "人工快速抽查 selected sources 與 narrative 是否符合品牌本體。"
+  ],
+  "review": {
+    "status": "light_review",
+    "confidence": 0.7
+  },
+  "verified_facts": [
+    {
+      "brand_id": "cole_haan",
+      "field_name": "official_website",
+      "value": "https://www.colehaan.com/",
+      "normalized_value": "https://www.colehaan.com",
+      "claim_type": "identity",
+      "source_url": "https://www.colehaan.com/",
+      "source_type": "official",
+      "source_tier": "official",
+      "confidence": 0.8,
+      "evidence_text": "https://www.colehaan.com/",
+      "evidence_locator": "https://www.colehaan.com/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522024+00:00",
+      "status": "verified",
+      "claim_id": "cole_haan_official_website_https_www_colehaan_com_https_www_colehaan_com",
+      "supporting_sources": [
+        "https://www.colehaan.com/",
+        "https://www.colehaan.com"
+      ]
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "wikipedia_title",
+      "value": "Cole Haan",
+      "normalized_value": "cole haan",
+      "claim_type": "identity",
+      "source_url": "https://en.wikipedia.org/wiki/Cole Haan",
+      "source_type": "wikipedia",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "Cole Haan",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522053+00:00",
+      "status": "verified",
+      "claim_id": "cole_haan_wikipedia_title_cole_haan_https_en_wikipedia_org_wiki_cole_haan"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "founding_year",
+      "value": 2026,
+      "normalized_value": 2026,
+      "claim_type": "history",
+      "source_url": "https://www.colehaan.com/",
+      "source_type": "official",
+      "source_tier": "official",
+      "confidence": 0.65,
+      "evidence_text": "Cole Haan | Shoes, Bags and Accessories for Men and Women Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affilia",
+      "evidence_locator": "https://www.colehaan.com/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522172+00:00",
+      "status": "verified",
+      "claim_id": "cole_haan_founding_year_2026_https_www_colehaan_com",
+      "supporting_sources": [
+        "https://www.colehaan.com"
+      ]
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "official_websites",
+      "value": [
+        "https://www.colehaan.com/"
+      ],
+      "normalized_value": [
+        "https://www.colehaan.com"
+      ],
+      "claim_type": "identity",
+      "source_url": "https://en.wikipedia.org/wiki/Cole%20Haan",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.8,
+      "evidence_text": "Official websites imported from v1 brand record.",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole%20Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522721+00:00",
+      "status": "verified",
+      "claim_id": "cole_haan_official_websites_https_www_colehaan_com_https_en_wikipedia_org_wiki_cole_20haan"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "origin_summary",
+      "value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+      "normalized_value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+      "claim_type": "narrative",
+      "source_url": "https://en.wikipedia.org/wiki/Cole%20Haan",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole%20Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522726+00:00",
+      "status": "verified",
+      "claim_id": "cole_haan_origin_summary_cole_haan_is_an_american_brand_specializing_in_footwear_and_accessories_for_men_and_women_established_in_1928_in_chicago_illinois_the_company_has_evolved_f"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "event_id": "cole_haan_2014_today_2014_logo_change",
+        "year": 2014,
+        "event_type": "logo_change",
+        "title": "Logo update: 2014 – Today",
+        "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+        "related_logo_variant_id": "cole_haan_2014_today_2014",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      "normalized_value": "{'event_id': 'cole_haan_2014_today_2014_logo_change', 'year': 2014, 'event_type': 'logo_change', 'title': 'Logo update: 2014 – Today', 'description': 'The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.', 'related_logo_variant_id': 'cole_haan_2014_today_2014', 'source_refs': ['logo_history']}",
+      "claim_type": "timeline_event",
+      "source_url": "logo_history",
+      "source_type": "v1",
+      "source_tier": "verified_seed",
+      "confidence": 0.7,
+      "evidence_text": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+      "evidence_locator": "logo_history",
+      "extracted_at_utc": "2026-04-19T02:55:20.522739+00:00",
+      "status": "verified",
+      "claim_id": "cole_haan_timeline_event_event_id_cole_haan_2014_today_2014_logo_change_year_2014_event_type_logo_change_title_logo_update_2014_today_description_the_updated_logo_is_even_more_mini"
+    }
+  ],
+  "candidate_claims": [
+    {
+      "brand_id": "cole_haan",
+      "field_name": "logo_history_source",
+      "value": "https://1000logos.net/cole-haan-logo/",
+      "normalized_value": "https://1000logos.net/cole-haan-logo/",
+      "claim_type": "source",
+      "source_url": "https://1000logos.net/cole-haan-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.6950000000000001,
+      "evidence_text": "Cole Haan logo history",
+      "evidence_locator": "https://1000logos.net/cole-haan-logo/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522060+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_logo_history_source_https_1000logos_net_cole_haan_logo_https_1000logos_net_cole_haan_logo"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "origin_summary",
+      "value": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+      "normalized_value": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+      "claim_type": "narrative",
+      "source_url": "https://www.colehaan.com/pages/brand-protection",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+      "evidence_locator": "https://www.colehaan.com/pages/brand-protection",
+      "extracted_at_utc": "2026-04-19T02:55:20.522105+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_origin_summary_authentic_cole_haan_products_are_available_only_in_our_cole_haan_stores_cole_haan_outlet_stores_and_at_colehaan_com_you_can_also_find_our_products_in_selec",
+      "supporting_sources": [
+        "https://www.colehaan.com/pages/brand-protection"
+      ]
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "origin_summary",
+      "value": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores. Carry your essentials into the sunnier days ahead. By submitting your email address, you agree to receive promotional email from Cole Haan. You can unsubscribe at any time. View Terms & Privacy .",
+      "normalized_value": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores. Carry your essentials into the sunnier days ahead. By submitting your email address, you agree to receive promotional email from Cole Haan. You can unsubscribe at any time. View Terms & Privacy .",
+      "claim_type": "narrative",
+      "source_url": "https://www.colehaan.com/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores. Carry your essentials into the sunnier days ahead. By submitting your email address, you agree to receive promotional email from Cole Haan. You can unsubscribe at any time. View Terms & Privacy .",
+      "evidence_locator": "https://www.colehaan.com/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522177+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_origin_summary_colehaan_com_will_offer_25_off_your_purchase_with_code_springon_at_checkout_from_4_17_2026_at_6am_et_through_4_21_2026_at_6am_et_exclusions_as_marked_final",
+      "supporting_sources": [
+        "https://www.colehaan.com"
+      ]
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2026,
+        "title": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 ",
+        "description": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.",
+        "event_type": "historical_note",
+        "source_url": "https://www.colehaan.com/",
+        "source_kind": "source_packet",
+        "sort_key": 202610
+      },
+      "normalized_value": "{'year': 2026, 'title': 'Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 ', 'description': 'Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.', 'event_type': 'historical_note', 'source_url': 'https://www.colehaan.com/', 'source_kind': 'source_packet', 'sort_key': 202610}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.colehaan.com/",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.",
+      "evidence_locator": "https://www.colehaan.com/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522200+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_2026_title_colehaan_com_will_offer_25_off_your_purchase_with_code_springon_at_checkout_from_4_17_2026_at_6am_et_through_4_21_2026_description_colehaan"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "origin_summary",
+      "value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ] The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Rood & Haan\" when the company was strictly a men's footwear label. Today it offers many products, including men's and women's dress and casual footwear, belts, hosiery, handbags, gloves, scarves, hats, outerwear, and sunglasses. Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+      "normalized_value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ] The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Rood & Haan\" when the company was strictly a men's footwear label. Today it offers many products, including men's and women's dress and casual footwear, belts, hosiery, handbags, gloves, scarves, hats, outerwear, and sunglasses. Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+      "claim_type": "narrative",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ] The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Rood & Haan\" when the company was strictly a men's footwear label. Today it offers many products, including men's and women's dress and casual footwear, belts, hosiery, handbags, gloves, scarves, hats, outerwear, and sunglasses. Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522250+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_origin_summary_cole_haan_is_an_american_brand_specializing_in_footwear_and_accessories_for_men_and_women_established_in_1928_in_chicago_illinois_the_company_has_evolved_f"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1928,
+        "title": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicag",
+        "description": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+        "source_kind": "source_packet",
+        "sort_key": 192808
+      },
+      "normalized_value": "{'year': 1928, 'title': 'Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicag', 'description': \"Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ]\", 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Cole_Haan', 'source_kind': 'source_packet', 'sort_key': 192808}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522277+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_1928_title_cole_haan_is_an_american_brand_specializing_in_footwear_and_accessories_for_men_and_women_established_in_1928_in_chicag_description_cole_ha"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1975,
+        "title": "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation es",
+        "description": "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+        "event_type": "brand_milestone",
+        "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+        "source_kind": "source_packet",
+        "sort_key": 197510
+      },
+      "normalized_value": "{'year': 1975, 'title': 'Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation es', 'description': 'Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]', 'event_type': 'brand_milestone', 'source_url': 'https://en.wikipedia.org/wiki/Cole_Haan', 'source_kind': 'source_packet', 'sort_key': 197510}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522294+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_1975_title_cole_haan_was_sold_to_a_group_of_partners_headed_by_george_denney_in_1975_these_executives_built_upon_the_foundation_es_description_cole_ha"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1988,
+        "title": "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental desi",
+        "description": "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental designs and achieved critical acclaim. In 2004, creative director Gordon Thompson III received the Accessory Designer of the Year from the Accessories Council. [ 5 ] Nike announced on May 31, 2012, that it was divesting Cole Haan and Umbro to focus on the Nike brand and other complementary brands. [ 6 ] [ 7 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+        "source_kind": "source_packet",
+        "sort_key": 198811
+      },
+      "normalized_value": "{'year': 1988, 'title': \"Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental desi\", 'description': \"Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental designs and achieved critical acclaim. In 2004, creative director Gordon Thompson III received the Accessory Designer of the Year from the Accessories Council. [ 5 ] Nike announced on May 31, 2012, that it was divesting Cole Haan and Umbro to focus on the Nike brand and other complementary brands. [ 6 ] [ 7 ]\", 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Cole_Haan', 'source_kind': 'source_packet', 'sort_key': 198811}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental designs and achieved critical acclaim. In 2004, creative director Gordon Thompson III received the Accessory Designer of the Year from the Accessories Council. [ 5 ] Nike announced on May 31, 2012, that it was divesting Cole Haan and Umbro to focus on the Nike brand and other complementary brands. [ 6 ] [ 7 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522311+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_1988_title_nike_inc_purchased_cole_haan_in_1988_during_nike_s_ownership_tenure_cole_haan_produced_a_number_of_experimental_desi_description_nike_inc_p"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2011,
+        "title": "The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was an",
+        "description": "The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was announced that the headquarters would relocate to Greenland, New Hampshire. [ 11 ] The company made plans for an initial public offering in 2021, but withdrew those plans after economic upheaval caused by the COVID-19 pandemic. [ 12 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+        "source_kind": "source_packet",
+        "sort_key": 201113
+      },
+      "normalized_value": "{'year': 2011, 'title': 'The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was an', 'description': 'The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was announced that the headquarters would relocate to Greenland, New Hampshire. [ 11 ] The company made plans for an initial public offering in 2021, but withdrew those plans after economic upheaval caused by the COVID-19 pandemic. [ 12 ]', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Cole_Haan', 'source_kind': 'source_packet', 'sort_key': 201113}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was announced that the headquarters would relocate to Greenland, New Hampshire. [ 11 ] The company made plans for an initial public offering in 2021, but withdrew those plans after economic upheaval caused by the COVID-19 pandemic. [ 12 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522335+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_2011_title_the_cole_haan_maine_headquarters_relocated_from_yarmouth_to_scarborough_in_summer_2011_10_in_october_2013_it_was_an_description_the_cole_ha"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2012,
+        "title": "Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Sin",
+        "description": "Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Since then the brand has its headquarters in Greenland, New Hampshire , and its design center in New York City. Jack A. Boys is its current CEO. [ 9 ]",
+        "event_type": "historical_note",
+        "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+        "source_kind": "source_packet",
+        "sort_key": 201212
+      },
+      "normalized_value": "{'year': 2012, 'title': 'Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Sin', 'description': 'Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Since then the brand has its headquarters in Greenland, New Hampshire , and its design center in New York City. Jack A. Boys is its current CEO. [ 9 ]', 'event_type': 'historical_note', 'source_url': 'https://en.wikipedia.org/wiki/Cole_Haan', 'source_kind': 'source_packet', 'sort_key': 201212}",
+      "claim_type": "timeline_event",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_type": "wikipedia",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Since then the brand has its headquarters in Greenland, New Hampshire , and its design center in New York City. Jack A. Boys is its current CEO. [ 9 ]",
+      "evidence_locator": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "extracted_at_utc": "2026-04-19T02:55:20.522350+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_2012_title_cole_haan_was_bought_by_private_equity_firm_apax_partners_worldwide_llp_for_570_million_on_november_16_2012_8_sin_description_cole_haan_was"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "origin_summary",
+      "value": "The American footwear and accessory company Cole Haan is renowned for producing high-end purses, shoes, and other leather goods. It is especially well-known for combining traditional designs with advanced technology to improve footwear comfort and functionality. In recent years, the business has also prioritized using eco-friendly materials and sustainable production methods. The company has made a name for itself in the highly competitive footwear market, blending style, luxury, and innovation. Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold Cole Haan to Apex Partners in 2012, providing the brand with more freedom to reestablish its identity. What is Cole Haan? The American lifestyle brand Cole Haan is renowned for producing outerwear, ac",
+      "normalized_value": "The American footwear and accessory company Cole Haan is renowned for producing high-end purses, shoes, and other leather goods. It is especially well-known for combining traditional designs with advanced technology to improve footwear comfort and functionality. In recent years, the business has also prioritized using eco-friendly materials and sustainable production methods. The company has made a name for itself in the highly competitive footwear market, blending style, luxury, and innovation. Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold Cole Haan to Apex Partners in 2012, providing the brand with more freedom to reestablish its identity. What is Cole Haan? The American lifestyle brand Cole Haan is renowned for producing outerwear, ac",
+      "claim_type": "narrative",
+      "source_url": "https://1000logos.net/cole-haan-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The American footwear and accessory company Cole Haan is renowned for producing high-end purses, shoes, and other leather goods. It is especially well-known for combining traditional designs with advanced technology to improve footwear comfort and functionality. In recent years, the business has also prioritized using eco-friendly materials and sustainable production methods. The company has made a name for itself in the highly competitive footwear market, blending style, luxury, and innovation. Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold Cole Haan to Apex Partners in 2012, providing the brand with more freedom to reestablish its identity. What is Cole Haan? The American lifestyle brand Cole Haan is renowned for producing outerwear, ac",
+      "evidence_locator": "https://1000logos.net/cole-haan-logo/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522423+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_origin_summary_the_american_footwear_and_accessory_company_cole_haan_is_renowned_for_producing_high_end_purses_shoes_and_other_leather_goods_it_is_especially_well_known_f"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1928,
+        "title": "Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the bus",
+        "description": "Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold C",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/cole-haan-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 192806
+      },
+      "normalized_value": "{'year': 1928, 'title': 'Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the bus', 'description': 'Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold C', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/cole-haan-logo/', 'source_kind': 'source_packet', 'sort_key': 192806}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/cole-haan-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Trafton Cole and Eddie Haan established the company in Chicago in 1928. Originally known as “Cole, Rood & Haan,” the business focused on only men’s leather shoes. As it focused on the premium market and started working with well-known designers in the 70s and 80s, the business expanded. A major turning point for the brand occurred when Nike purchased Cole Haan in 1988. Its product line has grown over the years to include women’s shoes, athletic footwear, and a variety of accessories. Nike sold C",
+      "evidence_locator": "https://1000logos.net/cole-haan-logo/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522455+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_1928_title_trafton_cole_and_eddie_haan_established_the_company_in_chicago_in_1928_originally_known_as_cole_rood_haan_the_bus_description_trafton_cole_"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2014,
+        "title": "???? – 2014",
+        "description": "???? – 2014",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/cole-haan-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 201402
+      },
+      "normalized_value": "{'year': 2014, 'title': '???? – 2014', 'description': '???? – 2014', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/cole-haan-logo/', 'source_kind': 'source_packet', 'sort_key': 201402}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/cole-haan-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "???? – 2014",
+      "evidence_locator": "https://1000logos.net/cole-haan-logo/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522476+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_2014_title_2014_description_2014_event_type_logo_change_source_url_https_1000logos_net_cole_haan_logo_source_kind_source_packet_sort_key_201402_https_"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2014,
+        "title": "2014 – Today",
+        "description": "2014 – Today",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/cole-haan-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 201403
+      },
+      "normalized_value": "{'year': 2014, 'title': '2014 – Today', 'description': '2014 – Today', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/cole-haan-logo/', 'source_kind': 'source_packet', 'sort_key': 201403}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/cole-haan-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "2014 – Today",
+      "evidence_locator": "https://1000logos.net/cole-haan-logo/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522483+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_2014_title_2014_today_description_2014_today_event_type_logo_change_source_url_https_1000logos_net_cole_haan_logo_source_kind_source_packet_sort_key_2"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2014,
+        "title": "The earlier logo uses a beautiful font with hairline serifs. It can be closely replicated using fonts such as Bauer Bodo",
+        "description": "The earlier logo uses a beautiful font with hairline serifs. It can be closely replicated using fonts such as Bauer Bodoni SC D Regular font and Walbaum Antiqua Pro DemiBold font. The logo introduced in 2014 features a sans-serif font with bold strokes that resembles Expressway SemiBold font and Liebling Medium by Yanek Iontef, but with wider spacing between the characters.",
+        "event_type": "logo_change",
+        "source_url": "https://1000logos.net/cole-haan-logo/",
+        "source_kind": "source_packet",
+        "sort_key": 201410
+      },
+      "normalized_value": "{'year': 2014, 'title': 'The earlier logo uses a beautiful font with hairline serifs. It can be closely replicated using fonts such as Bauer Bodo', 'description': 'The earlier logo uses a beautiful font with hairline serifs. It can be closely replicated using fonts such as Bauer Bodoni SC D Regular font and Walbaum Antiqua Pro DemiBold font. The logo introduced in 2014 features a sans-serif font with bold strokes that resembles Expressway SemiBold font and Liebling Medium by Yanek Iontef, but with wider spacing between the characters.', 'event_type': 'logo_change', 'source_url': 'https://1000logos.net/cole-haan-logo/', 'source_kind': 'source_packet', 'sort_key': 201410}",
+      "claim_type": "timeline_event",
+      "source_url": "https://1000logos.net/cole-haan-logo/",
+      "source_type": "logo_history",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "The earlier logo uses a beautiful font with hairline serifs. It can be closely replicated using fonts such as Bauer Bodoni SC D Regular font and Walbaum Antiqua Pro DemiBold font. The logo introduced in 2014 features a sans-serif font with bold strokes that resembles Expressway SemiBold font and Liebling Medium by Yanek Iontef, but with wider spacing between the characters.",
+      "evidence_locator": "https://1000logos.net/cole-haan-logo/",
+      "extracted_at_utc": "2026-04-19T02:55:20.522491+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_2014_title_the_earlier_logo_uses_a_beautiful_font_with_hairline_serifs_it_can_be_closely_replicated_using_fonts_such_as_bauer_bodo_description_the_ear"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 2026,
+        "title": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 ",
+        "description": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.",
+        "event_type": "historical_note",
+        "source_url": "https://www.colehaan.com",
+        "source_kind": "official_crawl",
+        "sort_key": 202608
+      },
+      "normalized_value": "{'year': 2026, 'title': 'Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 ', 'description': 'Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.', 'event_type': 'historical_note', 'source_url': 'https://www.colehaan.com', 'source_kind': 'official_crawl', 'sort_key': 202608}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.colehaan.com",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affiliate discounts. Offer is not valid in Cole Haan stores.",
+      "evidence_locator": "https://www.colehaan.com",
+      "extracted_at_utc": "2026-04-19T02:55:20.522569+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_2026_title_colehaan_com_will_offer_25_off_your_purchase_with_code_springon_at_checkout_from_4_17_2026_at_6am_et_through_4_21_2026_description_colehaan"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "origin_summary",
+      "value": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic. For nearly 100 years, we’ve disrupted the industry; creating innovations in footwear that responded to changing American lives and reshaped the category. Yes, we honor the established, but it’s our irresistible urge to challenge convention that defines us. We believe traditions begin with the audacity to create and celebrate something new. Always inspired by the possibilities of the future, we take the best of timeless American style and reinvent it to make it something better.",
+      "normalized_value": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic. For nearly 100 years, we’ve disrupted the industry; creating innovations in footwear that responded to changing American lives and reshaped the category. Yes, we honor the established, but it’s our irresistible urge to challenge convention that defines us. We believe traditions begin with the audacity to create and celebrate something new. Always inspired by the possibilities of the future, we take the best of timeless American style and reinvent it to make it something better.",
+      "claim_type": "narrative",
+      "source_url": "https://www.colehaan.com/pages/about-us",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic. For nearly 100 years, we’ve disrupted the industry; creating innovations in footwear that responded to changing American lives and reshaped the category. Yes, we honor the established, but it’s our irresistible urge to challenge convention that defines us. We believe traditions begin with the audacity to create and celebrate something new. Always inspired by the possibilities of the future, we take the best of timeless American style and reinvent it to make it something better.",
+      "evidence_locator": "https://www.colehaan.com/pages/about-us",
+      "extracted_at_utc": "2026-04-19T02:55:20.522686+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_origin_summary_as_one_of_america_s_time_honored_footwear_and_accessories_brands_we_have_remained_rooted_in_craftsmanship_design_and_comfort_since_1928_but_that_s_not_what"
+    },
+    {
+      "brand_id": "cole_haan",
+      "field_name": "timeline_event",
+      "value": {
+        "year": 1928,
+        "title": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and c",
+        "description": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic.",
+        "event_type": "historical_note",
+        "source_url": "https://www.colehaan.com/pages/about-us",
+        "source_kind": "official_crawl",
+        "sort_key": 192800
+      },
+      "normalized_value": "{'year': 1928, 'title': 'As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and c', 'description': 'As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic.', 'event_type': 'historical_note', 'source_url': 'https://www.colehaan.com/pages/about-us', 'source_kind': 'official_crawl', 'sort_key': 192800}",
+      "claim_type": "timeline_event",
+      "source_url": "https://www.colehaan.com/pages/about-us",
+      "source_type": "official",
+      "source_tier": "review",
+      "confidence": 0.45,
+      "evidence_text": "As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic.",
+      "evidence_locator": "https://www.colehaan.com/pages/about-us",
+      "extracted_at_utc": "2026-04-19T02:55:20.522705+00:00",
+      "status": "pending",
+      "claim_id": "cole_haan_timeline_event_year_1928_title_as_one_of_america_s_time_honored_footwear_and_accessories_brands_we_have_remained_rooted_in_craftsmanship_design_and_c_description_as_one_o"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "cole_haan__official_website__308670298710681664",
+      "brand_id": "cole_haan",
+      "field_name": "official_website",
+      "verified_value": "https://www.colehaan.com/",
+      "conflicting_value": "https://www.colehaan.com/pages/brand-protection",
+      "verified_source_url": "https://www.colehaan.com/",
+      "conflicting_source_url": "https://www.colehaan.com/pages/brand-protection",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Brand Protection – Cole Haan"
+    },
+    {
+      "conflict_id": "cole_haan__founding_year__4410186125315815663",
+      "brand_id": "cole_haan",
+      "field_name": "founding_year",
+      "verified_value": 2026,
+      "conflicting_value": 1928,
+      "verified_source_url": "https://www.colehaan.com/",
+      "conflicting_source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Cole Haan - Wikipedia Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ] The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Roo"
+    },
+    {
+      "conflict_id": "cole_haan__founding_year__4410186125315815663",
+      "brand_id": "cole_haan",
+      "field_name": "founding_year",
+      "verified_value": 2026,
+      "conflicting_value": 1928,
+      "verified_source_url": "https://www.colehaan.com/",
+      "conflicting_source_url": "https://1000logos.net/cole-haan-logo/",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Cole Haan Logo and symbol, meaning, history, PNG, brand The American footwear and accessory company Cole Haan is renowned for producing high-end purses, shoes, and other leather goods. It is especially well-known for combining traditional designs with advanced technology to improve footwear comfort and functionality. In recent years, the business has also prioritized using eco-friendly materials and sustainable production methods. The company has made a name for itself in the highly competitive "
+    },
+    {
+      "conflict_id": "cole_haan__official_website__308670298710681664",
+      "brand_id": "cole_haan",
+      "field_name": "official_website",
+      "verified_value": "https://www.colehaan.com/",
+      "conflicting_value": "https://www.colehaan.com/pages/brand-protection",
+      "verified_source_url": "https://www.colehaan.com/",
+      "conflicting_source_url": "https://www.colehaan.com/pages/brand-protection",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "Brand Protection – Cole Haan"
+    },
+    {
+      "conflict_id": "cole_haan__official_website__7020918526307580572",
+      "brand_id": "cole_haan",
+      "field_name": "official_website",
+      "verified_value": "https://www.colehaan.com/",
+      "conflicting_value": "https://www.colehaan.com/pages/about-us",
+      "verified_source_url": "https://www.colehaan.com/",
+      "conflicting_source_url": "https://www.colehaan.com/pages/about-us",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "About Us | Cole Haan"
+    },
+    {
+      "conflict_id": "cole_haan__founding_year__4410186125315815663",
+      "brand_id": "cole_haan",
+      "field_name": "founding_year",
+      "verified_value": 2026,
+      "conflicting_value": 1928,
+      "verified_source_url": "https://www.colehaan.com/",
+      "conflicting_source_url": "https://www.colehaan.com/pages/about-us",
+      "reason": "conflicts_with_verified",
+      "evidence_text": "About Us | Cole Haan As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic. For nearly 100 years, we’ve disrupted the industry; creating innovations in footwear that responded to changing American lives and reshaped the category. Yes, we honor the established, but it’s our irresistible urge to challenge convention that defines us. We believe traditions begin with the audacity "
+    }
+  ],
+  "crawl_summary": {
+    "root_url": "https://www.colehaan.com/",
+    "retained_count": 3,
+    "dropped_count": 0,
+    "backend": "crawl4ai_or_requests",
+    "backend_notes": [
+      "crawl4ai_import_failed:ModuleNotFoundError",
+      "crawl4ai_subprocess_failed:unknown_error",
+      "crawl4ai_subprocess_returncode:1",
+      "requests_fallback_success"
+    ]
+  }
+}

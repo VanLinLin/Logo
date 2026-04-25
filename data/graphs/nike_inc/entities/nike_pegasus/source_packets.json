@@ -1,0 +1,68 @@
+[
+  {
+    "url": "https://www.nike.com/w/nike-pegasus",
+    "title": "Products. Nike.com",
+    "source_type": "official",
+    "fetch_status": "ok",
+    "description": "Find Products at Nike.com. Free delivery and returns.",
+    "headings": [
+      "All Products (13351)",
+      "Africa",
+      "Americas",
+      "Asia Pacific",
+      "Europe",
+      "Middle East"
+    ],
+    "paragraphs": [
+      "Find a Store",
+      "Help",
+      "Help",
+      "Order Status",
+      "Shipping & Delivery",
+      "Returns",
+      "Order Cancellation",
+      "Size Charts",
+      "Contact Us",
+      "Membership",
+      "Promotions & Discounts",
+      "Product Advice",
+      "Send Us Feedback",
+      "Join Us",
+      "Sign In",
+      "New & Featured",
+      "New Arrivals",
+      "Best Sellers"
+    ],
+    "text": "Products. Nike.com Find Products at Nike.com. Free delivery and returns. All Products (13351) Africa Americas Asia Pacific Europe Middle East Find a Store Help Help Order Status Shipping & Delivery Returns Order Cancellation Size Charts Contact Us Membership Promotions & Discounts Product Advice Send Us Feedback Join Us Sign In New & Featured New Arrivals Best Sellers"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_timeline",
+    "title": "Nike timeline - Wikipedia",
+    "source_type": "wikipedia",
+    "fetch_status": "ok",
+    "description": "",
+    "headings": [
+      "Contents",
+      "Nike timeline",
+      "The 1960s",
+      "The 1970s",
+      "The 1980s",
+      "The 1990s",
+      "The 2000s",
+      "The 2010s"
+    ],
+    "paragraphs": [
+      "",
+      "The following is a timeline of notable events in the history of Nike, Inc ."
+    ],
+    "text": "Nike timeline - Wikipedia Contents Nike timeline The 1960s The 1970s The 1980s The 1990s The 2000s The 2010s The following is a timeline of notable events in the history of Nike, Inc ."
+  },
+  {
+    "url": "https://www.nflshop.com/nike-footwear/br-2984+d-2337446640+z-9679-614745150",
+    "title": "Official NFL Nike Pegasus 40 Shoes, NFL Nike Shoes, Sneakers - NFLShop",
+    "source_type": "reference",
+    "fetch_status": "failed",
+    "error": "403 Client Error: Forbidden for url: https://www.nflshop.com/nike-footwear/br-2984+d-2337446640+z-9679-614745150",
+    "text": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://www.nike.com/w/nike-golf",
+    "title": "Nike Nike Golf",
+    "snippet": "Generated Nike official collection URL candidate.",
+    "role": "official_series",
+    "query": "generated:official_series_alias",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.nike.com",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+  },
+  {
+    "url": "https://www.nike.com/w?q=Nike+Golf",
+    "title": "Nike search for Nike Golf",
+    "snippet": "Generated Nike official search URL.",
+    "role": "official_series",
+    "query": "generated:official_series_alias",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.nike.com",
+    "score": 16.9,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_Golf",
+    "title": "Nike Golf - Wikipedia",
+    "snippet": "Generated exact Wikipedia URL candidate.",
+    "role": "wikipedia",
+    "query": "generated:wikipedia_exact_alias",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "title": "Nike, Inc.",
+    "snippet": "brand, as well as Nike Golf , Nike Pro, Nike +, Nike Blazers, Air Force 1, Nike Dunk, Air Max, Foamposite, Nike Skateboarding and Nike CR7. The company also",
+    "role": "wikipedia",
+    "query": "wikipedia:Nike Golf Nike",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/List_of_Nike_missile_sites",
+    "title": "List of Nike missile sites",
+    "snippet": "(primary coordinates) GPX (secondary coordinates) The following is a list of Nike missile sites operated by the United States Army. This article lists sites",
+    "role": "wikipedia",
+    "query": "wikipedia:Nike Golf Nike",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  }
+]

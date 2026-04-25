@@ -1,0 +1,33 @@
+[
+  {
+    "conflict_id": "jordan_brand__timeline_event__3792067684796867825",
+    "brand_id": "jordan_brand",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "jordan_brand_1984_today_1984_logo_change",
+      "year": 1984,
+      "event_type": "logo_change",
+      "title": "Logo update: 1984 – Today",
+      "description": "The first emblem depicted a basketball with wings in the background and the lettering “Air Jordan” above. The most notable thing about the logo was the way the basketball seemed to be flying forward, right toward the viewer. Other than that, the design seemed rather generic. The wings have been used as the symbol of speed in thousands of logos. It’s also not very clear how the banner with the brand name improved the design, which had already been rather cluttered. It appears that in this logo, Peter Moore, the author of the shoe and the emblem, didn’t reveal his potential to the fullest. Luckily, he had a chance to show it in the next version, which is now one of the most universally recognized sports logos in history.",
+      "related_logo_variant_id": "jordan_brand_1984_today_1984",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "jordan_brand_1988_today_1988_logo_change",
+      "year": 1988,
+      "event_type": "logo_change",
+      "title": "Logo update: 1988 – Today",
+      "description": "The emblem is so well-known that it even has a nickname, the “Jumpman.” It captures the arresting leap Jordan performed while posing for Life magazine in 1984. The style of his position is somewhat similar to the grand jeté ballet technique. In the original photo, which was published in Life, the basketball player was dressed in his Olympic jumpsuit and New Balance shoes. Similar to the wing logo, the Jumpman was also developed by Peter Moore. Inspired by the photo in Life, Moore organized another photo shoot, this time in Chicago, where Jordan repeated his jump, wearing his Bulls uniform and Nike Air Jordan shoes.",
+      "related_logo_variant_id": "jordan_brand_1988_today_1988",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The emblem is so well-known that it even has a nickname, the “Jumpman.” It captures the arresting leap Jordan performed while posing for Life magazine in 1984. The style of his position is somewhat similar to the grand jeté ballet technique. In the original photo, which was published in Life, the basketball player was dressed in his Olympic jumpsuit and New Balance shoes. Similar to the wing logo, the Jumpman was also developed by Peter Moore. Inspired by the photo in Life, Moore organized another photo shoot, this time in Chicago, where Jordan repeated his jump, wearing his Bulls uniform and Nike Air Jordan shoes."
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "role": "official_about",
+  "url": "https://about.nike.com/en/",
+  "source_type": "reference",
+  "trust_policy": "review",
+  "score": 4.9,
+  "title": "About Nike - The official website for NIKE, Inc., Converse and Jordan Brands. Read Nike's Mission Statement, find information about NIKE, Inc. innovation, sustainability, community impact and more —",
+  "meta_description": "Based in Beaverton, Oregon, NIKE, Inc. includes the Nike, Converse, and Jordan brands. Nike is the leading sports brand in the world because we keep athletes at the center of everything we do. We empower people through innovative products, services and experiences, engineered for the future of sport.",
+  "headings": [
+    "WE SERVE KIDS, PROS, DREAMERS, WOMEN, TEAMS, COACHES, MEN, BEGINNERS, GIRLS, REBELS, ATHLETES.* *If you have a body, you are an athlete",
+    "Less Is Max In the Newest Version of Nike Air",
+    "From the Newsroom",
+    "ACG Debuts the Zegama Hike, a Performance Hiking Boot Built for All-Day Comfort and Protection",
+    "Ready for the Wild: How ACG Designs for All Conditions",
+    "Nike’s Mad 90 Pack Recasts Four Iconic Football Boots as Exclusive Air Max 90 Styles",
+    "Discover the Unprecedented History of Nike Football Boots in a New Book From Nike and Phaidon Press",
+    "Nike and Sabrina Ionescu Introduce the Sabrina 4 Signature Collection"
+  ],
+  "summary": "The science of regulating your temperature is serious business in the Nike Sport Research Lab. When Nike researchers create the sports innovations of the future, they tap into this one-of-one space. What would the back of your athlete trading card say? That’s what the Nike Sport Research Lab's Baseline testing is for: A way for all athletes to understand their physical tools.",
+  "paragraphs": [
+    "The science of regulating your temperature is serious business in the Nike Sport Research Lab.",
+    "When Nike researchers create the sports innovations of the future, they tap into this one-of-one space.",
+    "What would the back of your athlete trading card say? That’s what the Nike Sport Research Lab's Baseline testing is for: A way for all athletes to understand their physical tools.",
+    "Get a behind-the-scenes look at Nike’s World Headquarters and the places where we innovate, design and dream, all to serve athletes.",
+    "Through a unique application of Zoom Air, the Jordan Air Rev is a promising experiment in designing for rotationally-powered sports.",
+    "The shoe’s journey from afterthought to global icon defies convention, which begins to explain why the Converse Chuck Taylor All Star has served as a talisman of self-expression for multiple generations, subcultures and genres: It has never tried to fit in."
+  ],
+  "timeline_candidates": [
+    {
+      "year": 2026,
+      "title": "NIKE, Inc. Reports Fiscal 2026 Third Quarter Results",
+      "description": "NIKE, Inc. Reports Fiscal 2026 Third Quarter Results",
+      "event_type": "historical_note",
+      "source_url": "https://about.nike.com/en/",
+      "source_kind": "source_packet",
+      "sort_key": 202608
+    }
+  ],
+  "fetched_at_utc": "2026-04-19T02:22:10.761780+00:00"
+}

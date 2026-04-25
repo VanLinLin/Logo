@@ -1,0 +1,58 @@
+{
+  "brand_id": "rtfkt",
+  "display_name": "RTFKT",
+  "canonical_name": "RTFKT",
+  "aliases": [
+    "RTFKT"
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "RTFKT official",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    },
+    {
+      "role": "official_history",
+      "query": "RTFKT official history",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    },
+    {
+      "role": "official_about",
+      "query": "RTFKT about brand official",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "RTFKT founding purpose brand history",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    },
+    {
+      "role": "brand_overview",
+      "query": "RTFKT brand history",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    },
+    {
+      "role": "wikipedia",
+      "query": "RTFKT wikipedia",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    },
+    {
+      "role": "logo_history",
+      "query": "RTFKT logo history",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. RTFKT acquisition history",
+      "priority": 0,
+      "alias_used": "RTFKT"
+    }
+  ]
+}

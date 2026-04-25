@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/nike-cr7",
+    "title": "Nike Nike CR7",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "title": "Nike, Inc. - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "Nike CR7 Nike Wikipedia"
+  },
+  {
+    "role": "series_overview",
+    "url": "https://soccerwearhouse.com/collections/cristiano-ronaldo-soccer-cleats",
+    "title": "Cristiano Ronaldo CR7 Soccer Cleats & Shoes",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 4.9,
+    "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes",
+    "query": "Nike CR7 Nike official"
+  }
+]

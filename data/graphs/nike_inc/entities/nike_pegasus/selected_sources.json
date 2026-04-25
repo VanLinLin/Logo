@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_series",
+    "url": "https://www.nike.com/w/nike-pegasus",
+    "title": "Nike Nike Pegasus",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 18.1,
+    "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection",
+    "query": "generated:official_series_alias"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike_timeline",
+    "title": "Nike timeline - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "Nike Pegasus Nike Wikipedia"
+  },
+  {
+    "role": "series_overview",
+    "url": "https://www.nflshop.com/nike-footwear/br-2984+d-2337446640+z-9679-614745150",
+    "title": "Official NFL Nike Pegasus 40 Shoes, NFL Nike Shoes, Sneakers - NFLShop",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 7.3,
+    "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes, hit:sneaker, hit:brand",
+    "query": "Nike Pegasus Nike official"
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "relationship_id": "nike_inc__owns_brand__cole_haan",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "cole_haan",
+    "relationship_type": "owns_brand",
+    "confidence": 0.8,
+    "status": "discovered",
+    "source_refs": [
+      "Q4356504"
+    ]
+  },
+  {
+    "relationship_id": "nike_inc__owns_brand__converse",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "converse",
+    "relationship_type": "owns_brand",
+    "confidence": 0.95,
+    "status": "seeded",
+    "source_refs": [
+      "Q319515"
+    ]
+  },
+  {
+    "relationship_id": "nike_inc__owns_brand__hurley_international",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "hurley_international",
+    "relationship_type": "owns_brand",
+    "confidence": 0.8,
+    "status": "discovered",
+    "source_refs": [
+      "Q3266971"
+    ]
+  },
+  {
+    "relationship_id": "nike_inc__owns_brand__jordan_brand",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "jordan_brand",
+    "relationship_type": "owns_brand",
+    "confidence": 0.95,
+    "status": "seeded",
+    "source_refs": [
+      "Q101144401"
+    ]
+  },
+  {
+    "relationship_id": "nike_inc__owns_brand__nike",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "nike",
+    "relationship_type": "owns_brand",
+    "confidence": 0.95,
+    "status": "seeded",
+    "source_refs": []
+  },
+  {
+    "relationship_id": "nike_inc__owns_brand__nike_vision",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "nike_vision",
+    "relationship_type": "owns_brand",
+    "confidence": 0.8,
+    "status": "discovered",
+    "source_refs": [
+      "Q16873429"
+    ]
+  },
+  {
+    "relationship_id": "nike_inc__owns_brand__rtfkt",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "rtfkt",
+    "relationship_type": "owns_brand",
+    "confidence": 0.8,
+    "status": "discovered",
+    "source_refs": [
+      "Q111442059"
+    ]
+  },
+  {
+    "relationship_id": "nike_inc__owns_brand__umbro",
+    "source_entity_id": "nike_inc",
+    "target_entity_id": "umbro",
+    "relationship_type": "owns_brand",
+    "confidence": 0.8,
+    "status": "discovered",
+    "source_refs": [
+      "Q652047"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "entity_id": "air_max",
+  "display_name": "Air Max",
+  "verified": false,
+  "confidence": 0.76,
+  "support_level": "wikipedia_candidate",
+  "evidence_refs": [
+    "https://en.wikipedia.org/wiki/Nike_Air_Max"
+  ],
+  "selected_source_count": 3,
+  "packet_count": 3,
+  "claims": [
+    {
+      "claim_id": "air_max__verified_parent__https___en_wikipedia_org_wiki_nike_air_max",
+      "entity_id": "air_max",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Max as child of nike."
+    }
+  ],
+  "generated_at_utc": "2026-04-19T03:02:40.561132+00:00"
+}

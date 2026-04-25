@@ -1,0 +1,322 @@
+{
+  "entity_id": "air_jordan",
+  "display_name": "Air Jordan",
+  "canonical_name": "Air Jordan",
+  "entity_type": "product_franchise",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 1984,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "Air Jordan - Wikipedia Air Jordan - Wikipedia Contents Air Jordan History Logo Models Other shoes from the Air Jordan line Controversies Social and cultural impact Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. Nike released the Air Jordan sneaker line in April 1985 with the goal of making $3 million in the first three years.",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/air-jordan",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      }
+    ],
+    "history_context_summary": "Air Jordan - Wikipedia Air Jordan - Wikipedia Contents Air Jordan History Logo Models Other shoes from the Air Jordan line Controversies Social and cultural impact Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. Nike released the Air Jordan sneaker line in April 1985 with the goal of making $3 million in the first three years.",
+    "graph_context": [
+      {
+        "claim_id": "air_jordan__graph_membership__seed",
+        "value": {
+          "parent_id": "jordan_brand",
+          "relationship_type": "has_product_line",
+          "entity_type": "product_franchise"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "air_jordan__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+        "value": {
+          "parent_id": "jordan_brand",
+          "relationship_type": "has_product_line",
+          "entity_type": "product_franchise"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc."
+      },
+      {
+        "claim_id": "air_jordan__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "jordan_brand",
+          "relationship_type": "has_product_line",
+          "entity_type": "product_franchise"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air__2023_american_film",
+        "value": {
+          "parent_id": "jordan_brand",
+          "relationship_type": "has_product_line",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Air_(2023_American_film)"
+      },
+      {
+        "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air_jordan",
+        "value": {
+          "parent_id": "jordan_brand",
+          "relationship_type": "has_product_line",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Air_Jordan"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "air_jordan__source_year__1984__the_first_air_jordan_shoe_was_produced_for_basketball_player",
+      "entity_id": "air_jordan",
+      "year": 1984,
+      "event_type": "source_mentioned_year",
+      "title": "Air Jordan source mention: 1984",
+      "description": "The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Air_Jordan"
+      ]
+    },
+    {
+      "event_id": "air_jordan__start__1984",
+      "entity_id": "air_jordan",
+      "year": 1984,
+      "event_type": "entity_start",
+      "title": "Air Jordan starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ]
+    },
+    {
+      "event_id": "jordan_brand__has_product_line__air_jordan__relationship_start__1984",
+      "entity_id": "air_jordan",
+      "year": 1984,
+      "event_type": "relationship_start",
+      "title": "has_product_line starts",
+      "description": "Relationship has_product_line between jordan_brand and air_jordan starts in 1984.",
+      "related_entity_id": "jordan_brand",
+      "source_refs": []
+    },
+    {
+      "event_id": "air_jordan__source_year__1985__the_first_air_jordan_shoe_was_produced_for_basketball_player",
+      "entity_id": "air_jordan",
+      "year": 1985,
+      "event_type": "source_mentioned_year",
+      "title": "Air Jordan source mention: 1985",
+      "description": "The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Air_Jordan"
+      ]
+    },
+    {
+      "event_id": "air_jordan__source_year__1985__nike_released_the_air_jordan_sneaker_line_in_april_1985_with",
+      "entity_id": "air_jordan",
+      "year": 1985,
+      "event_type": "source_mentioned_year",
+      "title": "Air Jordan source mention: 1985",
+      "description": "Nike released the Air Jordan sneaker line in April 1985 with the goal of making $3 million in the first three years.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Air_Jordan"
+      ]
+    },
+    {
+      "event_id": "air_jordan__source_year__1989___this_rule__known_as_the__51_percent__rule__was_repealed_in",
+      "entity_id": "air_jordan",
+      "year": 1989,
+      "event_type": "source_mentioned_year",
+      "title": "Air Jordan source mention: 1989",
+      "description": "(This rule, known as the \"51 percent\" rule, was repealed in the late 2000s.) [ 21 ] [ 22 ] Michael Jordan wore the Air Jordan IV when he made \" The Shot \", a series winner in Game 5 of the 1989 NBA First Round between the Chicago Bulls and the Cleveland Cavaliers .",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Air_Jordan"
+      ]
+    },
+    {
+      "event_id": "air_jordan__source_year__2013__to_pay_tribute_to_his_character__jordan_released_the_air_jor",
+      "entity_id": "air_jordan",
+      "year": 2013,
+      "event_type": "source_mentioned_year",
+      "title": "Air Jordan source mention: 2013",
+      "description": "To pay tribute to his character, Jordan released the Air Jordan 5 Bel Air in 2013 and 2020.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Air_Jordan"
+      ]
+    },
+    {
+      "event_id": "air_jordan__source_year__2020__to_pay_tribute_to_his_character__jordan_released_the_air_jor",
+      "entity_id": "air_jordan",
+      "year": 2020,
+      "event_type": "source_mentioned_year",
+      "title": "Air Jordan source mention: 2020",
+      "description": "To pay tribute to his character, Jordan released the Air Jordan 5 Bel Air in 2013 and 2020.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Air_Jordan"
+      ]
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "jordan_brand",
+        "display_name": "Jordan Brand",
+        "entity_type": "owned_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "jordan_brand__has_product_line__air_jordan",
+        "source_entity_id": "jordan_brand",
+        "target_entity_id": "air_jordan",
+        "relationship_type": "has_product_line",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1984,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "jordan_brand"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "air_jordan__graph_membership__seed",
+      "entity_id": "air_jordan",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Air Jordan"
+    },
+    {
+      "claim_id": "air_jordan__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "air_jordan",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...ss of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail store..."
+    },
+    {
+      "claim_id": "air_jordan__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "air_jordan",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": ".... [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air__2023_american_film",
+      "entity_id": "air_jordan",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Air_(2023_American_film)",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Jordan as child of jordan_brand."
+    },
+    {
+      "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air_jordan",
+      "entity_id": "air_jordan",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Jordan as child of jordan_brand."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/air-jordan",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Air_(2023_American_film)",
+      "role": "claim:verified_parent_relationship",
+      "status": "candidate"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_jordan/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_jordan/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_jordan/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_jordan/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "wikipedia_candidate",
+    "verified": false
+  }
+}

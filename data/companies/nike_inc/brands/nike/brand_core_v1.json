@@ -1,0 +1,499 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-19T02:54:38.341178+00:00",
+    "mode": "strict",
+    "query": "Nike",
+    "brand_entity": {
+      "brand_id": "nike",
+      "canonical_name": "Nike",
+      "display_name": "Nike",
+      "aliases": [
+        "Nike",
+        "Blue Ribbon Sports",
+        "Nike Inc.",
+        "Nike, Inc."
+      ],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1964,
+        "date": null,
+        "location_text": null,
+        "location_country": "United States",
+        "founders": [
+          "Phil Knight",
+          "Bill Bowerman"
+        ]
+      },
+      "headquarters": {
+        "location_text": "Beaverton",
+        "country": "United States"
+      },
+      "ownership": {
+        "parent_company": null,
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [
+          "industrial sector",
+          "clothing industry",
+          "retail"
+        ],
+        "product_categories": [
+          "Sports apparel",
+          "Street fashions",
+          "Collectibles",
+          "Virtual"
+        ],
+        "target_markets": [],
+        "main_products_or_services": [
+          "Sports apparel",
+          "Street fashions",
+          "Collectibles",
+          "Virtual"
+        ]
+      },
+      "history": {
+        "brand_summary": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh logo.",
+        "growth_story_summary": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007. Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+        "key_milestones": [
+          {
+            "year": null,
+            "event_type": "milestone",
+            "title": "Acquisitions",
+            "description": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007."
+          },
+          {
+            "year": null,
+            "event_type": "milestone",
+            "title": "Finance",
+            "description": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa ."
+          }
+        ]
+      },
+      "brand_identity": {
+        "official_colors": [
+          "black"
+        ],
+        "slogans": [],
+        "official_websites": [
+          "https://www.nike.com/"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q483915",
+        "wikipedia_title": "Nike, Inc.",
+        "mode": "strict",
+        "brand_root": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike",
+        "schema_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/support",
+        "documents_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/support/documents",
+        "discovered_images_dir": "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/support/discovered_images",
+        "search_provider": null,
+        "search_languages": [],
+        "official_domains": [],
+        "source_policy": {
+          "allowed_source_types": [
+            "official",
+            "official_subpage",
+            "official_document",
+            "wikipedia",
+            "wikidata",
+            "logo_history",
+            "reference",
+            "pdf"
+          ],
+          "blocked_source_types": [
+            "forum",
+            "social",
+            "news",
+            "video",
+            "job",
+            "marketplace",
+            "blocked"
+          ]
+        },
+        "secondary_discovery_depth": 0,
+        "selected_official_url": "https://www.nike.com/",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "selected_logo_history_url": "https://1000logos.net/nike-logo/",
+        "logo_history_extraction_backend": "heuristic",
+        "search_queries": [],
+        "candidate_results": [],
+        "selected_secondary_urls": [],
+        "selected_secondary_candidates": [],
+        "secondary_candidate_results": [],
+        "secondary_page_summaries": [],
+        "document_candidates": [],
+        "document_summaries": [],
+        "image_candidates": [],
+        "image_asset_summaries": [],
+        "image_candidate_pool": 18,
+        "image_validation_mode": "auto",
+        "image_validation_provider": "ollama/qwen3.5:27b",
+        "modality_inventory": {
+          "html_pages": 2,
+          "documents": 0,
+          "images": 0
+        },
+        "comparison_results": {},
+        "logo_history_image_urls": [
+          "https://1000logos.net/wp-content/uploads/2021/11/Nike-Logo.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-Logo-history.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-Logo-1964.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-Logo-1971-now.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-Logo-1971.png",
+          "https://1000logos.net/wp-content/uploads/2021/11/Nike-Logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-emblem.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/03/Font-Nike-Logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-icon.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-icon-2.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-icon-3.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-icon-4.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-Font.png",
+          "https://1000logos.net/wp-content/uploads/2017/03/Color-Nike-Logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-SB-logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2017/03/Nike-AIR-logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2021/11/Nike-Logo-tumb.jpg"
+        ],
+        "downloaded_asset_files": [
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/logo_variants/nike_1964_1971_1964/reference_01.png",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/logo_variants/nike_1971_1976_1971/reference_01.png",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/logo_variants/nike_1971_1976_1971/reference_02.png",
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/support/logo_history_overview_01.png"
+        ],
+        "support_files": [
+          "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/support/logo_history_overview_01.png"
+        ],
+        "logo_llm_provider": null,
+        "logo_llm_comparison": {},
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Nike,_Inc.#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](https://en.wik",
+            "markdown_length": 326192,
+            "error": null
+          },
+          {
+            "url": "https://1000logos.net/nike-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![](https://1000logos.net/nike-logo/) ![](https://1000logos.net/nike-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/nike-logo/) ![](https://1000logos.net/nike-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/nike-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/nike-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/nike-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/nike-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/nike-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000logos.net/flag-quiz/)\n\n\n[ ![](https://1000logos.net/ni",
+            "markdown_length": 36005,
+            "error": null
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+          "https://1000logos.net/nike-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "nike_1964_1971_1964",
+        "brand_id": "nike",
+        "variant_name": "1964 – 1971",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1964,
+          "end_year": 1971,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white",
+            "blue"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2017/03/Nike-Logo-1964.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/logo_variants/nike_1964_1971_1964/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": "nike_1971_1976_1971"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "nike_1971_1976_1971",
+        "brand_id": "nike",
+        "variant_name": "1971 – 1976",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1971,
+          "end_year": 1976,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": true,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2017/03/Nike-Logo-1971-now.png",
+            "https://1000logos.net/wp-content/uploads/2017/03/Nike-Logo-1971.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/logo_variants/nike_1971_1976_1971/reference_01.png",
+            "/mnt/disk8t/Logo_v3/data/companies/nike_inc/brands/nike/brand_data/nike/assets/logo_variants/nike_1971_1976_1971/reference_02.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "nike_1964_1971_1964",
+          "next_variant_id": "nike_1971_today_1971"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "nike_1971_today_1971",
+        "brand_id": "nike",
+        "variant_name": "1971 – Today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1971,
+          "end_year": 1975,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": true,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The year 1971 was one of, if not the most important year for Nike, then definitely one of."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "nike_1971_1976_1971",
+          "next_variant_id": "nike_1976_today_1976"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "nike_1976_today_1976",
+        "brand_id": "nike",
+        "variant_name": "1976 – Today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1976,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "nike_1971_today_1971",
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "nike_1964_1971_1964_logo_change",
+        "year": 1964,
+        "event_type": "logo_change",
+        "title": "Logo update: 1964 – 1971",
+        "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+        "related_logo_variant_id": "nike_1964_1971_1964",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "nike_1971_1976_1971_logo_change",
+        "year": 1971,
+        "event_type": "logo_change",
+        "title": "Logo update: 1971 – 1976",
+        "description": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models.",
+        "related_logo_variant_id": "nike_1971_1976_1971",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "nike_1971_today_1971_logo_change",
+        "year": 1971,
+        "event_type": "logo_change",
+        "title": "Logo update: 1971 – Today",
+        "description": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality.",
+        "related_logo_variant_id": "nike_1971_today_1971",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "nike_1976_today_1976_logo_change",
+        "year": 1976,
+        "event_type": "logo_change",
+        "title": "Logo update: 1976 – Today",
+        "description": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look.",
+        "related_logo_variant_id": "nike_1976_today_1976",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "nike_acquisitions_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Acquisitions",
+        "description": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "nike_finance_unknown",
+        "year": null,
+        "event_type": "milestone",
+        "title": "Finance",
+        "description": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "nike_logo_evolution_unknown",
+        "year": null,
+        "event_type": "logo_change",
+        "title": "Logo evolution",
+        "description": "",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      }
+    ],
+    "product_lines": [
+      {
+        "line_name": "Sports apparel",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "Street fashions",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "Collectibles",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "Virtual",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      }
+    ],
+    "matched": true
+  }
+]

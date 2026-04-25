@@ -1,0 +1,101 @@
+{
+  "brand_id": "converse",
+  "display_name": "Converse",
+  "canonical_name": "Converse",
+  "aliases": [
+    "Converse",
+    "Converse (brand)"
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "Converse official",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "official_history",
+      "query": "Converse official history",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "official_about",
+      "query": "Converse about brand official",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Converse founding purpose brand history",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Converse brand history",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Converse wikipedia",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "logo_history",
+      "query": "Converse logo history",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. Converse acquisition history",
+      "priority": 0,
+      "alias_used": "Converse"
+    },
+    {
+      "role": "official_home",
+      "query": "Converse (brand) official",
+      "priority": 1,
+      "alias_used": "Converse (brand)"
+    },
+    {
+      "role": "official_history",
+      "query": "Converse (brand) official history",
+      "priority": 1,
+      "alias_used": "Converse (brand)"
+    },
+    {
+      "role": "official_about",
+      "query": "Converse (brand) about brand official",
+      "priority": 1,
+      "alias_used": "Converse (brand)"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Converse (brand) founding purpose brand history",
+      "priority": 1,
+      "alias_used": "Converse (brand)"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Converse (brand) brand history",
+      "priority": 1,
+      "alias_used": "Converse (brand)"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Converse (brand) wikipedia",
+      "priority": 1,
+      "alias_used": "Converse (brand)"
+    },
+    {
+      "role": "logo_history",
+      "query": "Converse (brand) logo history",
+      "priority": 1,
+      "alias_used": "Converse (brand)"
+    }
+  ]
+}

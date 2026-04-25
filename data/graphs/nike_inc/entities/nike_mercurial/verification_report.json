@@ -1,0 +1,12 @@
+{
+  "entity_id": "nike_mercurial",
+  "display_name": "Nike Mercurial",
+  "verified": false,
+  "confidence": 0.23,
+  "support_level": "none",
+  "evidence_refs": [],
+  "selected_source_count": 3,
+  "packet_count": 3,
+  "claims": [],
+  "generated_at_utc": "2026-04-19T03:03:23.243937+00:00"
+}

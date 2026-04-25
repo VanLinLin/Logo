@@ -1,0 +1,35 @@
+[
+  {
+    "url": "https://www.nike.com",
+    "depth": 0,
+    "title": "Nike 官方商店。Nike TW",
+    "headings": [
+      "熱血登場",
+      "'HURT FEELINGS'",
+      "馬力全開",
+      "穿對的鞋訓練",
+      "精選",
+      "征服各種地形",
+      "矚目焦點",
+      "資源"
+    ],
+    "summary": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+    "paragraphs": [
+      "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。"
+    ],
+    "source_type": "official",
+    "source_tier": "official",
+    "timeline_candidates": [
+      {
+        "year": 2016,
+        "title": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+        "description": "2016 年 NBA 總決賽，3 勝 1 負的劣勢還未翻盤，場上的垃圾話燒到了場外，但只有王者是最終贏家。",
+        "event_type": "historical_note",
+        "source_url": "https://www.nike.com",
+        "source_kind": "official_crawl",
+        "sort_key": 201608
+      }
+    ],
+    "extracted_claims": []
+  }
+]

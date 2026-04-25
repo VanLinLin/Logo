@@ -1,0 +1,29 @@
+{
+  "company_name": "Nike, Inc.",
+  "company_id": "nike_inc",
+  "wikidata_id": "Q483915",
+  "wikipedia_title": "Nike,_Inc.",
+  "official_websites": [
+    "https://www.nike.com/"
+  ],
+  "priority_brands": [
+    "Nike",
+    "Jordan Brand",
+    "Converse"
+  ],
+  "priority_series": [
+    "Nike SB",
+    "Nike ACG",
+    "Air Max",
+    "Air Force 1",
+    "Nike Dunk",
+    "Nike Blazer",
+    "Nike Pegasus",
+    "Nike Mercurial",
+    "Nike Free",
+    "Nike React",
+    "Nike CR7",
+    "Air Jordan"
+  ],
+  "notes": "Logo_v3 seed for brand graph discovery: company, brands, sub-brands, product lines, model families, and logo variants."
+}

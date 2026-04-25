@@ -1,0 +1,326 @@
+{
+  "entity_id": "air_max",
+  "display_name": "Air Max",
+  "canonical_name": "Air Max",
+  "entity_type": "product_franchise",
+  "status": "seeded",
+  "confidence": 0.72,
+  "lifecycle": {
+    "start_year": 1987,
+    "end_year": null,
+    "is_current": true
+  },
+  "logo_asset": {},
+  "narrative": {
+    "origin_story_summary": "Nike Air Max - Wikipedia Nike Air Max - Wikipedia Contents Nike Air Max Overview Culture and fashion Models Use in basketball Advertising References Nike Air Max is a line of shoes produced by Nike, Inc. Air Max shoes are identified by their midsoles incorporating flexible urethane pouches filled with pressurized gas, visible from the exterior of the shoe and intended to provide cushioning to the underfoot. Air Max was conceptualized by Tinker Hatfield , who initially worked for Nike designing stores.",
+    "narrative_sources": [
+      {
+        "url": "https://www.nike.com/w/air-max",
+        "role": "official_series",
+        "source_type": "official"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+        "role": "wikipedia",
+        "source_type": "wikipedia"
+      },
+      {
+        "url": "https://www.footlocker.com/category/shoes/nike/air-max.html",
+        "role": "series_overview",
+        "source_type": "reference"
+      }
+    ],
+    "history_context_summary": "Nike Air Max - Wikipedia Nike Air Max - Wikipedia Contents Nike Air Max Overview Culture and fashion Models Use in basketball Advertising References Nike Air Max is a line of shoes produced by Nike, Inc. Air Max shoes are identified by their midsoles incorporating flexible urethane pouches filled with pressurized gas, visible from the exterior of the shoe and intended to provide cushioning to the underfoot. Air Max was conceptualized by Tinker Hatfield , who initially worked for Nike designing stores.",
+    "graph_context": [
+      {
+        "claim_id": "air_max__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "entity_type": "product_franchise"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc."
+      },
+      {
+        "claim_id": "air_max__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "entity_type": "product_franchise"
+        },
+        "status": "candidate",
+        "confidence": 0.58,
+        "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      },
+      {
+        "claim_id": "air_max__graph_membership__seed",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "entity_type": "product_franchise"
+        },
+        "status": "seeded",
+        "confidence": 0.72,
+        "source_url": null
+      },
+      {
+        "claim_id": "air_max__verified_parent__https___en_wikipedia_org_wiki_nike_air_max",
+        "value": {
+          "parent_id": "nike",
+          "relationship_type": "has_product_line",
+          "support_level": "wikipedia_candidate"
+        },
+        "status": "candidate",
+        "confidence": 0.76,
+        "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "event_id": "air_max__source_year__1986____7___released_in_1986_as_simply_the_air_max___the_air_max_1",
+      "entity_id": "air_max",
+      "year": 1986,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 1986",
+      "description": "[ 7 ] Released in 1986 as simply the Air Max , the Air Max 1 was the first shoe to employ Max Air technology.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    },
+    {
+      "event_id": "air_max__start__1987",
+      "entity_id": "air_max",
+      "year": 1987,
+      "event_type": "entity_start",
+      "title": "Air Max starts / enters graph",
+      "description": "Series-level candidate in v3 graph. Needs official-source verification before promotion.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ]
+    },
+    {
+      "event_id": "nike__has_product_line__air_max__relationship_start__1987",
+      "entity_id": "air_max",
+      "year": 1987,
+      "event_type": "relationship_start",
+      "title": "has_product_line starts",
+      "description": "Relationship has_product_line between nike and air_max starts in 1987.",
+      "related_entity_id": "nike",
+      "source_refs": []
+    },
+    {
+      "event_id": "air_max__source_year__1989____citation_needed_____9___released_in_1989_as_the_air_max_ii",
+      "entity_id": "air_max",
+      "year": 1989,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 1989",
+      "description": "[ citation needed ] [ 9 ] Released in 1989 as the Air Max II , the Air Max Light weighed less than the original, achieved by replacing the forefoot polyurethane midsole with one made of EVA foam .",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    },
+    {
+      "event_id": "air_max__source_year__1990____10_____11___the_air_max_90_was_released_in_1990_and_known",
+      "entity_id": "air_max",
+      "year": 1990,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 1990",
+      "description": "[ 10 ] [ 11 ] The Air Max 90 was released in 1990 and known as the Air Max III until 2000, when it was reissued taking its name from the year of its launch.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    },
+    {
+      "event_id": "air_max__source_year__1991____12___released_in_1991___13___as_air_classic_bw_and_also_kn",
+      "entity_id": "air_max",
+      "year": 1991,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 1991",
+      "description": "[ 12 ] Released in 1991 [ 13 ] as Air Classic BW and also known as Air Max IV , the \"BW\" in the name stood for \"Big Window\" which was due to the bigger air unit in the sole of the shoe.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    },
+    {
+      "event_id": "air_max__source_year__1991____14___released_in_1991__the_air_max_180_featured_a_larger_a",
+      "entity_id": "air_max",
+      "year": 1991,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 1991",
+      "description": "[ 14 ] Released in 1991, the Air Max 180 featured a larger air unit visible through the outsole.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    },
+    {
+      "event_id": "air_max__source_year__2000____10_____11___the_air_max_90_was_released_in_1990_and_known",
+      "entity_id": "air_max",
+      "year": 2000,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 2000",
+      "description": "[ 10 ] [ 11 ] The Air Max 90 was released in 1990 and known as the Air Max III until 2000, when it was reissued taking its name from the year of its launch.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    },
+    {
+      "event_id": "air_max__source_year__2018____8___all_air_max_designs_starting_with_max_1_were_marketed",
+      "entity_id": "air_max",
+      "year": 2018,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 2018",
+      "description": "[ 8 ] All Air Max designs starting with Max 1 were marketed for running until 2018's Air Max 270.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    },
+    {
+      "event_id": "air_max__source_year__2023__however_we_saw_a_return_of_the__air_max_86_big_bubble__in_20",
+      "entity_id": "air_max",
+      "year": 2023,
+      "event_type": "source_mentioned_year",
+      "title": "Air Max source mention: 2023",
+      "description": "However we saw a return of the \"Air Max 86 Big Bubble\" in 2023.",
+      "source_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ]
+    }
+  ],
+  "relationships": {
+    "parents": [
+      {
+        "entity_id": "nike",
+        "display_name": "Nike",
+        "entity_type": "parent_brand",
+        "status": "current"
+      }
+    ],
+    "children": [],
+    "incoming_edges": [
+      {
+        "edge_id": "nike__has_product_line__air_max",
+        "source_entity_id": "nike",
+        "target_entity_id": "air_max",
+        "relationship_type": "has_product_line",
+        "status": "seeded",
+        "confidence": 0.72,
+        "start_year": 1987,
+        "end_year": null,
+        "evidence_refs": [],
+        "notes": "Candidate edge discovered from seed context."
+      }
+    ],
+    "outgoing_edges": [],
+    "related_entity_ids": [
+      "nike"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "air_max__graph_membership__https___en_wikipedia_org_wiki_nike_2c_20inc",
+      "entity_id": "air_max",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...icially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley Inte..."
+    },
+    {
+      "claim_id": "air_max__graph_membership__https___en_wikipedia_org_wiki_nike__inc",
+      "entity_id": "air_max",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "status": "candidate",
+      "confidence": 0.58,
+      "evidence_text": "...y became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subs logo_change"
+    },
+    {
+      "claim_id": "air_max__graph_membership__seed",
+      "entity_id": "air_max",
+      "field_name": "graph_membership",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "entity_type": "product_franchise"
+      },
+      "source_url": null,
+      "status": "seeded",
+      "confidence": 0.72,
+      "evidence_text": "Priority series provided by seed input: Air Max"
+    },
+    {
+      "claim_id": "air_max__verified_parent__https___en_wikipedia_org_wiki_nike_air_max",
+      "entity_id": "air_max",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "nike",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Max as child of nike."
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.nike.com/w/air-max",
+      "role": "official_series",
+      "source_type": "official",
+      "trust_policy": "allow",
+      "selection_reason": "role:official_series, type:official, hit:official, hit:nike, hit:collection"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+      "role": "wikipedia",
+      "source_type": "wikipedia",
+      "trust_policy": "allow",
+      "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+    },
+    {
+      "url": "https://www.footlocker.com/category/shoes/nike/air-max.html",
+      "role": "series_overview",
+      "source_type": "reference",
+      "trust_policy": "review",
+      "selection_reason": "role:series_overview, type:reference, hit:nike, hit:shoes, hit:sneaker, hit:brand"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike%2C%20Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+      "role": "claim:graph_membership",
+      "status": "candidate"
+    }
+  ],
+  "retrieval_artifacts": {
+    "url_candidates": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_max/url_candidates.json",
+    "selected_sources": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_max/selected_sources.json",
+    "source_packets": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_max/source_packets.json",
+    "verification_report": "/mnt/disk8t/Logo_v3/data/graphs/nike_inc/entities/air_max/verification_report.json"
+  },
+  "quality": {
+    "has_narrative": true,
+    "has_timeline": true,
+    "has_logo": false,
+    "support_level": "wikipedia_candidate",
+    "verified": false
+  }
+}

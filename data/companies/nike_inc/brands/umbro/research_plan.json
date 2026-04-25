@@ -1,0 +1,58 @@
+{
+  "brand_id": "umbro",
+  "display_name": "Umbro",
+  "canonical_name": "Umbro",
+  "aliases": [
+    "Umbro"
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "Umbro official",
+      "priority": 0,
+      "alias_used": "Umbro"
+    },
+    {
+      "role": "official_history",
+      "query": "Umbro official history",
+      "priority": 0,
+      "alias_used": "Umbro"
+    },
+    {
+      "role": "official_about",
+      "query": "Umbro about brand official",
+      "priority": 0,
+      "alias_used": "Umbro"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Umbro founding purpose brand history",
+      "priority": 0,
+      "alias_used": "Umbro"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Umbro brand history",
+      "priority": 0,
+      "alias_used": "Umbro"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Umbro wikipedia",
+      "priority": 0,
+      "alias_used": "Umbro"
+    },
+    {
+      "role": "logo_history",
+      "query": "Umbro logo history",
+      "priority": 0,
+      "alias_used": "Umbro"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. Umbro acquisition history",
+      "priority": 0,
+      "alias_used": "Umbro"
+    }
+  ]
+}

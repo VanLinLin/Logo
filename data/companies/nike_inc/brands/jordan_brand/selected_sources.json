@@ -1,0 +1,32 @@
+[
+  {
+    "role": "official_home",
+    "url": "https://www.nike.com/jordan",
+    "title": "Official website",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 15.7,
+    "selection_reason": "role:official_home, type:official, hit:official",
+    "query": "seed:official"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "title": "Air Jordan",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "wikipedia:Jordan"
+  },
+  {
+    "role": "logo_history",
+    "url": "https://1000logos.net/air-jordan-logo/",
+    "title": "Air Jordan logo history",
+    "source_type": "logo_history",
+    "trust_policy": "allow",
+    "score": 13.9,
+    "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+    "query": "generated:logo_history_alias"
+  }
+]

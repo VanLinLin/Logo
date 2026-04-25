@@ -1,0 +1,119 @@
+[
+  {
+    "brand_id": "cole_haan",
+    "field_name": "official_website",
+    "value": "https://www.colehaan.com/",
+    "normalized_value": "https://www.colehaan.com",
+    "claim_type": "identity",
+    "source_url": "https://www.colehaan.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://www.colehaan.com/",
+    "evidence_locator": "https://www.colehaan.com/",
+    "extracted_at_utc": "2026-04-19T02:55:20.522024+00:00",
+    "status": "verified",
+    "claim_id": "cole_haan_official_website_https_www_colehaan_com_https_www_colehaan_com",
+    "supporting_sources": [
+      "https://www.colehaan.com/",
+      "https://www.colehaan.com"
+    ]
+  },
+  {
+    "brand_id": "cole_haan",
+    "field_name": "wikipedia_title",
+    "value": "Cole Haan",
+    "normalized_value": "cole haan",
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Cole Haan",
+    "source_type": "wikipedia",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Cole Haan",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Cole Haan",
+    "extracted_at_utc": "2026-04-19T02:55:20.522053+00:00",
+    "status": "verified",
+    "claim_id": "cole_haan_wikipedia_title_cole_haan_https_en_wikipedia_org_wiki_cole_haan"
+  },
+  {
+    "brand_id": "cole_haan",
+    "field_name": "founding_year",
+    "value": 2026,
+    "normalized_value": 2026,
+    "claim_type": "history",
+    "source_url": "https://www.colehaan.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.65,
+    "evidence_text": "Cole Haan | Shoes, Bags and Accessories for Men and Women Colehaan.com will offer 25% off your purchase with code SPRINGON at checkout from 4/17/2026 at 6am ET through 4/21/2026 at 6am ET. Exclusions as marked. Final sale items may not be returned, exchanged, or issued price adjustments.Valid online only for orders shipping within the US and Canada. Offer cannot applied to previous purchases, used to purchase gift cards, or redeemed for cash. Promotion cannot be combined with employee or affilia",
+    "evidence_locator": "https://www.colehaan.com/",
+    "extracted_at_utc": "2026-04-19T02:55:20.522172+00:00",
+    "status": "verified",
+    "claim_id": "cole_haan_founding_year_2026_https_www_colehaan_com",
+    "supporting_sources": [
+      "https://www.colehaan.com"
+    ]
+  },
+  {
+    "brand_id": "cole_haan",
+    "field_name": "official_websites",
+    "value": [
+      "https://www.colehaan.com/"
+    ],
+    "normalized_value": [
+      "https://www.colehaan.com"
+    ],
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Cole%20Haan",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.8,
+    "evidence_text": "Official websites imported from v1 brand record.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Cole%20Haan",
+    "extracted_at_utc": "2026-04-19T02:55:20.522721+00:00",
+    "status": "verified",
+    "claim_id": "cole_haan_official_websites_https_www_colehaan_com_https_en_wikipedia_org_wiki_cole_20haan"
+  },
+  {
+    "brand_id": "cole_haan",
+    "field_name": "origin_summary",
+    "value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+    "normalized_value": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+    "claim_type": "narrative",
+    "source_url": "https://en.wikipedia.org/wiki/Cole%20Haan",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Cole%20Haan",
+    "extracted_at_utc": "2026-04-19T02:55:20.522726+00:00",
+    "status": "verified",
+    "claim_id": "cole_haan_origin_summary_cole_haan_is_an_american_brand_specializing_in_footwear_and_accessories_for_men_and_women_established_in_1928_in_chicago_illinois_the_company_has_evolved_f"
+  },
+  {
+    "brand_id": "cole_haan",
+    "field_name": "timeline_event",
+    "value": {
+      "event_id": "cole_haan_2014_today_2014_logo_change",
+      "year": 2014,
+      "event_type": "logo_change",
+      "title": "Logo update: 2014 – Today",
+      "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+      "related_logo_variant_id": "cole_haan_2014_today_2014",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "normalized_value": "{'event_id': 'cole_haan_2014_today_2014_logo_change', 'year': 2014, 'event_type': 'logo_change', 'title': 'Logo update: 2014 – Today', 'description': 'The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.', 'related_logo_variant_id': 'cole_haan_2014_today_2014', 'source_refs': ['logo_history']}",
+    "claim_type": "timeline_event",
+    "source_url": "logo_history",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+    "evidence_locator": "logo_history",
+    "extracted_at_utc": "2026-04-19T02:55:20.522739+00:00",
+    "status": "verified",
+    "claim_id": "cole_haan_timeline_event_event_id_cole_haan_2014_today_2014_logo_change_year_2014_event_type_logo_change_title_logo_update_2014_today_description_the_updated_logo_is_even_more_mini"
+  }
+]

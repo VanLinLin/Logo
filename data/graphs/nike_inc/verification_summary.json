@@ -1,0 +1,395 @@
+{
+  "generated_at_utc": "2026-04-19T03:03:36.346598+00:00",
+  "target_count": 15,
+  "verified_count": 1,
+  "candidate_supported_count": 11,
+  "reports": [
+    {
+      "entity_id": "air_jordan",
+      "display_name": "Air Jordan",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Air_Jordan"
+      ],
+      "selected_source_count": 2,
+      "packet_count": 2,
+      "claims": [
+        {
+          "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air_jordan",
+          "entity_id": "air_jordan",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "jordan_brand",
+            "relationship_type": "has_product_line",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Air Jordan as child of jordan_brand."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:01:57.444118+00:00"
+    },
+    {
+      "entity_id": "nike_golf",
+      "display_name": "Nike Golf",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Golf"
+      ],
+      "selected_source_count": 2,
+      "packet_count": 2,
+      "claims": [
+        {
+          "claim_id": "nike_golf__verified_parent__https___en_wikipedia_org_wiki_nike_golf",
+          "entity_id": "nike_golf",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_product_line",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike_Golf",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Nike Golf as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:04.451485+00:00"
+    },
+    {
+      "entity_id": "nike_pro",
+      "display_name": "Nike Pro",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike,_Inc."
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "nike_pro__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+          "entity_id": "nike_pro",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_product_line",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Nike Pro as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:12.082420+00:00"
+    },
+    {
+      "entity_id": "nike_blazer",
+      "display_name": "Nike Blazer",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Blazer"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "nike_blazer__verified_parent__https___en_wikipedia_org_wiki_nike_blazer",
+          "entity_id": "nike_blazer",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_model_family",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike_Blazer",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Nike Blazer as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:18.128544+00:00"
+    },
+    {
+      "entity_id": "air_force_1",
+      "display_name": "Air Force 1",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Force"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "air_force_1__verified_parent__https___en_wikipedia_org_wiki_nike_air_force",
+          "entity_id": "air_force_1",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_model_family",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Force",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Air Force 1 as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:25.690036+00:00"
+    },
+    {
+      "entity_id": "nike_dunk",
+      "display_name": "Nike Dunk",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Dunk"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "nike_dunk__verified_parent__https___en_wikipedia_org_wiki_nike_dunk",
+          "entity_id": "nike_dunk",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_model_family",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Nike Dunk as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:33.067197+00:00"
+    },
+    {
+      "entity_id": "air_max",
+      "display_name": "Air Max",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Air_Max"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "air_max__verified_parent__https___en_wikipedia_org_wiki_nike_air_max",
+          "entity_id": "air_max",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_product_line",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Air Max as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:40.561132+00:00"
+    },
+    {
+      "entity_id": "foamposite",
+      "display_name": "Foamposite",
+      "verified": true,
+      "confidence": 0.84,
+      "support_level": "official",
+      "evidence_refs": [
+        "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+        "https://en.wikipedia.org/wiki/Foamposite"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "foamposite__verified_parent__https___www_nike_com_w_foamposite_shoes_5j7dazy7ok",
+          "entity_id": "foamposite",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_model_family",
+            "support_level": "official"
+          },
+          "source_url": "https://www.nike.com/w/foamposite-shoes-5j7dazy7ok",
+          "status": "verified",
+          "confidence": 0.84,
+          "evidence_text": "Verifier support for Foamposite as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:49.364292+00:00"
+    },
+    {
+      "entity_id": "nike_sb",
+      "display_name": "Nike SB",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Skateboarding"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "nike_sb__verified_parent__https___en_wikipedia_org_wiki_nike_skateboarding",
+          "entity_id": "nike_sb",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_sub_brand",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike_Skateboarding",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Nike SB as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:02:55.742488+00:00"
+    },
+    {
+      "entity_id": "nike_cr7",
+      "display_name": "Nike CR7",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "https://soccerwearhouse.com/collections/cristiano-ronaldo-soccer-cleats"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "nike_cr7__verified_parent__https___en_wikipedia_org_wiki_nike__inc",
+          "entity_id": "nike_cr7",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_product_line",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Nike CR7 as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:03:02.218951+00:00"
+    },
+    {
+      "entity_id": "nike_acg",
+      "display_name": "Nike ACG",
+      "verified": false,
+      "confidence": 0.62,
+      "support_level": "reference",
+      "evidence_refs": [
+        "http://www.outdoorinov8.com/nikeacghistory.html"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "nike_acg__verified_parent__http___www_outdoorinov8_com_nikeacghistory_html",
+          "entity_id": "nike_acg",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_sub_brand",
+            "support_level": "reference"
+          },
+          "source_url": "http://www.outdoorinov8.com/nikeacghistory.html",
+          "status": "candidate",
+          "confidence": 0.62,
+          "evidence_text": "Verifier support for Nike ACG as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:03:08.605718+00:00"
+    },
+    {
+      "entity_id": "nike_pegasus",
+      "display_name": "Nike Pegasus",
+      "verified": false,
+      "confidence": 0.23,
+      "support_level": "none",
+      "evidence_refs": [],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [],
+      "generated_at_utc": "2026-04-19T03:03:16.628024+00:00"
+    },
+    {
+      "entity_id": "nike_mercurial",
+      "display_name": "Nike Mercurial",
+      "verified": false,
+      "confidence": 0.23,
+      "support_level": "none",
+      "evidence_refs": [],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [],
+      "generated_at_utc": "2026-04-19T03:03:23.243937+00:00"
+    },
+    {
+      "entity_id": "nike_free",
+      "display_name": "Nike Free",
+      "verified": false,
+      "confidence": 0.76,
+      "support_level": "wikipedia_candidate",
+      "evidence_refs": [
+        "https://en.wikipedia.org/wiki/Nike_Free",
+        "https://www.gq.com/story/nikes-free-sole-re-defined-running"
+      ],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [
+        {
+          "claim_id": "nike_free__verified_parent__https___en_wikipedia_org_wiki_nike_free",
+          "entity_id": "nike_free",
+          "field_name": "verified_parent_relationship",
+          "value": {
+            "parent_id": "nike",
+            "relationship_type": "has_model_family",
+            "support_level": "wikipedia_candidate"
+          },
+          "source_url": "https://en.wikipedia.org/wiki/Nike_Free",
+          "status": "candidate",
+          "confidence": 0.76,
+          "evidence_text": "Verifier support for Nike Free as child of nike."
+        }
+      ],
+      "generated_at_utc": "2026-04-19T03:03:29.676507+00:00"
+    },
+    {
+      "entity_id": "nike_react",
+      "display_name": "Nike React",
+      "verified": false,
+      "confidence": 0.23,
+      "support_level": "none",
+      "evidence_refs": [],
+      "selected_source_count": 3,
+      "packet_count": 3,
+      "claims": [],
+      "generated_at_utc": "2026-04-19T03:03:36.346468+00:00"
+    }
+  ]
+}

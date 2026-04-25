@@ -1,0 +1,29 @@
+{
+  "entity_id": "air_jordan",
+  "display_name": "Air Jordan",
+  "verified": false,
+  "confidence": 0.76,
+  "support_level": "wikipedia_candidate",
+  "evidence_refs": [
+    "https://en.wikipedia.org/wiki/Air_Jordan"
+  ],
+  "selected_source_count": 2,
+  "packet_count": 2,
+  "claims": [
+    {
+      "claim_id": "air_jordan__verified_parent__https___en_wikipedia_org_wiki_air_jordan",
+      "entity_id": "air_jordan",
+      "field_name": "verified_parent_relationship",
+      "value": {
+        "parent_id": "jordan_brand",
+        "relationship_type": "has_product_line",
+        "support_level": "wikipedia_candidate"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+      "status": "candidate",
+      "confidence": 0.76,
+      "evidence_text": "Verifier support for Air Jordan as child of jordan_brand."
+    }
+  ],
+  "generated_at_utc": "2026-04-19T03:01:57.444118+00:00"
+}

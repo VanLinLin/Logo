@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://www.nikevision.com/",
+    "title": "Official website",
+    "snippet": "Seed official website from entity resolution.",
+    "role": "official_home",
+    "query": "seed:official",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.nikevision.com",
+    "score": 15.7,
+    "selection_reason": "role:official_home, type:official, hit:official"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_Vision",
+    "title": "Nike Vision",
+    "snippet": "Nike Vision is a sub-company of the Nike corporation which produces prescription eyewear and sunglasses. However products can no longer be purchased directly",
+    "role": "wikipedia",
+    "query": "wikipedia:Nike Vision",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "title": "Nike, Inc.",
+    "snippet": "brand, as well as Nike Golf, Nike Pro, Nike +, Nike Blazers, Air Force 1, Nike Dunk, Air Max, Foamposite, Nike Skateboarding and Nike CR7. The company also",
+    "role": "wikipedia",
+    "query": "wikipedia:Nike Vision",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_Dunk",
+    "title": "Nike Dunk",
+    "snippet": "Nike Dunk is a line of shoes released by Nike in 1985. Originally released as a basketball shoe, the popularity of the shoe among the skating community",
+    "role": "wikipedia",
+    "query": "wikipedia:Nike Vision",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_Cortez",
+    "title": "Nike Cortez",
+    "snippet": "The Nike Cortez is the first running shoe released by Nike in 1972, and is therefore thought to be a significant aspect to the success of the company.",
+    "role": "wikipedia",
+    "query": "wikipedia:Nike Vision",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike_Air_Max",
+    "title": "Nike Air Max",
+    "snippet": "Nike Air Max is a line of shoes produced by Nike , Inc., with the first model released in 1986. Air Max shoes are identified by their midsoles incorporating",
+    "role": "wikipedia",
+    "query": "wikipedia:Nike Vision",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  }
+]
