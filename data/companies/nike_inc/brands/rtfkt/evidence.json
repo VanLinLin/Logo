@@ -1,0 +1,62 @@
+[
+  {
+    "evidence_id": "rtfkt__official_website__https___rtfkt_com",
+    "entity_type": "brand_entity",
+    "entity_id": "rtfkt",
+    "field_path": "official_websites",
+    "claim_text": "https://rtfkt.com",
+    "source_id": "resolved_official_website",
+    "evidence_text": "https://rtfkt.com",
+    "evidence_locator": "https://rtfkt.com",
+    "confidence": 0.8,
+    "verification_status": "auto"
+  },
+  {
+    "evidence_id": "rtfkt__selected_source__official_home__https___rtfkt_com",
+    "entity_type": "brand_source_selection",
+    "entity_id": "rtfkt",
+    "field_path": "selected_sources.official_home",
+    "claim_text": "https://rtfkt.com",
+    "source_id": "official",
+    "evidence_text": "Official website",
+    "evidence_locator": "https://rtfkt.com",
+    "confidence": 0.7849999999999999,
+    "verification_status": "allow"
+  },
+  {
+    "evidence_id": "rtfkt__selected_source__wikipedia__https___en_wikipedia_org_wiki_nike__inc",
+    "entity_type": "brand_source_selection",
+    "entity_id": "rtfkt",
+    "field_path": "selected_sources.wikipedia",
+    "claim_text": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "source_id": "wikipedia",
+    "evidence_text": "Nike, Inc.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "confidence": 0.71,
+    "verification_status": "allow"
+  },
+  {
+    "evidence_id": "rtfkt__source_packet__https___rtfkt_com",
+    "entity_type": "brand_source_packet",
+    "entity_id": "rtfkt",
+    "field_path": "source_packets.official_home.summary",
+    "claim_text": "RTFKT official page.",
+    "source_id": "official",
+    "evidence_text": "RTFKT official page.",
+    "evidence_locator": "https://rtfkt.com",
+    "confidence": 0.7849999999999999,
+    "verification_status": "allow"
+  },
+  {
+    "evidence_id": "rtfkt__source_packet__https___en_wikipedia_org_wiki_nike__inc",
+    "entity_type": "brand_source_packet",
+    "entity_id": "rtfkt",
+    "field_path": "source_packets.wikipedia.summary",
+    "claim_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+    "source_id": "wikipedia",
+    "evidence_text": "Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike , the Greek goddess of victory. [ 9 ] Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+ , Nike Blazers , Air Force 1 , Nike Dunk , Air Max , Foamposite, Nike Skateboarding and Nike CR7. [ 10 ] The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro , and Hurley International . [ 11 ] In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \" Just Do It \" and the Swoosh",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "confidence": 0.71,
+    "verification_status": "allow"
+  }
+]

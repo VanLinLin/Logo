@@ -1,0 +1,243 @@
+[
+  {
+    "conflict_id": "nike__official_website__6586030584916185902",
+    "brand_id": "nike",
+    "field_name": "official_website",
+    "verified_value": "https://www.nike.com/",
+    "conflicting_value": "https://www.nike.com.cn/",
+    "verified_source_url": "https://www.nike.com/",
+    "conflicting_source_url": "https://www.nike.com.cn/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "https://www.nike.com.cn/"
+  },
+  {
+    "conflict_id": "nike__official_website__2244570453810986110",
+    "brand_id": "nike",
+    "field_name": "official_website",
+    "verified_value": "https://www.nike.com/",
+    "conflicting_value": "https://www.nike.co.kr",
+    "verified_source_url": "https://www.nike.com/",
+    "conflicting_source_url": "https://www.nike.co.kr",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "https://www.nike.co.kr"
+  },
+  {
+    "conflict_id": "nike__founding_year__308362989767351907",
+    "brand_id": "nike",
+    "field_name": "founding_year",
+    "verified_value": 2016,
+    "conflicting_value": 2022,
+    "verified_source_url": "https://www.nike.com/",
+    "conflicting_source_url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Nike, Inc. - Wikipedia Nike, Inc. [ a ] is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon . [ 6 ] It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$46 billion in its fiscal year 2022. [ 7 ] [ 8 ] The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight , and officially became Nike, Inc. on May 30, 1971. The company ta"
+  },
+  {
+    "conflict_id": "nike__founding_year__8898289278965898436",
+    "brand_id": "nike",
+    "field_name": "founding_year",
+    "verified_value": 2016,
+    "conflicting_value": 1964,
+    "verified_source_url": "https://www.nike.com/",
+    "conflicting_source_url": "https://1000logos.net/nike-logo/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Nike Logo and symbol, meaning, history, PNG, brand The minimalistic tick that represents the Nike brand needs no additional introduction, because it is recognizable by everyone, which means that the legendary The Swoosh is one of the most popular logos in the modern history of visual design. And the story of the creation of this emblem is as interesting and simple as the story of the founding of the brand itself. Nike began with the introduction of Phil Knight and Bill Bowerman. Phil was a middl"
+  },
+  {
+    "conflict_id": "nike__official_website__6586030584916185902",
+    "brand_id": "nike",
+    "field_name": "official_website",
+    "verified_value": "https://www.nike.com/",
+    "conflicting_value": "https://www.nike.com.cn/",
+    "verified_source_url": "https://www.nike.com/",
+    "conflicting_source_url": "https://www.nike.com.cn/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "耐克Nike-耐克(Nike)中国官网-NIKE 中文官方网站"
+  },
+  {
+    "conflict_id": "nike__timeline_event__8530608446830501151",
+    "brand_id": "nike",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "nike_1971_1976_1971_logo_change",
+      "year": 1971,
+      "event_type": "logo_change",
+      "title": "Logo update: 1971 – 1976",
+      "description": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models.",
+      "related_logo_variant_id": "nike_1971_1976_1971",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Another Swoosh from 1971 was contoured in black and overlapped by a bold lowercase cursive wordmark, set a bit diagonally against a white background, which only enhanced the sense of motion and speed, conveyed in the original idea of the logo. This was the logo, used for the shortest period in the history of the brand, yet it still had its charm and reflects the old-school style of some of the Nike current sneakers models."
+  },
+  {
+    "conflict_id": "nike__timeline_event__5222009443838745089",
+    "brand_id": "nike",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "nike_1971_today_1971_logo_change",
+      "year": 1971,
+      "event_type": "logo_change",
+      "title": "Logo update: 1971 – Today",
+      "description": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality.",
+      "related_logo_variant_id": "nike_1971_today_1971",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The year 1971 was one of, if not the most important year for Nike, then definitely one of. This is when the iconic Swoosh logo was created by Carolyn Davidson. Even though the legendary emblem has had many different interpretations throughout the years, that original solid black swoosh on a white background without any additional strokes or details, has always been with the company. This is one of those badges, inscribed into the visual identity history book with golden letters. It has everything a brand’s face might need: simplicity, recognizability, uniqueness and actuality."
+  },
+  {
+    "conflict_id": "nike__timeline_event__3414766623070430873",
+    "brand_id": "nike",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "nike_1976_today_1976_logo_change",
+      "year": 1976,
+      "event_type": "logo_change",
+      "title": "Logo update: 1976 – Today",
+      "description": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look.",
+      "related_logo_variant_id": "nike_1976_today_1976",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "While in the 1971 version, the Nike inscription was directly on the swoosh, in 1976 it was shifted and placed above it. What’s more, the style of the lettering was dramatically changed — the lowercase cursive turned into a bold geometric sans-serif wordmark in the uppercase. As for the swoosh, in the 1976 version, it was solid black, just like on the initial emblem, created by Carolyn Davidson in 1971. The massive letters and their straight lines and cuts added a sense of stability to the smooth and sharp swoosh, they grounded the emblem, creating an image of a confident and powerful brand, with a very progressive look."
+  },
+  {
+    "conflict_id": "nike__timeline_event__6326035569267355231",
+    "brand_id": "nike",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "nike_acquisitions_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Acquisitions",
+      "description": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007.",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Nike has acquired and sold several apparel and footwear companies over the course of its history. Its first acquisition was the upscale footwear company Cole Haan in 1988, followed by the purchase of Bauer Hockey in 1994. In 2002, Nike bought surf apparel company Hurley International from founder Bob Hurley. In 2003, Nike paid US$309 million to acquire sneaker company Converse . The company acquired Starter in 2004 and soccer uniform maker Umbro in 2007."
+  },
+  {
+    "conflict_id": "nike__timeline_event__7366970651784451376",
+    "brand_id": "nike",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "nike_finance_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Finance",
+      "description": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Nike was made a member of the Dow Jones Industrial Average in 2013, when it replaced Alcoa ."
+  },
+  {
+    "conflict_id": "nike__timeline_event__5338488810286715119",
+    "brand_id": "nike",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "nike_1964_1971_1964_logo_change",
+      "year": 1964,
+      "event_type": "logo_change",
+      "title": "Logo update: 1964 – 1971",
+      "description": "Before the Swoosh badge and the Nike brand itself, the company was called Blue Ribbon Sports and only resold Japanese Tiger sneakers. The company’s logo first appeared in 1964 and featured a combination of a modest sans-serif inscription and a stylized abbreviation. The text was placed under the interlacing letters “BRS”, contoured and merged, with all three characters inclined to the right, just like the name of the company, written at the bottom of the composition. The first “B” was separated from two other letters, overlapping the upper part of the “R” on the left. At the same time, the “R” was smoothly merging into “S”, which also overlapped it, but on the right. Although the composition only contained three letters and was executed in the black and white palette, it looked quite complicated, this is why the underline was made pretty simple: an italicized uppercase inscription in a simple sans-serif.",
+      "related_logo_variant_id": "nike_1964_1971_1964",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "nike_logo_evolution_unknown",
+      "year": null,
+      "event_type": "logo_change",
+      "title": "Logo evolution",
+      "description": "",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Logo evolution"
+  }
+]

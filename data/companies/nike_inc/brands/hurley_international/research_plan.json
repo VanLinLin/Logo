@@ -1,0 +1,58 @@
+{
+  "brand_id": "hurley_international",
+  "display_name": "Hurley International",
+  "canonical_name": "Hurley International",
+  "aliases": [
+    "Hurley International"
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "Hurley International official",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    },
+    {
+      "role": "official_history",
+      "query": "Hurley International official history",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    },
+    {
+      "role": "official_about",
+      "query": "Hurley International about brand official",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Hurley International founding purpose brand history",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Hurley International brand history",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Hurley International wikipedia",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    },
+    {
+      "role": "logo_history",
+      "query": "Hurley International logo history",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. Hurley International acquisition history",
+      "priority": 0,
+      "alias_used": "Hurley International"
+    }
+  ]
+}

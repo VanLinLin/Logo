@@ -1,0 +1,788 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-18T12:56:50.740842+00:00",
+    "mode": "strict",
+    "query": "Converse",
+    "brand_entity": {
+      "brand_id": "converse",
+      "canonical_name": "Converse",
+      "display_name": "Converse",
+      "aliases": [
+        "Converse Inc",
+        "Converse, Inc."
+      ],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1910,
+        "date": null,
+        "location_text": null,
+        "location_country": "United States",
+        "founders": [
+          "Marquis Mills Converse"
+        ]
+      },
+      "headquarters": {
+        "location_text": "Boston",
+        "country": "United States"
+      },
+      "ownership": {
+        "parent_company": "Nike",
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [
+          "shoe"
+        ],
+        "product_categories": [
+          "Chuck Taylor All-Stars",
+          "The Weapon",
+          "Chuck Taylor II"
+        ],
+        "target_markets": [],
+        "main_products_or_services": [
+          "Chuck Taylor All-Stars",
+          "The Weapon",
+          "Chuck Taylor II"
+        ]
+      },
+      "history": {
+        "brand_summary": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles.",
+        "growth_story_summary": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu . When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear, and protective suits for the military. After the war's end, the company resumed production of athletic footwear and chiefly made a high top shoe, in either black or white. In the 1950s and 1960s, Converse promoted an American image with its Converse Basketball Yearbook. Artist Charles Kerins created cover art that celebrated Converse's role in the lives of high school and college athletes. In 1957, Converse came out with a low-cut style of All-Stars. By 1966, the shoe was also available in school colors. In July 2003, Nike paid US$ 309 million to acquire Converse. In January 2013, Converse announced plans for a new headquarters building. It was constructed near North Station in downtown Boston, on the Lovejoy Wharf , as part of a site overhaul and restoration of public waterfront access. The 10-story 214,000-square-foot (19,900 m 2 ) office building includes a permanent music recording studio, 5,000-square-foot (460 m 2 ) gym with separate yoga studio, and a 3,500-square-foot (330 m 2 ) retail store.",
+        "key_milestones": [
+          {
+            "year": 1908,
+            "event_type": "milestone",
+            "title": "1908–1940: Early years",
+            "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu ."
+          },
+          {
+            "year": 1941,
+            "event_type": "milestone",
+            "title": "1941–2001: War, rise, and bankruptcy",
+            "description": "When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear, and protective suits for the military. After the war's end, the company resumed production of athletic footwear and chiefly made a high top shoe, in either black or white. In the 1950s and 1960s, Converse promoted an American image with its Converse Basketball Yearbook. Artist Charles Kerins created cover art that celebrated Converse's role in the lives of high school and college athletes. In 1957, Converse came out with a low-cut style of All-Stars. By 1966, the shoe was also available in school colors."
+          },
+          {
+            "year": 2002,
+            "event_type": "milestone",
+            "title": "2002–present: Acquisition by Nike and new headquarters",
+            "description": "In July 2003, Nike paid US$ 309 million to acquire Converse. In January 2013, Converse announced plans for a new headquarters building. It was constructed near North Station in downtown Boston, on the Lovejoy Wharf , as part of a site overhaul and restoration of public waterfront access. The 10-story 214,000-square-foot (19,900 m 2 ) office building includes a permanent music recording studio, 5,000-square-foot (460 m 2 ) gym with separate yoga studio, and a 3,500-square-foot (330 m 2 ) retail store."
+          }
+        ]
+      },
+      "brand_identity": {
+        "official_colors": [
+          "black"
+        ],
+        "slogans": [],
+        "official_websites": [
+          "https://www.converse.com/"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q319515",
+        "wikipedia_title": "Converse_(brand)",
+        "mode": "strict",
+        "brand_root": "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse",
+        "schema_dir": "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/support",
+        "documents_dir": "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/support/documents",
+        "discovered_images_dir": "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/support/discovered_images",
+        "search_provider": null,
+        "search_languages": [],
+        "official_domains": [],
+        "source_policy": {
+          "allowed_source_types": [
+            "official",
+            "official_subpage",
+            "official_document",
+            "wikipedia",
+            "wikidata",
+            "logo_history",
+            "reference",
+            "pdf"
+          ],
+          "blocked_source_types": [
+            "forum",
+            "social",
+            "news",
+            "video",
+            "job",
+            "marketplace",
+            "blocked"
+          ]
+        },
+        "secondary_discovery_depth": 0,
+        "selected_official_url": "https://www.converse.com/",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+        "selected_logo_history_url": "https://1000logos.net/converse-logo/",
+        "logo_history_extraction_backend": "heuristic",
+        "search_queries": [],
+        "candidate_results": [],
+        "selected_secondary_urls": [],
+        "selected_secondary_candidates": [],
+        "secondary_candidate_results": [],
+        "secondary_page_summaries": [],
+        "document_candidates": [],
+        "document_summaries": [],
+        "image_candidates": [],
+        "image_asset_summaries": [],
+        "image_candidate_pool": 18,
+        "image_validation_mode": "auto",
+        "image_validation_provider": "ollama/qwen3.5:27b",
+        "modality_inventory": {
+          "html_pages": 2,
+          "documents": 0,
+          "images": 0
+        },
+        "comparison_results": {},
+        "logo_history_image_urls": [
+          "https://1000logos.net/wp-content/uploads/2021/04/Converse-logo.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-history.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-1908.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-1963.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-1977.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-19772.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-2003.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-20032.jpg",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-2007.png",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-2011.png",
+          "https://1000logos.net/wp-content/uploads/2021/04/Converse-logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2016/12/Shape-Converse-Logo.jpg",
+          "https://1000logos.net/wp-content/uploads/2016/12/Converse-Font.png"
+        ],
+        "downloaded_asset_files": [
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1908_1963_1908/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1963_1977_1963/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_02.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_02.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_02.jpg",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_02.jpg",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2007_2011_2007/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2011_2017_2011/reference_01.png",
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/support/logo_history_overview_01.png"
+        ],
+        "support_files": [
+          "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/support/logo_history_overview_01.png"
+        ],
+        "logo_llm_provider": null,
+        "logo_llm_comparison": {},
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Converse_\\(brand\\)#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](https:",
+            "markdown_length": 94794,
+            "error": null
+          },
+          {
+            "url": "https://1000logos.net/converse-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![](https://1000logos.net/converse-logo/) ![](https://1000logos.net/converse-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/converse-logo/) ![](https://1000logos.net/converse-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/converse-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/converse-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/converse-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/converse-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/converse-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000logos.net/flag-qui",
+            "markdown_length": 17330,
+            "error": null
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Converse_(brand)",
+          "https://1000logos.net/converse-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "converse_1908_1963_1908",
+        "brand_id": "converse",
+        "variant_name": "1908 – 1963",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1908,
+          "end_year": 1963,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The logo features a distinctive and playful design with the word “Converse” written in a casual, hand-drawn style. The text is slightly tilted, giving it a dynamic and informal feel. A unique element of this logo is the incorporation of a star symbol, which replaces the letter “O” in “Converse,” adding a whimsical touch. The entire design is presented in a monochromatic color scheme, typically in black and white, which enhances its versatility and timeless appeal.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The logo features a distinctive and playful design with the word “Converse” written in a casual, hand-drawn style."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-1908.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1908_1963_1908/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": "converse_1963_1977_1963"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_1963_1977_1963",
+        "brand_id": "converse",
+        "variant_name": "1963 – 1977",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1963,
+          "end_year": 1977,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The logo from 1963 featured a “Converse” inscription in the lowercase, placed on the right of the simple black star emblem. It was a modest and minimalist, yet stylish logo, representing a strong modern company. The five-pointed star was also a symbol of excellence and high quality, while the wordmark in delicate letters evoked a sense of friendliness and playfulness, reflecting the character of the brand and its products.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The logo from 1963 featured a “Converse” inscription in the lowercase, placed on the right of the simple black star emblem."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-1963.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1963_1977_1963/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "converse_1908_1963_1908",
+          "next_variant_id": "converse_1977_2003_1977"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_1977_2003_1977",
+        "brand_id": "converse",
+        "variant_name": "1977 – 2003",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1977,
+          "end_year": 2003,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The redesign of 1977 brought a new powerful image to the company’s visual identity. The White Star was now placed inside a black square with rounded angles. The emblem was placed above the bold wordmark in all capitals with the letter “N” in the lowercase. The sans-serif typeface of the nameplate is very similar to Display Pump font with its thick modern lines and distinct edges.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The redesign of 1977 brought a new powerful image to the company’s visual identity."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-1977.png",
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-19772.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_01.png",
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_02.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "converse_1963_1977_1963",
+          "next_variant_id": "converse_1977_2003_1977"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_1977_2003_1977",
+        "brand_id": "converse",
+        "variant_name": "1977 – 2003",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1977,
+          "end_year": 2003,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": true,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "In the same year, the company creates an additional logo, where the black star is placed on a white background without any framing. The wordmark on its left is written in the same style as in the main logo, but has a white star in the center of the letter “O”. The logo stays with the company for more than 2 years and still can be seen on some of the vintage models of the brand’s shoes.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "In the same year, the company creates an additional logo, where the black star is placed on a white background without any framing."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-1977.png",
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-19772.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_01.png",
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_1977_2003_1977/reference_02.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "converse_1977_2003_1977",
+          "next_variant_id": "converse_2003_2007_2003"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_2003_2007_2003",
+        "brand_id": "converse",
+        "variant_name": "2003 – 2007",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2003,
+          "end_year": 2007,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "In 2003 the logo was redesigned again. The star symbol was now enclosed in a thick black circle, with a lot of white space inside. It looked fresh and light, yet powerful and solid. The inscription still uses all capital letters, except for “N”, and was executed in a similar style as the one from the previous logo. The lettering was written in a modern and strong sans-serif typeface, which is very close to Zoria Bold font.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "In 2003 the logo was redesigned again."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-2003.png",
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-20032.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_01.png",
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_02.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "converse_1977_2003_1977",
+          "next_variant_id": "converse_2003_2007_2003"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_2003_2007_2003",
+        "brand_id": "converse",
+        "variant_name": "2003 – 2007",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2003,
+          "end_year": 2007,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The additional logo featured an enlarged black star without any frames, and the wordmark under it, executed in a bolder typeface.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The additional logo featured an enlarged black star without any frames, and the wordmark under it, executed in a bolder typeface."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-2003.png",
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-20032.jpg"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_01.png",
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2003_2007_2003/reference_02.jpg"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "converse_2003_2007_2003",
+          "next_variant_id": "converse_2007_2011_2007"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_2007_2011_2007",
+        "brand_id": "converse",
+        "variant_name": "2007 – 2011",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2007,
+          "end_year": 2011,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "In 2007 the company starts using the version of the logo, which was designed in the early 1970s by Jim Labadini. It was a black star, placed near the chevron, pointing right. It was a symbol of progress and energy, which stayed with the brand for four years. As for the wordmark, it was placed under the emblem and executed in the same style as the previous versions.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "In 2007 the company starts using the version of the logo, which was designed in the early 1970s by Jim Labadini."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-2007.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2007_2011_2007/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "converse_2003_2007_2003",
+          "next_variant_id": "converse_2011_2017_2011"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_2011_2017_2011",
+        "brand_id": "converse",
+        "variant_name": "2011 – 2017",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2011,
+          "end_year": 2017,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black",
+            "white"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The additional logo from 1977 comes back to the company’s visual identity in 2011. The black wordmark with a white star, placed inside the letter “O” is now the main logo of the brand. The strong signature typeface and iconic star symbol — a combination, which is instantly recognizable all over the globe. This logo stayed with the brand for another six years and still can be seen on some models and printables.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The additional logo from 1977 comes back to the company’s visual identity in 2011."
+        },
+        "assets": {
+          "reference_logo_urls": [
+            "https://1000logos.net/wp-content/uploads/2016/12/Converse-Logo-2011.png"
+          ],
+          "reference_logo_files": [
+            "/mnt/disk8t/Logo_v2/outputs/v1_smoke_data_converse/converse/assets/logo_variants/converse_2011_2017_2011/reference_01.png"
+          ]
+        },
+        "relations": {
+          "previous_variant_id": "converse_2007_2011_2007",
+          "next_variant_id": "converse_2017_today_2017"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "converse_2017_today_2017",
+        "brand_id": "converse",
+        "variant_name": "2017 – Today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2017,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The redesign of 2017 is a mixture of the emblem from the 1970s and the wordmark from the 2010s. The star with a chevron is back to the Converse visual identity, while the iconic lettering was replaced by a completely new style. The inscription is now written in all capitals of the sans-serif typeface, which is close to Typold Extended Black font. The letters have enough space between each other in order to create a sense of freshness and light.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The redesign of 2017 is a mixture of the emblem from the 1970s and the wordmark from the 2010s."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "converse_2011_2017_2011",
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "converse_1908_1940_early_years_1908",
+        "year": 1908,
+        "event_type": "milestone",
+        "title": "1908–1940: Early years",
+        "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "converse_1908_1963_1908_logo_change",
+        "year": 1908,
+        "event_type": "logo_change",
+        "title": "Logo update: 1908 – 1963",
+        "description": "The logo features a distinctive and playful design with the word “Converse” written in a casual, hand-drawn style. The text is slightly tilted, giving it a dynamic and informal feel. A unique element of this logo is the incorporation of a star symbol, which replaces the letter “O” in “Converse,” adding a whimsical touch. The entire design is presented in a monochromatic color scheme, typically in black and white, which enhances its versatility and timeless appeal.",
+        "related_logo_variant_id": "converse_1908_1963_1908",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_1941_2001_war_rise_and_bankruptcy_1941",
+        "year": 1941,
+        "event_type": "milestone",
+        "title": "1941–2001: War, rise, and bankruptcy",
+        "description": "When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear, and protective suits for the military. After the war's end, the company resumed production of athletic footwear and chiefly made a high top shoe, in either black or white. In the 1950s and 1960s, Converse promoted an American image with its Converse Basketball Yearbook. Artist Charles Kerins created cover art that celebrated Converse's role in the lives of high school and college athletes. In 1957, Converse came out with a low-cut style of All-Stars. By 1966, the shoe was also available in school colors.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "converse_1963_1977_1963_logo_change",
+        "year": 1963,
+        "event_type": "logo_change",
+        "title": "Logo update: 1963 – 1977",
+        "description": "The logo from 1963 featured a “Converse” inscription in the lowercase, placed on the right of the simple black star emblem. It was a modest and minimalist, yet stylish logo, representing a strong modern company. The five-pointed star was also a symbol of excellence and high quality, while the wordmark in delicate letters evoked a sense of friendliness and playfulness, reflecting the character of the brand and its products.",
+        "related_logo_variant_id": "converse_1963_1977_1963",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_1977_2003_1977_logo_change",
+        "year": 1977,
+        "event_type": "logo_change",
+        "title": "Logo update: 1977 – 2003",
+        "description": "The redesign of 1977 brought a new powerful image to the company’s visual identity. The White Star was now placed inside a black square with rounded angles. The emblem was placed above the bold wordmark in all capitals with the letter “N” in the lowercase. The sans-serif typeface of the nameplate is very similar to Display Pump font with its thick modern lines and distinct edges.",
+        "related_logo_variant_id": "converse_1977_2003_1977",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_1977_2003_1977_logo_change",
+        "year": 1977,
+        "event_type": "logo_change",
+        "title": "Logo update: 1977 – 2003",
+        "description": "In the same year, the company creates an additional logo, where the black star is placed on a white background without any framing. The wordmark on its left is written in the same style as in the main logo, but has a white star in the center of the letter “O”. The logo stays with the company for more than 2 years and still can be seen on some of the vintage models of the brand’s shoes.",
+        "related_logo_variant_id": "converse_1977_2003_1977",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_2002_present_acquisition_by_nike_and_new_headquarters_2002",
+        "year": 2002,
+        "event_type": "milestone",
+        "title": "2002–present: Acquisition by Nike and new headquarters",
+        "description": "In July 2003, Nike paid US$ 309 million to acquire Converse. In January 2013, Converse announced plans for a new headquarters building. It was constructed near North Station in downtown Boston, on the Lovejoy Wharf , as part of a site overhaul and restoration of public waterfront access. The 10-story 214,000-square-foot (19,900 m 2 ) office building includes a permanent music recording studio, 5,000-square-foot (460 m 2 ) gym with separate yoga studio, and a 3,500-square-foot (330 m 2 ) retail store.",
+        "related_logo_variant_id": null,
+        "source_refs": [
+          "wikipedia_history"
+        ]
+      },
+      {
+        "event_id": "converse_2003_2007_2003_logo_change",
+        "year": 2003,
+        "event_type": "logo_change",
+        "title": "Logo update: 2003 – 2007",
+        "description": "In 2003 the logo was redesigned again. The star symbol was now enclosed in a thick black circle, with a lot of white space inside. It looked fresh and light, yet powerful and solid. The inscription still uses all capital letters, except for “N”, and was executed in a similar style as the one from the previous logo. The lettering was written in a modern and strong sans-serif typeface, which is very close to Zoria Bold font.",
+        "related_logo_variant_id": "converse_2003_2007_2003",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_2003_2007_2003_logo_change",
+        "year": 2003,
+        "event_type": "logo_change",
+        "title": "Logo update: 2003 – 2007",
+        "description": "The additional logo featured an enlarged black star without any frames, and the wordmark under it, executed in a bolder typeface.",
+        "related_logo_variant_id": "converse_2003_2007_2003",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_2007_2011_2007_logo_change",
+        "year": 2007,
+        "event_type": "logo_change",
+        "title": "Logo update: 2007 – 2011",
+        "description": "In 2007 the company starts using the version of the logo, which was designed in the early 1970s by Jim Labadini. It was a black star, placed near the chevron, pointing right. It was a symbol of progress and energy, which stayed with the brand for four years. As for the wordmark, it was placed under the emblem and executed in the same style as the previous versions.",
+        "related_logo_variant_id": "converse_2007_2011_2007",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_2011_2017_2011_logo_change",
+        "year": 2011,
+        "event_type": "logo_change",
+        "title": "Logo update: 2011 – 2017",
+        "description": "The additional logo from 1977 comes back to the company’s visual identity in 2011. The black wordmark with a white star, placed inside the letter “O” is now the main logo of the brand. The strong signature typeface and iconic star symbol — a combination, which is instantly recognizable all over the globe. This logo stayed with the brand for another six years and still can be seen on some models and printables.",
+        "related_logo_variant_id": "converse_2011_2017_2011",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "converse_2017_today_2017_logo_change",
+        "year": 2017,
+        "event_type": "logo_change",
+        "title": "Logo update: 2017 – Today",
+        "description": "The redesign of 2017 is a mixture of the emblem from the 1970s and the wordmark from the 2010s. The star with a chevron is back to the Converse visual identity, while the iconic lettering was replaced by a completely new style. The inscription is now written in all capitals of the sans-serif typeface, which is close to Typold Extended Black font. The letters have enough space between each other in order to create a sense of freshness and light.",
+        "related_logo_variant_id": "converse_2017_today_2017",
+        "source_refs": [
+          "logo_history"
+        ]
+      }
+    ],
+    "product_lines": [
+      {
+        "line_name": "Chuck Taylor All-Stars",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "The Weapon",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      },
+      {
+        "line_name": "Chuck Taylor II",
+        "category": "products",
+        "line_start_year": null,
+        "sub_brands": []
+      }
+    ],
+    "matched": true
+  }
+]

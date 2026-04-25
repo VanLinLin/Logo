@@ -1,0 +1,112 @@
+[
+  {
+    "brand_id": "converse",
+    "field_name": "official_website",
+    "value": "https://www.converse.com/",
+    "normalized_value": "https://www.converse.com",
+    "claim_type": "identity",
+    "source_url": "https://www.converse.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://www.converse.com/",
+    "evidence_locator": "https://www.converse.com/",
+    "extracted_at_utc": "2026-04-19T01:17:43.752989+00:00",
+    "status": "verified",
+    "claim_id": "converse_official_website_https_www_converse_com_https_www_converse_com"
+  },
+  {
+    "brand_id": "converse",
+    "field_name": "wikipedia_title",
+    "value": "Converse (brand)",
+    "normalized_value": "converse (brand)",
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Converse (brand)",
+    "source_type": "wikipedia",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Converse (brand)",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Converse (brand)",
+    "extracted_at_utc": "2026-04-19T01:17:43.753095+00:00",
+    "status": "verified",
+    "claim_id": "converse_wikipedia_title_converse_brand_https_en_wikipedia_org_wiki_converse_brand"
+  },
+  {
+    "brand_id": "converse",
+    "field_name": "founding_year",
+    "value": 1917,
+    "normalized_value": 1917,
+    "claim_type": "history",
+    "source_url": "https://www.conversecolombia.org/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.65,
+    "evidence_text": "Converse Colombia Oficial Es un símbolo silencioso que te acompaña cuando quieres sentirte parte de algo más grande sin decirlo en voz alta... Lee esto con mucha atención ! 🤫 Tenemos Pago Contra Entrega a todas las ciudades para tu comodidad. Contamos con posibilidad de cambio de talla si de pronto te queda grande o pequeño el producto Converse. converse Los más vendidos Leyendas de la música, el cine y el deporte han presumido de llevar unas Converse ‘All Star’.Converse, la marca que sabe reinv",
+    "evidence_locator": "https://www.conversecolombia.org/",
+    "extracted_at_utc": "2026-04-19T01:17:43.753947+00:00",
+    "status": "verified",
+    "claim_id": "converse_founding_year_1917_https_www_conversecolombia_org"
+  },
+  {
+    "brand_id": "converse",
+    "field_name": "official_websites",
+    "value": [
+      "https://www.converse.com/"
+    ],
+    "normalized_value": [
+      "https://www.converse.com"
+    ],
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Converse%20(brand)",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.8,
+    "evidence_text": "Official websites imported from v1 brand record.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Converse%20(brand)",
+    "extracted_at_utc": "2026-04-19T01:17:43.753986+00:00",
+    "status": "verified",
+    "claim_id": "converse_official_websites_https_www_converse_com_https_en_wikipedia_org_wiki_converse_20_brand"
+  },
+  {
+    "brand_id": "converse",
+    "field_name": "origin_summary",
+    "value": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles.",
+    "normalized_value": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles.",
+    "claim_type": "narrative",
+    "source_url": "https://en.wikipedia.org/wiki/Converse%20(brand)",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Converse ( / ˈ k ɒ n v ər s / ) is an American lifestyle brand that markets, distributes, and licenses footwear , apparel , and accessories . The company was founded by Marquis Mills Converse in 1908 originally as the Converse Rubber Shoe Company in Malden, Massachusetts. It has been acquired by several companies before becoming a subsidiary of Nike, Inc. in 2003. Converse initially produced winterized rubber-soled shoes and boots. During World War II it shifted manufacturing to make footwear for the military. Initially, it was one of the few producers of athletic shoes and dominated the U.S. market, but lost its position in the 1970s as competitors introduced their styles.",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Converse%20(brand)",
+    "extracted_at_utc": "2026-04-19T01:17:43.753994+00:00",
+    "status": "verified",
+    "claim_id": "converse_origin_summary_converse_k_n_v_r_s_is_an_american_lifestyle_brand_that_markets_distributes_and_licenses_footwear_apparel_and_accessories_the_company_was_founded_by_marquis_"
+  },
+  {
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "normalized_value": "{'event_id': 'converse_1908_1940_early_years_1908', 'year': 1908, 'event_type': 'milestone', 'title': '1908–1940: Early years', 'description': 'Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .', 'related_logo_variant_id': None, 'source_refs': ['wikipedia_history']}",
+    "claim_type": "timeline_event",
+    "source_url": "wikipedia_history",
+    "source_type": "v1",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+    "evidence_locator": "wikipedia_history",
+    "extracted_at_utc": "2026-04-19T01:17:43.754013+00:00",
+    "status": "verified",
+    "claim_id": "converse_timeline_event_event_id_converse_1908_1940_early_years_1908_year_1908_event_type_milestone_title_1908_1940_early_years_description_forty_seven_year_old_marquis_mills_conve"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "brand_id": "nike_vision",
+    "field_name": "official_website",
+    "value": "https://www.nikevision.com/",
+    "normalized_value": "https://www.nikevision.com",
+    "claim_type": "identity",
+    "source_url": "https://www.nikevision.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://www.nikevision.com/",
+    "evidence_locator": "https://www.nikevision.com/",
+    "extracted_at_utc": "2026-04-19T01:19:01.269362+00:00",
+    "status": "verified",
+    "claim_id": "nike_vision_official_website_https_www_nikevision_com_https_www_nikevision_com",
+    "supporting_sources": [
+      "https://www.nikevision.com/",
+      "https://www.nikevision.com"
+    ]
+  },
+  {
+    "brand_id": "nike_vision",
+    "field_name": "wikipedia_title",
+    "value": "Nike Vision",
+    "normalized_value": "nike vision",
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Nike Vision",
+    "source_type": "wikipedia",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Nike Vision",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Nike Vision",
+    "extracted_at_utc": "2026-04-19T01:19:01.269381+00:00",
+    "status": "verified",
+    "claim_id": "nike_vision_wikipedia_title_nike_vision_https_en_wikipedia_org_wiki_nike_vision"
+  }
+]

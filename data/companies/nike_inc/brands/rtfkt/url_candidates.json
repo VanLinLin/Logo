@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://rtfkt.com",
+    "title": "Official website",
+    "snippet": "Seed official website from entity resolution.",
+    "role": "official_home",
+    "query": "seed:official",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "rtfkt.com",
+    "score": 15.7,
+    "selection_reason": "role:official_home, type:official, hit:official"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "title": "Nike, Inc.",
+    "snippet": "Boston-based predictive analytics company. In December 2021, Nike purchased RTFKT Studios, a virtual shoe company that makes NFTs. In February 2021, Nike",
+    "role": "wikipedia",
+    "query": "wikipedia:RTFKT",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Takashi_Murakami",
+    "title": "Takashi Murakami",
+    "snippet": "[citation needed] In November 2021 he collaborated with Nike-owned company RTFKT Studios on CloneX avatar projects. In January 2022 he announced resuming",
+    "role": "wikipedia",
+    "query": "wikipedia:RTFKT",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/FEWOCiOUS",
+    "title": "FEWOCiOUS",
+    "snippet": "early 2021. In 2021, FEWOCiOUS also collaborated with the Nike subsidiary RTFKT on an NFT sneaker collection titled “FEWO WORLD Open Edition,” which included",
+    "role": "wikipedia",
+    "query": "wikipedia:RTFKT",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/FN_Meka",
+    "title": "FN Meka",
+    "snippet": "non-fungible tokens (NFTs). In March 2021, FN Meka (in collaboration with RTFKT ) sold a NFT of a \"Lamborghini porta-potty\" for $6,432 on SuperRare. FN Meka",
+    "role": "wikipedia",
+    "query": "wikipedia:RTFKT",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Digital_fashion",
+    "title": "Digital fashion",
+    "snippet": "innovation and sustainability: Tribute Brand, The Fabricant, Auroboros and RTFKT . Once events only attended by selected people, catwalks and showrooms have",
+    "role": "wikipedia",
+    "query": "wikipedia:RTFKT",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  }
+]

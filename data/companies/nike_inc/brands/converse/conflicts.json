@@ -1,0 +1,376 @@
+[
+  {
+    "conflict_id": "converse__official_website__5222826458914456809",
+    "brand_id": "converse",
+    "field_name": "official_website",
+    "verified_value": "https://www.converse.com/",
+    "conflicting_value": "https://www.conversecolombia.org/",
+    "verified_source_url": "https://www.converse.com/",
+    "conflicting_source_url": "https://www.conversecolombia.org/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "https://www.conversecolombia.org/"
+  },
+  {
+    "conflict_id": "converse__official_website__725388636444288986",
+    "brand_id": "converse",
+    "field_name": "official_website",
+    "verified_value": "https://www.converse.com/",
+    "conflicting_value": "https://www.conversecolombia.org/about-3",
+    "verified_source_url": "https://www.converse.com/",
+    "conflicting_source_url": "https://www.conversecolombia.org/about-3",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Converse Colombia | Chuck Taylor"
+  },
+  {
+    "conflict_id": "converse__official_website__5222826458914456809",
+    "brand_id": "converse",
+    "field_name": "official_website",
+    "verified_value": "https://www.converse.com/",
+    "conflicting_value": "https://www.conversecolombia.org/",
+    "verified_source_url": "https://www.converse.com/",
+    "conflicting_source_url": "https://www.conversecolombia.org/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Converse Colombia Oficial"
+  },
+  {
+    "conflict_id": "converse__timeline_event__6004005229030188163",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_1908_1963_1908_logo_change",
+      "year": 1908,
+      "event_type": "logo_change",
+      "title": "Logo update: 1908 – 1963",
+      "description": "The logo features a distinctive and playful design with the word “Converse” written in a casual, hand-drawn style. The text is slightly tilted, giving it a dynamic and informal feel. A unique element of this logo is the incorporation of a star symbol, which replaces the letter “O” in “Converse,” adding a whimsical touch. The entire design is presented in a monochromatic color scheme, typically in black and white, which enhances its versatility and timeless appeal.",
+      "related_logo_variant_id": "converse_1908_1963_1908",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The logo features a distinctive and playful design with the word “Converse” written in a casual, hand-drawn style. The text is slightly tilted, giving it a dynamic and informal feel. A unique element of this logo is the incorporation of a star symbol, which replaces the letter “O” in “Converse,” adding a whimsical touch. The entire design is presented in a monochromatic color scheme, typically in black and white, which enhances its versatility and timeless appeal."
+  },
+  {
+    "conflict_id": "converse__timeline_event__6345814059942366857",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_1941_2001_war_rise_and_bankruptcy_1941",
+      "year": 1941,
+      "event_type": "milestone",
+      "title": "1941–2001: War, rise, and bankruptcy",
+      "description": "When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear, and protective suits for the military. After the war's end, the company resumed production of athletic footwear and chiefly made a high top shoe, in either black or white. In the 1950s and 1960s, Converse promoted an American image with its Converse Basketball Yearbook. Artist Charles Kerins created cover art that celebrated Converse's role in the lives of high school and college athletes. In 1957, Converse came out with a low-cut style of All-Stars. By 1966, the shoe was also available in school colors.",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "When the U.S. entered World War II in 1941, Converse shifted production to manufacturing rubberized footwear, outerwear, and protective suits for the military. After the war's end, the company resumed production of athletic footwear and chiefly made a high top shoe, in either black or white. In the 1950s and 1960s, Converse promoted an American image with its Converse Basketball Yearbook. Artist Charles Kerins created cover art that celebrated Converse's role in the lives of high school and college athletes. In 1957, Converse came out with a low-cut style of All-Stars. By 1966, the shoe was also available in school colors."
+  },
+  {
+    "conflict_id": "converse__timeline_event__2624894777576521450",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_1963_1977_1963_logo_change",
+      "year": 1963,
+      "event_type": "logo_change",
+      "title": "Logo update: 1963 – 1977",
+      "description": "The logo from 1963 featured a “Converse” inscription in the lowercase, placed on the right of the simple black star emblem. It was a modest and minimalist, yet stylish logo, representing a strong modern company. The five-pointed star was also a symbol of excellence and high quality, while the wordmark in delicate letters evoked a sense of friendliness and playfulness, reflecting the character of the brand and its products.",
+      "related_logo_variant_id": "converse_1963_1977_1963",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The logo from 1963 featured a “Converse” inscription in the lowercase, placed on the right of the simple black star emblem. It was a modest and minimalist, yet stylish logo, representing a strong modern company. The five-pointed star was also a symbol of excellence and high quality, while the wordmark in delicate letters evoked a sense of friendliness and playfulness, reflecting the character of the brand and its products."
+  },
+  {
+    "conflict_id": "converse__timeline_event__8996108182956551153",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_1977_2003_1977_logo_change",
+      "year": 1977,
+      "event_type": "logo_change",
+      "title": "Logo update: 1977 – 2003",
+      "description": "The redesign of 1977 brought a new powerful image to the company’s visual identity. The White Star was now placed inside a black square with rounded angles. The emblem was placed above the bold wordmark in all capitals with the letter “N” in the lowercase. The sans-serif typeface of the nameplate is very similar to Display Pump font with its thick modern lines and distinct edges.",
+      "related_logo_variant_id": "converse_1977_2003_1977",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The redesign of 1977 brought a new powerful image to the company’s visual identity. The White Star was now placed inside a black square with rounded angles. The emblem was placed above the bold wordmark in all capitals with the letter “N” in the lowercase. The sans-serif typeface of the nameplate is very similar to Display Pump font with its thick modern lines and distinct edges."
+  },
+  {
+    "conflict_id": "converse__timeline_event__1565589647422064616",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_1977_2003_1977_logo_change",
+      "year": 1977,
+      "event_type": "logo_change",
+      "title": "Logo update: 1977 – 2003",
+      "description": "In the same year, the company creates an additional logo, where the black star is placed on a white background without any framing. The wordmark on its left is written in the same style as in the main logo, but has a white star in the center of the letter “O”. The logo stays with the company for more than 2 years and still can be seen on some of the vintage models of the brand’s shoes.",
+      "related_logo_variant_id": "converse_1977_2003_1977",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "In the same year, the company creates an additional logo, where the black star is placed on a white background without any framing. The wordmark on its left is written in the same style as in the main logo, but has a white star in the center of the letter “O”. The logo stays with the company for more than 2 years and still can be seen on some of the vintage models of the brand’s shoes."
+  },
+  {
+    "conflict_id": "converse__timeline_event__5802582747079450020",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_2002_present_acquisition_by_nike_and_new_headquarters_2002",
+      "year": 2002,
+      "event_type": "milestone",
+      "title": "2002–present: Acquisition by Nike and new headquarters",
+      "description": "In July 2003, Nike paid US$ 309 million to acquire Converse. In January 2013, Converse announced plans for a new headquarters building. It was constructed near North Station in downtown Boston, on the Lovejoy Wharf , as part of a site overhaul and restoration of public waterfront access. The 10-story 214,000-square-foot (19,900 m 2 ) office building includes a permanent music recording studio, 5,000-square-foot (460 m 2 ) gym with separate yoga studio, and a 3,500-square-foot (330 m 2 ) retail store.",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "In July 2003, Nike paid US$ 309 million to acquire Converse. In January 2013, Converse announced plans for a new headquarters building. It was constructed near North Station in downtown Boston, on the Lovejoy Wharf , as part of a site overhaul and restoration of public waterfront access. The 10-story 214,000-square-foot (19,900 m 2 ) office building includes a permanent music recording studio, 5,000-square-foot (460 m 2 ) gym with separate yoga studio, and a 3,500-square-foot (330 m 2 ) retail store."
+  },
+  {
+    "conflict_id": "converse__timeline_event__6249711820224593992",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_2003_2007_2003_logo_change",
+      "year": 2003,
+      "event_type": "logo_change",
+      "title": "Logo update: 2003 – 2007",
+      "description": "In 2003 the logo was redesigned again. The star symbol was now enclosed in a thick black circle, with a lot of white space inside. It looked fresh and light, yet powerful and solid. The inscription still uses all capital letters, except for “N”, and was executed in a similar style as the one from the previous logo. The lettering was written in a modern and strong sans-serif typeface, which is very close to Zoria Bold font.",
+      "related_logo_variant_id": "converse_2003_2007_2003",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "In 2003 the logo was redesigned again. The star symbol was now enclosed in a thick black circle, with a lot of white space inside. It looked fresh and light, yet powerful and solid. The inscription still uses all capital letters, except for “N”, and was executed in a similar style as the one from the previous logo. The lettering was written in a modern and strong sans-serif typeface, which is very close to Zoria Bold font."
+  },
+  {
+    "conflict_id": "converse__timeline_event__8774537008881489342",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_2003_2007_2003_logo_change",
+      "year": 2003,
+      "event_type": "logo_change",
+      "title": "Logo update: 2003 – 2007",
+      "description": "The additional logo featured an enlarged black star without any frames, and the wordmark under it, executed in a bolder typeface.",
+      "related_logo_variant_id": "converse_2003_2007_2003",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The additional logo featured an enlarged black star without any frames, and the wordmark under it, executed in a bolder typeface."
+  },
+  {
+    "conflict_id": "converse__timeline_event__2168187120946172803",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_2007_2011_2007_logo_change",
+      "year": 2007,
+      "event_type": "logo_change",
+      "title": "Logo update: 2007 – 2011",
+      "description": "In 2007 the company starts using the version of the logo, which was designed in the early 1970s by Jim Labadini. It was a black star, placed near the chevron, pointing right. It was a symbol of progress and energy, which stayed with the brand for four years. As for the wordmark, it was placed under the emblem and executed in the same style as the previous versions.",
+      "related_logo_variant_id": "converse_2007_2011_2007",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "In 2007 the company starts using the version of the logo, which was designed in the early 1970s by Jim Labadini. It was a black star, placed near the chevron, pointing right. It was a symbol of progress and energy, which stayed with the brand for four years. As for the wordmark, it was placed under the emblem and executed in the same style as the previous versions."
+  },
+  {
+    "conflict_id": "converse__timeline_event__1582566093678996732",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_2011_2017_2011_logo_change",
+      "year": 2011,
+      "event_type": "logo_change",
+      "title": "Logo update: 2011 – 2017",
+      "description": "The additional logo from 1977 comes back to the company’s visual identity in 2011. The black wordmark with a white star, placed inside the letter “O” is now the main logo of the brand. The strong signature typeface and iconic star symbol — a combination, which is instantly recognizable all over the globe. This logo stayed with the brand for another six years and still can be seen on some models and printables.",
+      "related_logo_variant_id": "converse_2011_2017_2011",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The additional logo from 1977 comes back to the company’s visual identity in 2011. The black wordmark with a white star, placed inside the letter “O” is now the main logo of the brand. The strong signature typeface and iconic star symbol — a combination, which is instantly recognizable all over the globe. This logo stayed with the brand for another six years and still can be seen on some models and printables."
+  },
+  {
+    "conflict_id": "converse__timeline_event__6523821071415872207",
+    "brand_id": "converse",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "converse_1908_1940_early_years_1908",
+      "year": 1908,
+      "event_type": "milestone",
+      "title": "1908–1940: Early years",
+      "description": "Forty-seven-year-old Marquis Mills Converse, a manager at a footwear manufacturing firm, opened the Converse Rubber Shoe Company in February 1908, in Malden, Massachusetts . The company was a rubber shoe manufacturer, and its early inventory included winterized rubber-soled footwear, galoshes , tennis shoes, and some non-footwear items like automobile tires. In the summer of 1916, the Converse basketball line was established; by 1917 the Converse All-Star basketball shoe was introduced and quickly became successful during World War I and the Spanish flu .",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "converse_2017_today_2017_logo_change",
+      "year": 2017,
+      "event_type": "logo_change",
+      "title": "Logo update: 2017 – Today",
+      "description": "The redesign of 2017 is a mixture of the emblem from the 1970s and the wordmark from the 2010s. The star with a chevron is back to the Converse visual identity, while the iconic lettering was replaced by a completely new style. The inscription is now written in all capitals of the sans-serif typeface, which is close to Typold Extended Black font. The letters have enough space between each other in order to create a sense of freshness and light.",
+      "related_logo_variant_id": "converse_2017_today_2017",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "wikipedia_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The redesign of 2017 is a mixture of the emblem from the 1970s and the wordmark from the 2010s. The star with a chevron is back to the Converse visual identity, while the iconic lettering was replaced by a completely new style. The inscription is now written in all capitals of the sans-serif typeface, which is close to Typold Extended Black font. The letters have enough space between each other in order to create a sense of freshness and light."
+  }
+]

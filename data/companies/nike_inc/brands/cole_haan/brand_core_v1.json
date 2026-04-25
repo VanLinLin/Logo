@@ -1,0 +1,211 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-19T01:18:40.849802+00:00",
+    "mode": "strict",
+    "query": "Cole Haan",
+    "brand_entity": {
+      "brand_id": "cole_haan",
+      "canonical_name": "Cole Haan",
+      "display_name": "Cole Haan",
+      "aliases": [],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1928,
+        "date": null,
+        "location_text": null,
+        "location_country": "United States",
+        "founders": []
+      },
+      "headquarters": {
+        "location_text": "Greenland",
+        "country": "United States"
+      },
+      "ownership": {
+        "parent_company": "Nike",
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [],
+        "product_categories": [],
+        "target_markets": [],
+        "main_products_or_services": []
+      },
+      "history": {
+        "brand_summary": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+        "growth_story_summary": "",
+        "key_milestones": []
+      },
+      "brand_identity": {
+        "official_colors": [
+          "black"
+        ],
+        "slogans": [],
+        "official_websites": [
+          "https://www.colehaan.com/"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q4356504",
+        "wikipedia_title": "Cole Haan",
+        "mode": "strict",
+        "brand_root": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_data/cole_haan",
+        "schema_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_data/cole_haan/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_data/cole_haan/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_data/cole_haan/assets/support",
+        "documents_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_data/cole_haan/assets/support/documents",
+        "discovered_images_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_data/cole_haan/assets/support/discovered_images",
+        "search_provider": null,
+        "search_languages": [],
+        "official_domains": [],
+        "source_policy": {
+          "allowed_source_types": [
+            "official",
+            "official_subpage",
+            "official_document",
+            "wikipedia",
+            "wikidata",
+            "logo_history",
+            "reference",
+            "pdf"
+          ],
+          "blocked_source_types": [
+            "forum",
+            "social",
+            "news",
+            "video",
+            "job",
+            "marketplace",
+            "blocked"
+          ]
+        },
+        "secondary_discovery_depth": 0,
+        "selected_official_url": "https://www.colehaan.com/",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Cole%20Haan",
+        "selected_logo_history_url": "https://1000logos.net/cole-haan-logo/",
+        "logo_history_extraction_backend": "heuristic",
+        "search_queries": [],
+        "candidate_results": [],
+        "selected_secondary_urls": [],
+        "selected_secondary_candidates": [],
+        "secondary_candidate_results": [],
+        "secondary_page_summaries": [],
+        "document_candidates": [],
+        "document_summaries": [],
+        "image_candidates": [],
+        "image_asset_summaries": [],
+        "image_candidate_pool": 18,
+        "image_validation_mode": "auto",
+        "image_validation_provider": "ollama/qwen3.5:27b",
+        "modality_inventory": {
+          "html_pages": 2,
+          "documents": 0,
+          "images": 0
+        },
+        "comparison_results": {},
+        "logo_history_image_urls": [],
+        "downloaded_asset_files": [],
+        "support_files": [],
+        "logo_llm_provider": null,
+        "logo_llm_comparison": {},
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Cole%20Haan",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Cole_Haan#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](https://en.wiki",
+            "markdown_length": 42837,
+            "error": null
+          },
+          {
+            "url": "https://1000logos.net/cole-haan-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![](https://1000logos.net/cole-haan-logo/) ![](https://1000logos.net/cole-haan-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/cole-haan-logo/) ![](https://1000logos.net/cole-haan-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/cole-haan-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/cole-haan-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/cole-haan-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/cole-haan-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/cole-haan-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000logos.net",
+            "markdown_length": 12952,
+            "error": null
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Cole%20Haan",
+          "https://1000logos.net/cole-haan-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "cole_haan_2014_today_2014",
+        "brand_id": "cole_haan",
+        "variant_name": "2014 – Today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 2014,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [
+            "black"
+          ],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "cole_haan_2014_today_2014_logo_change",
+        "year": 2014,
+        "event_type": "logo_change",
+        "title": "Logo update: 2014 – Today",
+        "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+        "related_logo_variant_id": "cole_haan_2014_today_2014",
+        "source_refs": [
+          "logo_history"
+        ]
+      }
+    ],
+    "product_lines": [],
+    "matched": true
+  }
+]

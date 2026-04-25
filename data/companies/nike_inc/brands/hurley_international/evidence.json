@@ -1,0 +1,74 @@
+[
+  {
+    "evidence_id": "hurley_international__official_website__https___www_hurley_com",
+    "entity_type": "brand_entity",
+    "entity_id": "hurley_international",
+    "field_path": "official_websites",
+    "claim_text": "https://www.hurley.com/",
+    "source_id": "resolved_official_website",
+    "evidence_text": "https://www.hurley.com/",
+    "evidence_locator": "https://www.hurley.com/",
+    "confidence": 0.8,
+    "verification_status": "auto"
+  },
+  {
+    "evidence_id": "hurley_international__selected_source__official_about__https___www_hurley_com_pages_about_world_of_hurley",
+    "entity_type": "brand_source_selection",
+    "entity_id": "hurley_international",
+    "field_path": "selected_sources.official_about",
+    "claim_text": "https://www.hurley.com/pages/about-world-of-hurley",
+    "source_id": "official",
+    "evidence_text": "WORLD OF HURLEY",
+    "evidence_locator": "https://www.hurley.com/pages/about-world-of-hurley",
+    "confidence": 0.7849999999999999,
+    "verification_status": "allow"
+  },
+  {
+    "evidence_id": "hurley_international__selected_source__official_home__https___www_hurley_com",
+    "entity_type": "brand_source_selection",
+    "entity_id": "hurley_international",
+    "field_path": "selected_sources.official_home",
+    "claim_text": "https://www.hurley.com/",
+    "source_id": "official",
+    "evidence_text": "Official website",
+    "evidence_locator": "https://www.hurley.com/",
+    "confidence": 0.7849999999999999,
+    "verification_status": "allow"
+  },
+  {
+    "evidence_id": "hurley_international__selected_source__wikipedia__https___en_wikipedia_org_wiki_hurley_international",
+    "entity_type": "brand_source_selection",
+    "entity_id": "hurley_international",
+    "field_path": "selected_sources.wikipedia",
+    "claim_text": "https://en.wikipedia.org/wiki/Hurley_International",
+    "source_id": "wikipedia",
+    "evidence_text": "Hurley International",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Hurley_International",
+    "confidence": 0.71,
+    "verification_status": "allow"
+  },
+  {
+    "evidence_id": "hurley_international__source_packet__https___www_hurley_com",
+    "entity_type": "brand_source_packet",
+    "entity_id": "hurley_international",
+    "field_path": "source_packets.official_home.summary",
+    "claim_text": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living.",
+    "source_id": "official",
+    "evidence_text": "Surf, skate, and streetwear inspired by beach culture. Shop Hurley men’s and women’s apparel, boardshorts, tees, and hoodies built for movement, inspired by Southern California living.",
+    "evidence_locator": "https://www.hurley.com/",
+    "confidence": 0.7849999999999999,
+    "verification_status": "allow"
+  },
+  {
+    "evidence_id": "hurley_international__source_packet__https___en_wikipedia_org_wiki_hurley_international",
+    "entity_type": "brand_source_packet",
+    "entity_id": "hurley_international",
+    "field_path": "source_packets.wikipedia.summary",
+    "claim_text": "Hurley, Inc. is an American company that sells clothes and accessories marketed towards surfing and swimming. Established in 1979 as a distributor for Billabong clothing in the United States, Hurley was sold to Nike, Inc. in 2002 for an undisclosed price and then to Bluestar Alliance LLC in 2019 for an undisclosed price. [ 4 ] [ 5 ] Products sold include clothing, swimsuits, wetsuits, flip-flops (sandals), bags and backpacks. Hurley was founded in 1979 by 24-year-old Bob Hurley (along with partner Bob Rowland and Business Manager Joe Knoernschild) as \"Hurley Surfboards//International Pro Designs\" (I.P.D.). Hurley worked for five years as a surf board shaper for various companies; including Lightning Bolt; Wind-an-Sea and Wave Tools. While making surfboards in Southern California, Hurley licensed the U.S. rights to the up-and-coming Australian surf brand Billabong , and formed Billabong USA in 1983. [ 6 ] Founding partners in Billabong USA besides Hurley were Bob Rowland (General Partners), and as limited partners Chip Rowland, Mike Ochsner, Joe Knoernschild, Tom Fletcher and Bill Hurley. By the mid-1980s, Billabong USA was doing well. [ citation needed ]",
+    "source_id": "wikipedia",
+    "evidence_text": "Hurley, Inc. is an American company that sells clothes and accessories marketed towards surfing and swimming. Established in 1979 as a distributor for Billabong clothing in the United States, Hurley was sold to Nike, Inc. in 2002 for an undisclosed price and then to Bluestar Alliance LLC in 2019 for an undisclosed price. [ 4 ] [ 5 ] Products sold include clothing, swimsuits, wetsuits, flip-flops (sandals), bags and backpacks. Hurley was founded in 1979 by 24-year-old Bob Hurley (along with partner Bob Rowland and Business Manager Joe Knoernschild) as \"Hurley Surfboards//International Pro Designs\" (I.P.D.). Hurley worked for five years as a surf board shaper for various companies; including Lightning Bolt; Wind-an-Sea and Wave Tools. While making surfboards in Southern California, Hurley licensed the U.S. rights to the up-and-coming Australian surf brand Billabong , and formed Billabong USA in 1983. [ 6 ] Founding partners in Billabong USA besides Hurley were Bob Rowland (General Partners), and as limited partners Chip Rowland, Mike Ochsner, Joe Knoernschild, Tom Fletcher and Bill Hurley. By the mid-1980s, Billabong USA was doing well. [ citation needed ]",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Hurley_International",
+    "confidence": 0.71,
+    "verification_status": "allow"
+  }
+]

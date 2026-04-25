@@ -1,0 +1,22 @@
+[
+  {
+    "role": "official_home",
+    "url": "https://rtfkt.com",
+    "title": "Official website",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 15.7,
+    "selection_reason": "role:official_home, type:official, hit:official",
+    "query": "seed:official"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "title": "Nike, Inc.",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "wikipedia:RTFKT"
+  }
+]

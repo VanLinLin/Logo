@@ -1,0 +1,68 @@
+[
+  {
+    "conflict_id": "cole_haan__official_website__1241807473021539919",
+    "brand_id": "cole_haan",
+    "field_name": "official_website",
+    "verified_value": "https://www.colehaan.com/",
+    "conflicting_value": "https://www.colehaan.com/pages/brand-protection",
+    "verified_source_url": "https://www.colehaan.com/",
+    "conflicting_source_url": "https://www.colehaan.com/pages/brand-protection",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Brand Protection – Cole Haan"
+  },
+  {
+    "conflict_id": "cole_haan__founding_year__2239980443637012222",
+    "brand_id": "cole_haan",
+    "field_name": "founding_year",
+    "verified_value": 2026,
+    "conflicting_value": 1928,
+    "verified_source_url": "https://www.colehaan.com/",
+    "conflicting_source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Cole Haan - Wikipedia Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ] The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Roo"
+  },
+  {
+    "conflict_id": "cole_haan__founding_year__2239980443637012222",
+    "brand_id": "cole_haan",
+    "field_name": "founding_year",
+    "verified_value": 2026,
+    "conflicting_value": 1928,
+    "verified_source_url": "https://www.colehaan.com/",
+    "conflicting_source_url": "https://1000logos.net/cole-haan-logo/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Cole Haan Logo and symbol, meaning, history, PNG, brand The American footwear and accessory company Cole Haan is renowned for producing high-end purses, shoes, and other leather goods. It is especially well-known for combining traditional designs with advanced technology to improve footwear comfort and functionality. In recent years, the business has also prioritized using eco-friendly materials and sustainable production methods. The company has made a name for itself in the highly competitive "
+  },
+  {
+    "conflict_id": "cole_haan__official_website__1241807473021539919",
+    "brand_id": "cole_haan",
+    "field_name": "official_website",
+    "verified_value": "https://www.colehaan.com/",
+    "conflicting_value": "https://www.colehaan.com/pages/brand-protection",
+    "verified_source_url": "https://www.colehaan.com/",
+    "conflicting_source_url": "https://www.colehaan.com/pages/brand-protection",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Brand Protection – Cole Haan"
+  },
+  {
+    "conflict_id": "cole_haan__official_website__459157737886369845",
+    "brand_id": "cole_haan",
+    "field_name": "official_website",
+    "verified_value": "https://www.colehaan.com/",
+    "conflicting_value": "https://www.colehaan.com/pages/about-us",
+    "verified_source_url": "https://www.colehaan.com/",
+    "conflicting_source_url": "https://www.colehaan.com/pages/about-us",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "About Us | Cole Haan"
+  },
+  {
+    "conflict_id": "cole_haan__founding_year__2239980443637012222",
+    "brand_id": "cole_haan",
+    "field_name": "founding_year",
+    "verified_value": 2026,
+    "conflicting_value": 1928,
+    "verified_source_url": "https://www.colehaan.com/",
+    "conflicting_source_url": "https://www.colehaan.com/pages/about-us",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "About Us | Cole Haan As one of America’s time-honored footwear and accessories brands, we have remained rooted in craftsmanship, design and comfort since 1928. But that’s not what makes us iconic. For nearly 100 years, we’ve disrupted the industry; creating innovations in footwear that responded to changing American lives and reshaped the category. Yes, we honor the established, but it’s our irresistible urge to challenge convention that defines us. We believe traditions begin with the audacity "
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "url": "https://www.colehaan.com/",
+    "title": "Official website",
+    "snippet": "Seed official website from entity resolution.",
+    "role": "official_home",
+    "query": "seed:official",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.colehaan.com",
+    "score": 15.7,
+    "selection_reason": "role:official_home, type:official, hit:official"
+  },
+  {
+    "url": "https://www.colehaan.com/pages/brand-protection",
+    "title": "Brand Protection",
+    "snippet": "Discovered from official site navigation.",
+    "role": "official_about",
+    "query": "generated:official_site_navigation",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.colehaan.com",
+    "score": 15.7,
+    "selection_reason": "role:official_about, type:official, hit:brand"
+  },
+  {
+    "url": "https://www.colehaan.com/pages/about-us",
+    "title": "About Cole Haan",
+    "snippet": "Discovered from official site navigation.",
+    "role": "official_about",
+    "query": "generated:official_site_navigation",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "domain": "www.colehaan.com",
+    "score": 15.7,
+    "selection_reason": "role:official_about, type:official, hit:about"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Cole_Haan",
+    "title": "Cole Haan",
+    "snippet": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois, the company has evolved",
+    "role": "wikipedia",
+    "query": "wikipedia:Cole Haan",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/G-III_Apparel_Group",
+    "title": "G-III Apparel Group",
+    "snippet": "and cloth outerwear and leather apparel bearing the Cole - Haan label. This is the license for Cole - Haan , which makes men's and women's footwear and accessories",
+    "role": "wikipedia",
+    "query": "wikipedia:Cole Haan",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "title": "Nike, Inc.",
+    "snippet": "Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan , Umbro, and Hurley International. In addition to manufacturing sportswear",
+    "role": "wikipedia",
+    "query": "wikipedia:Cole Haan",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Tim_Cook",
+    "title": "Tim Cook",
+    "snippet": "v t e Nike, Inc. Subsidiaries Current Converse Former Bauer Cole Haan Hurley Starter Umbro Brands Air Jordan Jumpman logo Nike By You Nike Grind Nike",
+    "role": "wikipedia",
+    "query": "wikipedia:Cole Haan",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Salehe_Bembury",
+    "title": "Salehe Bembury",
+    "snippet": "and men's footwear at Versace. Bembury previously designed at Yeezy and Cole Haan . Bembury was born c. 1986 and raised in Tribeca, New York. He attended",
+    "role": "wikipedia",
+    "query": "wikipedia:Cole Haan",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "domain": "en.wikipedia.org",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia"
+  },
+  {
+    "url": "https://1000logos.net/cole-haan-logo/",
+    "title": "Cole Haan logo history",
+    "snippet": "Generated alias candidate for logo-history sites.",
+    "role": "logo_history",
+    "query": "generated:logo_history_alias",
+    "source_type": "logo_history",
+    "trust_policy": "allow",
+    "domain": "1000logos.net",
+    "score": 13.9,
+    "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history"
+  }
+]

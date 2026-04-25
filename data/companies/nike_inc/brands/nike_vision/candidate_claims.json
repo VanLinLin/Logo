@@ -1,0 +1,50 @@
+[
+  {
+    "brand_id": "nike_vision",
+    "field_name": "origin_summary",
+    "value": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability.",
+    "normalized_value": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability.",
+    "claim_type": "narrative",
+    "source_url": "https://www.nikevision.com/",
+    "source_type": "official",
+    "source_tier": "review",
+    "confidence": 0.45,
+    "evidence_text": "Shop sports sunglasses & athletic eyewear by Nike Vision. Our advanced frames & lenses are trusted by world-class athletes for performance & durability.",
+    "evidence_locator": "https://www.nikevision.com/",
+    "extracted_at_utc": "2026-04-19T01:19:01.269400+00:00",
+    "status": "pending",
+    "claim_id": "nike_vision_origin_summary_shop_sports_sunglasses_athletic_eyewear_by_nike_vision_our_advanced_frames_lenses_are_trusted_by_world_class_athletes_for_performance_durability_https_ww"
+  },
+  {
+    "brand_id": "nike_vision",
+    "field_name": "origin_summary",
+    "value": "Nike Vision is a sub-company of the Nike corporation which produces prescription eyewear and sunglasses. [ 1 ] However products can no longer be purchased directly through the Nike Vision website. Its site now serves as a showcase for Nike sunglasses and eyeglasses. [ 2 ]",
+    "normalized_value": "Nike Vision is a sub-company of the Nike corporation which produces prescription eyewear and sunglasses. [ 1 ] However products can no longer be purchased directly through the Nike Vision website. Its site now serves as a showcase for Nike sunglasses and eyeglasses. [ 2 ]",
+    "claim_type": "narrative",
+    "source_url": "https://en.wikipedia.org/wiki/Nike_Vision",
+    "source_type": "wikipedia",
+    "source_tier": "review",
+    "confidence": 0.45,
+    "evidence_text": "Nike Vision is a sub-company of the Nike corporation which produces prescription eyewear and sunglasses. [ 1 ] However products can no longer be purchased directly through the Nike Vision website. Its site now serves as a showcase for Nike sunglasses and eyeglasses. [ 2 ]",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Nike_Vision",
+    "extracted_at_utc": "2026-04-19T01:19:01.269410+00:00",
+    "status": "pending",
+    "claim_id": "nike_vision_origin_summary_nike_vision_is_a_sub_company_of_the_nike_corporation_which_produces_prescription_eyewear_and_sunglasses_1_however_products_can_no_longer_be_purchased_dir"
+  },
+  {
+    "brand_id": "nike_vision",
+    "field_name": "origin_summary",
+    "value": "Product matches update in the panel below as you type. Press Enter to open the full search page with your query. Introducing the latest Nike Show X, engineered for baseball and built to perform at the highest level. The Legacy Collection lives up to its name by reimagining some of our bestselling, fan-favorite shapes, updated with a fresh, modern twist.",
+    "normalized_value": "Product matches update in the panel below as you type. Press Enter to open the full search page with your query. Introducing the latest Nike Show X, engineered for baseball and built to perform at the highest level. The Legacy Collection lives up to its name by reimagining some of our bestselling, fan-favorite shapes, updated with a fresh, modern twist.",
+    "claim_type": "narrative",
+    "source_url": "https://www.nikevision.com",
+    "source_type": "official",
+    "source_tier": "review",
+    "confidence": 0.45,
+    "evidence_text": "Product matches update in the panel below as you type. Press Enter to open the full search page with your query. Introducing the latest Nike Show X, engineered for baseball and built to perform at the highest level. The Legacy Collection lives up to its name by reimagining some of our bestselling, fan-favorite shapes, updated with a fresh, modern twist.",
+    "evidence_locator": "https://www.nikevision.com",
+    "extracted_at_utc": "2026-04-19T01:19:01.269433+00:00",
+    "status": "pending",
+    "claim_id": "nike_vision_origin_summary_product_matches_update_in_the_panel_below_as_you_type_press_enter_to_open_the_full_search_page_with_your_query_introducing_the_latest_nike_show_x_enginee"
+  }
+]

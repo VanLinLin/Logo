@@ -1,0 +1,18 @@
+{
+  "schema_version": "logo_schema_v2_company_core",
+  "company_entity": {
+    "company_id": "nike_inc",
+    "canonical_name": "Nike, Inc.",
+    "display_name": "Nike, Inc.",
+    "wikidata_id": "Q483915",
+    "wikipedia_title": "Nike,_Inc.",
+    "official_websites": [
+      "https://www.nike.com/"
+    ],
+    "company_summary": null,
+    "review": {
+      "status": "seeded",
+      "confidence": null
+    }
+  }
+}

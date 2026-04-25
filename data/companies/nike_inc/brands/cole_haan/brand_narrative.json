@@ -1,0 +1,43 @@
+{
+  "brand_id": "cole_haan",
+  "origin_story_summary": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire .",
+  "founding_purpose_summary": "Authentic Cole Haan products are available only in our Cole Haan stores, Cole Haan outlet stores, and at colehaan.com. You can also find our products in select authorized department stores and specialty retailers. There are many fake websites mirroring the look and feel of official Cole Haan websites or create the impression that they belong to Cole Haan or our official distributors. There are also fake social media pages and ads on social media linking to these fake sites. Many of the websites copy photos and content directly from our official website. They sell counterfeit product, but often they don’t ship any product after you have paid and are then used to obtain your credit card information and your personal information. Cole Haan does not have an online outlet website, nor do our international distributors. Cole Haan does not announce store closures or liquidation sales on social media.",
+  "mission_or_positioning_summary": "American footwear company",
+  "history_timeline": [
+    {
+      "event_id": "cole_haan_2014_today_2014_logo_change",
+      "year": 2014,
+      "event_type": "logo_change",
+      "title": "Logo update: 2014 – Today",
+      "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+      "related_logo_variant_id": "cole_haan_2014_today_2014",
+      "source_refs": [
+        "logo_history"
+      ]
+    }
+  ],
+  "key_milestones": [
+    {
+      "event_id": "cole_haan_2014_today_2014_logo_change",
+      "year": 2014,
+      "event_type": "logo_change",
+      "title": "Logo update: 2014 – Today",
+      "description": "The updated logo is even more minimalistic and no longer has any graphic or decorative elements. It is just the name printed in all caps. The font was changed to a bold sans-serif font that created an image of a strong and respectable brand. The company preserved the black color palette, though. The logo reflected their emphasis on comfort and style, while still featuring classic designs that appeal to a sophisticated, fashion-conscious audience.",
+      "related_logo_variant_id": "cole_haan_2014_today_2014",
+      "source_refs": [
+        "logo_history"
+      ]
+    }
+  ],
+  "narrative_sources": [
+    "https://en.wikipedia.org/wiki/Cole%20Haan",
+    "https://www.colehaan.com/pages/brand-protection",
+    "https://www.colehaan.com/",
+    "https://en.wikipedia.org/wiki/Cole_Haan",
+    "https://1000logos.net/cole-haan-logo/"
+  ],
+  "review": {
+    "status": "auto_generated",
+    "confidence": 0.6
+  }
+}

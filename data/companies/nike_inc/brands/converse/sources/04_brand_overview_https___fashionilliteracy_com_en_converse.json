@@ -1,0 +1,94 @@
+{
+  "role": "brand_overview",
+  "url": "https://fashionilliteracy.com/en/converse/",
+  "source_type": "reference",
+  "trust_policy": "review",
+  "score": 4.9,
+  "title": "The History of Converse: 17 Facts About All Star Sneakers - Fashion illiteracy",
+  "meta_description": "Converse All Star origins, their rise to classic status, the brand's bankruptcies, and its current global standing.",
+  "headings": [
+    "The History of Converse: 17 Facts About All Star Sneakers",
+    "The Company Opened in 1908",
+    "The First Products Were Galoshes",
+    "All Star Sneakers Debuted in 1917",
+    "Chuck Taylor: The Face of the Franchise",
+    "The First Bankruptcy in 1929",
+    "Converse Produced Military Boots During WWII",
+    "All Stars Were the Primary Choice for the NBA"
+  ],
+  "summary": "Converse sneakers are among the most recognizable and popular shoes in the world. The iconic All Star model has become a true classic—timeless, versatile, and stylish enough to complement any mood or outfit. The brand’s journey has been anything but simple. From weathering periods of decline to filing for bankruptcy twice, Converse has evolved from a niche basketball shoe into a global fashion powerhouse. The editors at Fashion Illiteracy have compiled 17 fascinating facts from the storied history of Converse. The founder, Marquis Converse, previously worked as a manager at a Boston shoe factory. He decided to open his own manufacturing facility in Malden, Massachusetts, naming it the Converse Rubber Shoe Company. Production officially began in 1909.",
+  "paragraphs": [
+    "Converse sneakers are among the most recognizable and popular shoes in the world. The iconic All Star model has become a true classic—timeless, versatile, and stylish enough to complement any mood or outfit.",
+    "The brand’s journey has been anything but simple. From weathering periods of decline to filing for bankruptcy twice, Converse has evolved from a niche basketball shoe into a global fashion powerhouse. The editors at Fashion Illiteracy have compiled 17 fascinating facts from the storied history of Converse.",
+    "The founder, Marquis Converse, previously worked as a manager at a Boston shoe factory. He decided to open his own manufacturing facility in Malden, Massachusetts, naming it the Converse Rubber Shoe Company. Production officially began in 1909.",
+    "In its early years, the company specialized in rubber-soled winter footwear, including galoshes. They even produced car tires. Production ramped up quickly; within two years, the factory was churning out 4,000 pairs of shoes a day.",
+    "In 1916, Converse turned its attention to performance footwear for basketball. By 1917, they introduced the All Star—the model that remains the flagship of their lineup to this day.",
+    "Charles Taylor, a player for the Akron Firestones, began wearing “Converse” on the court. In 1918, he received a promotional pair as a gift, and by the 1920s, he became an official partner of the brand. In 1932, his signature was added to the ankle patch, and the model was officially named the Chuck Taylor All Star."
+  ],
+  "timeline_candidates": [
+    {
+      "year": 1908,
+      "title": "The Company Opened in 1908",
+      "description": "The Company Opened in 1908",
+      "event_type": "historical_note",
+      "source_url": "https://fashionilliteracy.com/en/converse/",
+      "source_kind": "source_packet",
+      "sort_key": 190801
+    },
+    {
+      "year": 1909,
+      "title": "The founder, Marquis Converse, previously worked as a manager at a Boston shoe factory. He decided to open his own manuf",
+      "description": "The founder, Marquis Converse, previously worked as a manager at a Boston shoe factory. He decided to open his own manufacturing facility in Malden, Massachusetts, naming it the Converse Rubber Shoe Company. Production officially began in 1909.",
+      "event_type": "brand_milestone",
+      "source_url": "https://fashionilliteracy.com/en/converse/",
+      "source_kind": "source_packet",
+      "sort_key": 190912
+    },
+    {
+      "year": 1916,
+      "title": "In 1916, Converse turned its attention to performance footwear for basketball. By 1917, they introduced the All Star—the",
+      "description": "In 1916, Converse turned its attention to performance footwear for basketball. By 1917, they introduced the All Star—the model that remains the flagship of their lineup to this day.",
+      "event_type": "brand_milestone",
+      "source_url": "https://fashionilliteracy.com/en/converse/",
+      "source_kind": "source_packet",
+      "sort_key": 191614
+    },
+    {
+      "year": 1917,
+      "title": "All Star Sneakers Debuted in 1917",
+      "description": "All Star Sneakers Debuted in 1917",
+      "event_type": "historical_note",
+      "source_url": "https://fashionilliteracy.com/en/converse/",
+      "source_kind": "source_packet",
+      "sort_key": 191703
+    },
+    {
+      "year": 1918,
+      "title": "Charles Taylor, a player for the Akron Firestones, began wearing “Converse” on the court. In 1918, he received a promoti",
+      "description": "Charles Taylor, a player for the Akron Firestones, began wearing “Converse” on the court. In 1918, he received a promotional pair as a gift, and by the 1920s, he became an official partner of the brand. In 1932, his signature was added to the ankle patch, and the model was officially named the Chuck Taylor All Star.",
+      "event_type": "historical_note",
+      "source_url": "https://fashionilliteracy.com/en/converse/",
+      "source_kind": "source_packet",
+      "sort_key": 191815
+    },
+    {
+      "year": 1929,
+      "title": "The First Bankruptcy in 1929",
+      "description": "The First Bankruptcy in 1929",
+      "event_type": "historical_note",
+      "source_url": "https://fashionilliteracy.com/en/converse/",
+      "source_kind": "source_packet",
+      "sort_key": 192905
+    },
+    {
+      "year": 1929,
+      "title": "Despite their popularity among athletes, the Great Depression and other economic pressures forced the company into bankr",
+      "description": "Despite their popularity among athletes, the Great Depression and other economic pressures forced the company into bankruptcy in 1929. The brand changed hands several times before being purchased by the Stone family, who successfully stabilized the firm for several decades.",
+      "event_type": "historical_note",
+      "source_url": "https://fashionilliteracy.com/en/converse/",
+      "source_kind": "source_packet",
+      "sort_key": 192916
+    }
+  ],
+  "fetched_at_utc": "2026-04-19T01:17:37.693657+00:00"
+}

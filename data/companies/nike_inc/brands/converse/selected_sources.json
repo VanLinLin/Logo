@@ -1,0 +1,72 @@
+[
+  {
+    "role": "official_about",
+    "url": "https://www.conversecolombia.org/about-3",
+    "title": "Política",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 15.7,
+    "selection_reason": "role:official_about, type:official, hit:about",
+    "query": "generated:official_site_navigation"
+  },
+  {
+    "role": "official_home",
+    "url": "https://www.converse.com/",
+    "title": "Official website",
+    "source_type": "official",
+    "trust_policy": "allow",
+    "score": 15.7,
+    "selection_reason": "role:official_home, type:official, hit:official",
+    "query": "seed:official"
+  },
+  {
+    "role": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Converse_(brand)",
+    "title": "Converse (brand) - Wikipedia",
+    "source_type": "wikipedia",
+    "trust_policy": "allow",
+    "score": 14.2,
+    "selection_reason": "role:wikipedia, type:wikipedia, hit:wikipedia",
+    "query": "Converse wikipedia"
+  },
+  {
+    "role": "logo_history",
+    "url": "https://1000logos.net/converse-logo/",
+    "title": "Converse logo history",
+    "source_type": "logo_history",
+    "trust_policy": "allow",
+    "score": 13.9,
+    "selection_reason": "role:logo_history, type:logo_history, hit:logo, hit:history",
+    "query": "generated:logo_history_alias"
+  },
+  {
+    "role": "brand_overview",
+    "url": "https://fashionilliteracy.com/en/converse/",
+    "title": "The History of Converse: 17 Facts About All Star Sneakers",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 4.9,
+    "selection_reason": "role:brand_overview, type:reference, hit:brand, hit:history",
+    "query": "Converse brand history"
+  },
+  {
+    "role": "founding_purpose",
+    "url": "https://wearablyweird.com/converse-history-guide-timeline-faqs/",
+    "title": "Converse History Guide & Timeline (FAQs) - Wearably Weird",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 4.9,
+    "selection_reason": "role:founding_purpose, type:reference, hit:history, hit:story",
+    "query": "Converse founding purpose brand history"
+  },
+  {
+    "role": "official_history",
+    "url": "https://www.company-histories.com/Converse-Inc-Company-History.html",
+    "title": "Converse Inc. -- Company History",
+    "source_type": "reference",
+    "trust_policy": "review",
+    "score": 3.7,
+    "selection_reason": "role:official_history, type:reference, hit:history",
+    "query": "Converse official history"
+  }
+]

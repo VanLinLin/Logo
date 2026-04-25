@@ -1,0 +1,211 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-18T14:17:15.185260+00:00",
+    "mode": "strict",
+    "query": "Hurley International",
+    "brand_entity": {
+      "brand_id": "hurley_international",
+      "canonical_name": "Hurley International",
+      "display_name": "Hurley International",
+      "aliases": [
+        "Hurley"
+      ],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1998,
+        "date": null,
+        "location_text": null,
+        "location_country": "United States",
+        "founders": []
+      },
+      "headquarters": {
+        "location_text": "Costa Mesa",
+        "country": "United States"
+      },
+      "ownership": {
+        "parent_company": "Nike",
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [
+          "textile industry"
+        ],
+        "product_categories": [],
+        "target_markets": [],
+        "main_products_or_services": []
+      },
+      "history": {
+        "brand_summary": "Hurley, Inc. is an American company that sells clothes and accessories marketed towards surfing and swimming. Established in 1979 as a distributor for Billabong clothing in the United States, Hurley was sold to Nike, Inc. in 2002 for an undisclosed price and then to Bluestar Alliance LLC in 2019 for an undisclosed price. Products sold include clothing, swimsuits, wetsuits, flip-flops (sandals), bags and backpacks.",
+        "growth_story_summary": "",
+        "key_milestones": []
+      },
+      "brand_identity": {
+        "official_colors": [],
+        "slogans": [],
+        "official_websites": [
+          "https://www.hurley.com/"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q3266971",
+        "wikipedia_title": "Hurley International",
+        "mode": "strict",
+        "brand_root": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/hurley_international/brand_data/hurley_international",
+        "schema_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/hurley_international/brand_data/hurley_international/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/hurley_international/brand_data/hurley_international/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/hurley_international/brand_data/hurley_international/assets/support",
+        "documents_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/hurley_international/brand_data/hurley_international/assets/support/documents",
+        "discovered_images_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/hurley_international/brand_data/hurley_international/assets/support/discovered_images",
+        "search_provider": null,
+        "search_languages": [],
+        "official_domains": [],
+        "source_policy": {
+          "allowed_source_types": [
+            "official",
+            "official_subpage",
+            "official_document",
+            "wikipedia",
+            "wikidata",
+            "logo_history",
+            "reference",
+            "pdf"
+          ],
+          "blocked_source_types": [
+            "forum",
+            "social",
+            "news",
+            "video",
+            "job",
+            "marketplace",
+            "blocked"
+          ]
+        },
+        "secondary_discovery_depth": 0,
+        "selected_official_url": "https://www.hurley.com/",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Hurley%20International",
+        "selected_logo_history_url": "https://1000logos.net/hurley-international-logo/",
+        "logo_history_extraction_backend": "heuristic",
+        "search_queries": [],
+        "candidate_results": [],
+        "selected_secondary_urls": [],
+        "selected_secondary_candidates": [],
+        "secondary_candidate_results": [],
+        "secondary_page_summaries": [],
+        "document_candidates": [],
+        "document_summaries": [],
+        "image_candidates": [],
+        "image_asset_summaries": [],
+        "image_candidate_pool": 18,
+        "image_validation_mode": "auto",
+        "image_validation_provider": "ollama/qwen3.5:27b",
+        "modality_inventory": {
+          "html_pages": 2,
+          "documents": 0,
+          "images": 0
+        },
+        "comparison_results": {},
+        "logo_history_image_urls": [],
+        "downloaded_asset_files": [],
+        "support_files": [],
+        "logo_llm_provider": null,
+        "logo_llm_comparison": {},
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Hurley%20International",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Hurley_International#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](http",
+            "markdown_length": 58794,
+            "error": null
+          },
+          {
+            "url": "https://logos-world.net/hurley-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![Search](https://logos-world.net/wp-content/themes/astra/h_search_m.svg) ](https://logos-world.net/search/)\n[![Logos-World.net - The Famous Brands and Company Logos in the World and their History, evolution of emblems](https://logos-world.net/wp-content/uploads/2023/10/logos-world.net_3.png)](https://logos-world.net/)\n[ ![Search](https://logos-world.net/wp-content/themes/astra/sevices_icon2.svg) ](https://logos-world.net/hurley-logo/)\n[ ![Search](https://logos-world.net/wp-content/themes/astra/news_icon1.svg) ](https://logos-world.net/graphic-design-news/)\n[ ![Search](https://logos-world.net/wp-content/themes/astra/h_search_m.svg) ](https://logos-world.net/search/)\nMain Menu\n  * [COLOR WHEEL](https://logos-world.net/color-wheel/)\n\n\n  * [Home](https://logos-world.net/)\n  * [Fashion Logos](https://logos-world.net/fashion/)\n\n\n# Hurley Logo\nUpdate: Apr 28, 2025  \n|  Download PNG  |  VECTOR  |  \n| --- | --- |  \n[clothing](https://logos-world.net/tag/clothing/ \"clothing logo\")|[surfing](https://logos-world.net/tag/surfing/ \"surfing logo\")|[USA](https://logos-world.net/tag/usa/ \"USA logo\")\n[![Hurley Logo](https://logos-world.net/wp-content/uploads/2023/01/Hurley-Logo-500x281.png)](http",
+            "markdown_length": 11222,
+            "error": null
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Hurley%20International",
+          "https://logos-world.net/hurley-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "hurley_international_1979_today_1979",
+        "brand_id": "hurley_international",
+        "variant_name": "1979 – today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1979,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The Hurley logo consists of two parts: textual and graphical. The text comes first. It’s in bold letters without serifs. The smooth and even edges convey a sense of business-like strictness, typical for brands associated with clothing. The lowercase font is used throughout, except for “H”: it’s the only uppercase letter since it starts the word. In the glyphs, angles, and roundings are perfectly balanced, leaving a pleasant impression of visual harmony. Following the text is the brand’s unique trademark symbol, often used as a standalone element. It’s frequently seen on prints and on the labeling of original products. It comprises two short stripes, bent inward, resembling surfboards placed side by side. They also look like alpine hooks and an open parachute, hinting at extreme sports. But in reality, it’s a stylized letter “H.”",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The Hurley logo consists of two parts: textual and graphical."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "hurley_international_1979_today_1979_logo_change",
+        "year": 1979,
+        "event_type": "logo_change",
+        "title": "Logo update: 1979 – today",
+        "description": "The Hurley logo consists of two parts: textual and graphical. The text comes first. It’s in bold letters without serifs. The smooth and even edges convey a sense of business-like strictness, typical for brands associated with clothing. The lowercase font is used throughout, except for “H”: it’s the only uppercase letter since it starts the word. In the glyphs, angles, and roundings are perfectly balanced, leaving a pleasant impression of visual harmony. Following the text is the brand’s unique trademark symbol, often used as a standalone element. It’s frequently seen on prints and on the labeling of original products. It comprises two short stripes, bent inward, resembling surfboards placed side by side. They also look like alpine hooks and an open parachute, hinting at extreme sports. But in reality, it’s a stylized letter “H.”",
+        "related_logo_variant_id": "hurley_international_1979_today_1979",
+        "source_refs": [
+          "logo_history"
+        ]
+      }
+    ],
+    "product_lines": [],
+    "matched": true
+  }
+]

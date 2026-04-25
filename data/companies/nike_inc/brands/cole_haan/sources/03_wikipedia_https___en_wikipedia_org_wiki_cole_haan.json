@@ -1,0 +1,76 @@
+{
+  "role": "wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cole_Haan",
+  "source_type": "wikipedia",
+  "trust_policy": "allow",
+  "score": 14.2,
+  "title": "Cole Haan - Wikipedia",
+  "meta_description": null,
+  "headings": [
+    "Contents",
+    "Cole Haan",
+    "History",
+    "Retail stores",
+    "Sustainability",
+    "Collaborations",
+    "References",
+    "External links"
+  ],
+  "summary": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ] The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Rood & Haan\" when the company was strictly a men's footwear label. Today it offers many products, including men's and women's dress and casual footwear, belts, hosiery, handbags, gloves, scarves, hats, outerwear, and sunglasses. Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+  "paragraphs": [
+    "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ]",
+    "The company name comes from founders Trafton Cole and Eddie Haan, and was originally named \"Cole, Rood & Haan\" when the company was strictly a men's footwear label. Today it offers many products, including men's and women's dress and casual footwear, belts, hosiery, handbags, gloves, scarves, hats, outerwear, and sunglasses.",
+    "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+    "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental designs and achieved critical acclaim. In 2004, creative director Gordon Thompson III received the Accessory Designer of the Year from the Accessories Council. [ 5 ] Nike announced on May 31, 2012, that it was divesting Cole Haan and Umbro to focus on the Nike brand and other complementary brands. [ 6 ] [ 7 ]",
+    "Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Since then the brand has its headquarters in Greenland, New Hampshire , and its design center in New York City. Jack A. Boys is its current CEO. [ 9 ]",
+    "The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was announced that the headquarters would relocate to Greenland, New Hampshire. [ 11 ] The company made plans for an initial public offering in 2021, but withdrew those plans after economic upheaval caused by the COVID-19 pandemic. [ 12 ]"
+  ],
+  "timeline_candidates": [
+    {
+      "year": 1928,
+      "title": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicag",
+      "description": "Cole Haan is an American brand specializing in footwear and accessories for men and women. Established in 1928 in Chicago, Illinois , the company has evolved from a men's footwear label to a global brand offering a range of products. As of 2023, Cole Haan operates over 500 stores worldwide and maintains dual headquarters in New York City and Greenland, New Hampshire . [ 3 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_kind": "source_packet",
+      "sort_key": 192808
+    },
+    {
+      "year": 1975,
+      "title": "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation es",
+      "description": "Cole Haan was sold to a group of partners headed by George Denney in 1975. These executives built upon the foundation established by Cole and Haan over the following decade, transforming the label into one of the leading U.S. footwear brands. They launched a retail division in 1982, which comprised 40-plus stores worldwide and cumulative annual sales of nearly $70 million by 1996. [ 4 ]",
+      "event_type": "brand_milestone",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_kind": "source_packet",
+      "sort_key": 197510
+    },
+    {
+      "year": 1988,
+      "title": "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental desi",
+      "description": "Nike, Inc. purchased Cole Haan in 1988. During Nike's ownership tenure, Cole Haan produced a number of experimental designs and achieved critical acclaim. In 2004, creative director Gordon Thompson III received the Accessory Designer of the Year from the Accessories Council. [ 5 ] Nike announced on May 31, 2012, that it was divesting Cole Haan and Umbro to focus on the Nike brand and other complementary brands. [ 6 ] [ 7 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_kind": "source_packet",
+      "sort_key": 198811
+    },
+    {
+      "year": 2011,
+      "title": "The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was an",
+      "description": "The Cole Haan Maine headquarters relocated from Yarmouth to Scarborough in summer 2011. [ 10 ] In October 2013 it was announced that the headquarters would relocate to Greenland, New Hampshire. [ 11 ] The company made plans for an initial public offering in 2021, but withdrew those plans after economic upheaval caused by the COVID-19 pandemic. [ 12 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_kind": "source_packet",
+      "sort_key": 201113
+    },
+    {
+      "year": 2012,
+      "title": "Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Sin",
+      "description": "Cole Haan was bought by private equity firm Apax Partners Worldwide LLP for $570 million on November 16, 2012. [ 8 ] Since then the brand has its headquarters in Greenland, New Hampshire , and its design center in New York City. Jack A. Boys is its current CEO. [ 9 ]",
+      "event_type": "historical_note",
+      "source_url": "https://en.wikipedia.org/wiki/Cole_Haan",
+      "source_kind": "source_packet",
+      "sort_key": 201212
+    }
+  ],
+  "fetched_at_utc": "2026-04-19T01:18:35.040607+00:00"
+}

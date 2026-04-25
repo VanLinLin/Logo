@@ -1,0 +1,38 @@
+[
+  {
+    "brand_id": "hurley_international",
+    "field_name": "official_website",
+    "value": "https://www.hurley.com/",
+    "normalized_value": "https://www.hurley.com",
+    "claim_type": "identity",
+    "source_url": "https://www.hurley.com/",
+    "source_type": "official",
+    "source_tier": "official",
+    "confidence": 0.8,
+    "evidence_text": "https://www.hurley.com/",
+    "evidence_locator": "https://www.hurley.com/",
+    "extracted_at_utc": "2026-04-19T01:18:53.201737+00:00",
+    "status": "verified",
+    "claim_id": "hurley_international_official_website_https_www_hurley_com_https_www_hurley_com",
+    "supporting_sources": [
+      "https://www.hurley.com/",
+      "https://www.hurley.com"
+    ]
+  },
+  {
+    "brand_id": "hurley_international",
+    "field_name": "wikipedia_title",
+    "value": "Hurley International",
+    "normalized_value": "hurley international",
+    "claim_type": "identity",
+    "source_url": "https://en.wikipedia.org/wiki/Hurley International",
+    "source_type": "wikipedia",
+    "source_tier": "verified_seed",
+    "confidence": 0.7,
+    "evidence_text": "Hurley International",
+    "evidence_locator": "https://en.wikipedia.org/wiki/Hurley International",
+    "extracted_at_utc": "2026-04-19T01:18:53.201757+00:00",
+    "status": "verified",
+    "claim_id": "hurley_international_wikipedia_title_hurley_international_https_en_wikipedia_org_wiki_hurley_international"
+  }
+]

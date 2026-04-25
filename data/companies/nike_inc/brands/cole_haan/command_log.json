@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/mnt/disk8t/conda-envs/logo/bin/python",
+    "/mnt/disk8t/Logo_v1/brand_data_fetcher.py",
+    "--batch",
+    "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_batch.json",
+    "--mode",
+    "strict",
+    "--logo-parser",
+    "auto",
+    "--data-root",
+    "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_data",
+    "--output",
+    "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_core_v1.json"
+  ],
+  "returncode": 0,
+  "stdout": "[INIT].... → Crawl4AI 0.8.6 \n[FETCH]... ↓ https://en.wikipedia.org/wiki/Cole Haan                            \n| ✓ | ⏱: 0.00s \n[COMPLETE] ● https://en.wikipedia.org/wiki/Cole Haan                            \n| ✓ | ⏱: 0.00s \n[FETCH]... ↓ https://1000logos.net/cole-haan-logo/                              \n| ✓ | ⏱: 0.00s \n[COMPLETE] ● https://1000logos.net/cole-haan-logo/                              \n| ✓ | ⏱: 0.00s \n{\"output\": \"/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_core_v1.json\", \"records\": 1}",
+  "stderr": "[info] researching brand: Cole Haan\n[info] ✓ Cole Haan done\n[info] wrote 1 record(s) -> /mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/cole_haan/brand_core_v1.json"
+}

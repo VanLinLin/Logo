@@ -1,0 +1,144 @@
+{
+  "brand_id": "jordan_brand",
+  "display_name": "Jordan Brand",
+  "canonical_name": "Jordan Brand",
+  "aliases": [
+    "Jordan Brand",
+    "Air Jordan",
+    "Jordan"
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "Jordan Brand official",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "official_history",
+      "query": "Jordan Brand official history",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "official_about",
+      "query": "Jordan Brand about brand official",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Jordan Brand founding purpose brand history",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Jordan Brand brand history",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Jordan Brand wikipedia",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "logo_history",
+      "query": "Jordan Brand logo history",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. Jordan Brand acquisition history",
+      "priority": 0,
+      "alias_used": "Jordan Brand"
+    },
+    {
+      "role": "official_home",
+      "query": "Air Jordan official",
+      "priority": 1,
+      "alias_used": "Air Jordan"
+    },
+    {
+      "role": "official_history",
+      "query": "Air Jordan official history",
+      "priority": 1,
+      "alias_used": "Air Jordan"
+    },
+    {
+      "role": "official_about",
+      "query": "Air Jordan about brand official",
+      "priority": 1,
+      "alias_used": "Air Jordan"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Air Jordan founding purpose brand history",
+      "priority": 1,
+      "alias_used": "Air Jordan"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Air Jordan brand history",
+      "priority": 1,
+      "alias_used": "Air Jordan"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Air Jordan wikipedia",
+      "priority": 1,
+      "alias_used": "Air Jordan"
+    },
+    {
+      "role": "logo_history",
+      "query": "Air Jordan logo history",
+      "priority": 1,
+      "alias_used": "Air Jordan"
+    },
+    {
+      "role": "official_home",
+      "query": "Jordan official",
+      "priority": 2,
+      "alias_used": "Jordan"
+    },
+    {
+      "role": "official_history",
+      "query": "Jordan official history",
+      "priority": 2,
+      "alias_used": "Jordan"
+    },
+    {
+      "role": "official_about",
+      "query": "Jordan about brand official",
+      "priority": 2,
+      "alias_used": "Jordan"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Jordan founding purpose brand history",
+      "priority": 2,
+      "alias_used": "Jordan"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Jordan brand history",
+      "priority": 2,
+      "alias_used": "Jordan"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Jordan wikipedia",
+      "priority": 2,
+      "alias_used": "Jordan"
+    },
+    {
+      "role": "logo_history",
+      "query": "Jordan logo history",
+      "priority": 2,
+      "alias_used": "Jordan"
+    }
+  ]
+}

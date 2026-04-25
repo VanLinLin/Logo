@@ -1,0 +1,11 @@
+{
+  "root_url": "https://www.nikevision.com/",
+  "backend": "crawl4ai_or_requests",
+  "backend_notes": [
+    "requests"
+  ],
+  "retained_count": 1,
+  "dropped_count": 0,
+  "max_depth": 3,
+  "max_pages": 25
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/mnt/disk8t/conda-envs/logo/bin/python",
+    "/mnt/disk8t/Logo_v1/brand_data_fetcher.py",
+    "--batch",
+    "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/nike_vision/brand_batch.json",
+    "--mode",
+    "strict",
+    "--logo-parser",
+    "auto",
+    "--data-root",
+    "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/nike_vision/brand_data",
+    "--output",
+    "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/nike_vision/brand_core_v1.json"
+  ],
+  "returncode": null,
+  "stdout": "",
+  "stderr": "Skipped v1 deep fetch because no reliable Wikipedia title or logo-history source was found."
+}

@@ -1,0 +1,260 @@
+[
+  {
+    "schema_version": "logo_schema_v1_brand_core",
+    "fetch_timestamp_utc": "2026-04-19T01:18:03.576172+00:00",
+    "mode": "strict",
+    "query": "Jordan Brand",
+    "brand_entity": {
+      "brand_id": "jordan_brand",
+      "canonical_name": "Jordan Brand",
+      "display_name": "Jordan Brand",
+      "aliases": [
+        "Jumpman",
+        "Jordan"
+      ],
+      "brand_status": "active",
+      "entity_type": "company",
+      "founding": {
+        "year": 1997,
+        "date": null,
+        "location_text": null,
+        "location_country": null,
+        "founders": []
+      },
+      "headquarters": {
+        "location_text": null,
+        "country": null
+      },
+      "ownership": {
+        "parent_company": "Nike",
+        "subsidiaries": [],
+        "sub_brands": []
+      },
+      "business_profile": {
+        "industries": [],
+        "product_categories": [],
+        "target_markets": [],
+        "main_products_or_services": []
+      },
+      "history": {
+        "brand_summary": "Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The shoes, related apparel and accessories are now marketed under Jordan Brand . The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. The shoes were designed for Nike by Peter Moore , Tinker Hatfield , and Bruce Kilgore. The brand's logo, known as the \" Jumpman \", originated from a photograph by Co Rentmeester that was taken before Jordan played for Team USA in the 1984 Summer Olympics .",
+        "growth_story_summary": "",
+        "key_milestones": []
+      },
+      "brand_identity": {
+        "official_colors": [],
+        "slogans": [],
+        "official_websites": [
+          "https://www.nike.com/jordan"
+        ]
+      },
+      "commercial_relations": {
+        "sponsorships": [],
+        "collaborations": [],
+        "sports_teams": [],
+        "competitors": []
+      },
+      "risk_profile": {
+        "risk_tags": [],
+        "sensitive_verticals": [],
+        "brand_safety_notes": null
+      },
+      "source_trace": {
+        "wikidata_id": "Q101144401",
+        "wikipedia_title": "Air_Jordan",
+        "mode": "strict",
+        "brand_root": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/jordan_brand/brand_data/jordan_brand",
+        "schema_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/jordan_brand/brand_data/jordan_brand/schema",
+        "logo_variants_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/jordan_brand/brand_data/jordan_brand/assets/logo_variants",
+        "support_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/jordan_brand/brand_data/jordan_brand/assets/support",
+        "documents_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/jordan_brand/brand_data/jordan_brand/assets/support/documents",
+        "discovered_images_dir": "/mnt/disk8t/Logo_v2/data/companies/nike_inc/brands/jordan_brand/brand_data/jordan_brand/assets/support/discovered_images",
+        "search_provider": null,
+        "search_languages": [],
+        "official_domains": [],
+        "source_policy": {
+          "allowed_source_types": [
+            "official",
+            "official_subpage",
+            "official_document",
+            "wikipedia",
+            "wikidata",
+            "logo_history",
+            "reference",
+            "pdf"
+          ],
+          "blocked_source_types": [
+            "forum",
+            "social",
+            "news",
+            "video",
+            "job",
+            "marketplace",
+            "blocked"
+          ]
+        },
+        "secondary_discovery_depth": 0,
+        "selected_official_url": "https://www.nike.com/jordan",
+        "selected_wikipedia_url": "https://en.wikipedia.org/wiki/Air_Jordan",
+        "selected_logo_history_url": "https://1000logos.net/jordan-brand-logo/",
+        "logo_history_extraction_backend": "heuristic",
+        "search_queries": [],
+        "candidate_results": [],
+        "selected_secondary_urls": [],
+        "selected_secondary_candidates": [],
+        "secondary_candidate_results": [],
+        "secondary_page_summaries": [],
+        "document_candidates": [],
+        "document_summaries": [],
+        "image_candidates": [],
+        "image_asset_summaries": [],
+        "image_candidate_pool": 18,
+        "image_validation_mode": "auto",
+        "image_validation_provider": "ollama/qwen3.5:27b",
+        "modality_inventory": {
+          "html_pages": 2,
+          "documents": 0,
+          "images": 0
+        },
+        "comparison_results": {},
+        "logo_history_image_urls": [],
+        "downloaded_asset_files": [],
+        "support_files": [],
+        "logo_llm_provider": null,
+        "logo_llm_comparison": {},
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[Jump to content](https://en.wikipedia.org/wiki/Air_Jordan#bodyContent)\nMain menu\nMain menu\nmove to sidebar hide\nNavigation \n  * [Main page](https://en.wikipedia.org/wiki/Main_Page \"Visit the main page \\[z\\]\")\n  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events \"Articles related to current events\")\n  * [Random article](https://en.wikipedia.org/wiki/Special:Random \"Visit a randomly selected article \\[x\\]\")\n  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\n\nContribute \n  * [Help](https://en.wikipedia.org/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal \"The hub for editors\")\n  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia \\[r\\]\")\n  * [Upload file](https://en.wik",
+            "markdown_length": 245523,
+            "error": null
+          },
+          {
+            "url": "https://1000logos.net/air-jordan-logo/",
+            "success": true,
+            "title": null,
+            "markdown_preview": "[ ![](https://1000logos.net/air-jordan-logo/) ![](https://1000logos.net/air-jordan-logo/) ](javascript:void\\(0\\);%20)\n[ ![](https://1000logos.net/air-jordan-logo/) ![](https://1000logos.net/air-jordan-logo/) ](https://1000logos.net/?s)\n[![1000 Logos – The Famous logos and Popular company logos in the World. - History logos, foto logos and brands.](https://1000logos.net/air-jordan-logo/)](https://1000logos.net \"1000 Logos – The Famous logos and Popular company logos in the World.\")\n[ ![](https://1000logos.net/air-jordan-logo/) ](https://1000logos.net/upload/)\n![](https://1000logos.net/air-jordan-logo/)\n  * [color wheel](https://1000logos.net/color-wheel/)\n  * [compress images](https://1000logos.net/compress-image/)\n  * [convert images](https://1000logos.net/convert/)\n\n\n[ ![](https://1000logos.net/air-jordan-logo/) ](https://1000logos.net/spin-the-wheel/)\n[ ![](https://1000logos.net/air-jordan-logo/) ](https://1000logos.net/logo-quiz/)\n  * [Logo Quiz](https://1000logos.net/logo-quiz/)\n  * [Car logo quiz](https://1000logos.net/car-logo-quiz/)\n  * [NBA logo quiz](https://1000logos.net/nba-logo-quiz/)\n  * [NFL logo quiz](https://1000logos.net/nfl-logo-quiz/)\n  * [Flag Quiz](https://1000",
+            "markdown_length": 14091,
+            "error": null
+          }
+        ],
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Air_Jordan",
+          "https://1000logos.net/air-jordan-logo/"
+        ]
+      },
+      "review": {
+        "status": "auto_extracted",
+        "confidence": 0.8
+      }
+    },
+    "logo_variants": [
+      {
+        "logo_variant_id": "jordan_brand_1984_today_1984",
+        "brand_id": "jordan_brand",
+        "variant_name": "1984 – Today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1984,
+          "end_year": 1987,
+          "is_current": false
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The first emblem depicted a basketball with wings in the background and the lettering “Air Jordan” above. The most notable thing about the logo was the way the basketball seemed to be flying forward, right toward the viewer. Other than that, the design seemed rather generic. The wings have been used as the symbol of speed in thousands of logos. It’s also not very clear how the banner with the brand name improved the design, which had already been rather cluttered. It appears that in this logo, Peter Moore, the author of the shoe and the emblem, didn’t reveal his potential to the fullest. Luckily, he had a chance to show it in the next version, which is now one of the most universally recognized sports logos in history.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The first emblem depicted a basketball with wings in the background and the lettering “Air Jordan” above."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": null,
+          "next_variant_id": "jordan_brand_1988_today_1988"
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      },
+      {
+        "logo_variant_id": "jordan_brand_1988_today_1988",
+        "brand_id": "jordan_brand",
+        "variant_name": "1988 – Today",
+        "variant_type": "official_primary",
+        "period": {
+          "start_year": 1988,
+          "end_year": null,
+          "is_current": true
+        },
+        "visual_definition": {
+          "logo_text": null,
+          "mark_type": "symbol",
+          "has_text": false,
+          "icon_only": true,
+          "monochrome": false,
+          "primary_colors": [],
+          "shape_keywords": []
+        },
+        "semantics": {
+          "description": "The emblem is so well-known that it even has a nickname, the “Jumpman.” It captures the arresting leap Jordan performed while posing for Life magazine in 1984. The style of his position is somewhat similar to the grand jeté ballet technique. In the original photo, which was published in Life, the basketball player was dressed in his Olympic jumpsuit and New Balance shoes. Similar to the wing logo, the Jumpman was also developed by Peter Moore. Inspired by the photo in Life, Moore organized another photo shoot, this time in Chicago, where Jordan repeated his jump, wearing his Bulls uniform and Nike Air Jordan shoes.",
+          "usage_contexts": [
+            "corporate identity"
+          ],
+          "notes": "The emblem is so well-known that it even has a nickname, the “Jumpman.” It captures the arresting leap Jordan performed while posing for Life magazine in 1984."
+        },
+        "assets": {
+          "reference_logo_urls": [],
+          "reference_logo_files": []
+        },
+        "relations": {
+          "previous_variant_id": "jordan_brand_1984_today_1984",
+          "next_variant_id": null
+        },
+        "review": {
+          "status": "auto_extracted",
+          "confidence": 0.75
+        }
+      }
+    ],
+    "timeline_events": [
+      {
+        "event_id": "jordan_brand_1984_today_1984_logo_change",
+        "year": 1984,
+        "event_type": "logo_change",
+        "title": "Logo update: 1984 – Today",
+        "description": "The first emblem depicted a basketball with wings in the background and the lettering “Air Jordan” above. The most notable thing about the logo was the way the basketball seemed to be flying forward, right toward the viewer. Other than that, the design seemed rather generic. The wings have been used as the symbol of speed in thousands of logos. It’s also not very clear how the banner with the brand name improved the design, which had already been rather cluttered. It appears that in this logo, Peter Moore, the author of the shoe and the emblem, didn’t reveal his potential to the fullest. Luckily, he had a chance to show it in the next version, which is now one of the most universally recognized sports logos in history.",
+        "related_logo_variant_id": "jordan_brand_1984_today_1984",
+        "source_refs": [
+          "logo_history"
+        ]
+      },
+      {
+        "event_id": "jordan_brand_1988_today_1988_logo_change",
+        "year": 1988,
+        "event_type": "logo_change",
+        "title": "Logo update: 1988 – Today",
+        "description": "The emblem is so well-known that it even has a nickname, the “Jumpman.” It captures the arresting leap Jordan performed while posing for Life magazine in 1984. The style of his position is somewhat similar to the grand jeté ballet technique. In the original photo, which was published in Life, the basketball player was dressed in his Olympic jumpsuit and New Balance shoes. Similar to the wing logo, the Jumpman was also developed by Peter Moore. Inspired by the photo in Life, Moore organized another photo shoot, this time in Chicago, where Jordan repeated his jump, wearing his Bulls uniform and Nike Air Jordan shoes.",
+        "related_logo_variant_id": "jordan_brand_1988_today_1988",
+        "source_refs": [
+          "logo_history"
+        ]
+      }
+    ],
+    "product_lines": [],
+    "matched": true
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "brand_id": "nike_vision",
+  "display_name": "Nike Vision",
+  "canonical_name": "Nike Vision",
+  "aliases": [
+    "Nike Vision"
+  ],
+  "queries": [
+    {
+      "role": "official_home",
+      "query": "Nike Vision official",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    },
+    {
+      "role": "official_history",
+      "query": "Nike Vision official history",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    },
+    {
+      "role": "official_about",
+      "query": "Nike Vision about brand official",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    },
+    {
+      "role": "founding_purpose",
+      "query": "Nike Vision founding purpose brand history",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    },
+    {
+      "role": "brand_overview",
+      "query": "Nike Vision brand history",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    },
+    {
+      "role": "wikipedia",
+      "query": "Nike Vision wikipedia",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    },
+    {
+      "role": "logo_history",
+      "query": "Nike Vision logo history",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    },
+    {
+      "role": "acquisition_context",
+      "query": "Nike, Inc. Nike Vision acquisition history",
+      "priority": 0,
+      "alias_used": "Nike Vision"
+    }
+  ]
+}

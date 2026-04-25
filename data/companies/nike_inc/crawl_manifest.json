@@ -1,0 +1,26 @@
+{
+  "company_id": "nike_inc",
+  "crawler_stack": {
+    "primary": "crawl4ai",
+    "fallback": "scrapling",
+    "firecrawl_enabled": false
+  },
+  "planned_stages": [
+    "company_registry_discovery",
+    "brand_research_planning",
+    "candidate_url_retrieval",
+    "candidate_scoring_and_selection",
+    "deep_research_fetch",
+    "evidence_packaging"
+  ],
+  "seed_sources": [
+    {
+      "kind": "official_website",
+      "url": "https://www.nike.com/"
+    },
+    {
+      "kind": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+    }
+  ]
+}

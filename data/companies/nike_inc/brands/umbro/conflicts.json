@@ -1,0 +1,517 @@
+[
+  {
+    "conflict_id": "umbro__official_website__6679521728426208590",
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "verified_value": "https://www.umbro.com/",
+    "conflicting_value": "http://www.umbro.com.cn/",
+    "verified_source_url": "https://www.umbro.com/",
+    "conflicting_source_url": "http://www.umbro.com.cn/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "http://www.umbro.com.cn/"
+  },
+  {
+    "conflict_id": "umbro__official_website__6379013482135217130",
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "verified_value": "https://www.umbro.com/",
+    "conflicting_value": "https://www.umbro.com.au/",
+    "verified_source_url": "https://www.umbro.com/",
+    "conflicting_source_url": "https://www.umbro.com.au/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "https://www.umbro.com.au/"
+  },
+  {
+    "conflict_id": "umbro__official_website__254896938275113406",
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "verified_value": "https://www.umbro.com/",
+    "conflicting_value": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "verified_source_url": "https://www.umbro.com/",
+    "conflicting_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Out of Line: AW25 Boot Pack - Umbro"
+  },
+  {
+    "conflict_id": "umbro__founding_year__7094774417009225290",
+    "brand_id": "umbro",
+    "field_name": "founding_year",
+    "verified_value": 2025,
+    "conflicting_value": 2000,
+    "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "conflicting_source_url": "https://www.umbro.com/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Umbro Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, mov"
+  },
+  {
+    "conflict_id": "umbro__founding_year__3732402477026658485",
+    "brand_id": "umbro",
+    "field_name": "founding_year",
+    "verified_value": 2025,
+    "conflicting_value": 1924,
+    "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "conflicting_source_url": "https://en.wikipedia.org/wiki/Umbro",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Umbro - Wikipedia Umbro is an English sports equipment manufacturer founded in 1924 in Wilmslow , Cheshire , and based in Manchester . They specialise in football and rugby sportswear featuring their \"double diamond\" logo. Umbro products are sold in over 100 countries. [ 1 ] The business was started by brothers Harold and Wallace Humphreys. The name is a portmanteau of um , from Humphreys, and bro from brothers. [ 2 ] Since 2012, the marque is a subsidiary of U.S-brand management company Iconix "
+  },
+  {
+    "conflict_id": "umbro__founding_year__1213003418294291266",
+    "brand_id": "umbro",
+    "field_name": "founding_year",
+    "verified_value": 2025,
+    "conflicting_value": 1920,
+    "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "conflicting_source_url": "https://1000logos.net/umbro-logo/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Umbro Logo and symbol, meaning, history, PNG, brand The logo of the major British sportswear brand Umbro has gone through around ten modifications over the previous 95 years. And yet, at least one thing has remained consistent in spite of all the updates – the rhombus (diamond) that has been part of the company’s brand identity ever since the first logo was introduced. Meaning and history Umbro is a British, primarily soccer brand founded back in 1920. The company was originally named after the "
+  },
+  {
+    "conflict_id": "umbro__official_website__6679521728426208590",
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "verified_value": "https://www.umbro.com/",
+    "conflicting_value": "http://www.umbro.com.cn/",
+    "verified_source_url": "https://www.umbro.com/",
+    "conflicting_source_url": "http://www.umbro.com.cn/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "umbro茵宝"
+  },
+  {
+    "conflict_id": "umbro__official_website__6379013482135217130",
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "verified_value": "https://www.umbro.com/",
+    "conflicting_value": "https://www.umbro.com.au/",
+    "verified_source_url": "https://www.umbro.com/",
+    "conflicting_source_url": "https://www.umbro.com.au/",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Umbro Australia | Football Kits, Streetwear & Heritage Style"
+  },
+  {
+    "conflict_id": "umbro__founding_year__7094774417009225290",
+    "brand_id": "umbro",
+    "field_name": "founding_year",
+    "verified_value": 2025,
+    "conflicting_value": 2000,
+    "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "conflicting_source_url": "https://www.umbro.com",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Umbro Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. The Tocco VI Pro is our latest Boot designed and built for the player who’s obsessed with the perfect touch and precision on the ball. Every innovation in this Boot exists to create complete control. Irish culture has never stood still. It migrates. It grafts. It adapts. It’s adopted by outsiders, reimagined by artists, and exported across the world through poetry, rhythm, mov"
+  },
+  {
+    "conflict_id": "umbro__official_website__6969364724628090896",
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "verified_value": "https://www.umbro.com/",
+    "conflicting_value": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+    "verified_source_url": "https://www.umbro.com/",
+    "conflicting_source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "D.R. Congo jersey umbro"
+  },
+  {
+    "conflict_id": "umbro__founding_year__9219823843245554052",
+    "brand_id": "umbro",
+    "field_name": "founding_year",
+    "verified_value": 2025,
+    "conflicting_value": 2026,
+    "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "conflicting_source_url": "https://www.umbro.com/en/football/club-kits/the-leopards-are-90-minutes-from-history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "D.R. Congo jersey umbro Pride in every stitch. It’s the kit of a squad ready to write the next chapter of their country’s football legacy. Some shirts you wear, some shirts etch themselves into a nation’s memory. The DR Congo 25-26 kit is the armour for a team that had to get past some of the biggest names on the continent to reach this point. Now? They're exactly 90 minutes away from football’s world stage. After 52 years of waiting, the Leopards have the chance to qualify again for the biggest"
+  },
+  {
+    "conflict_id": "umbro__official_website__1647310918483057373",
+    "brand_id": "umbro",
+    "field_name": "official_website",
+    "verified_value": "https://www.umbro.com/",
+    "conflicting_value": "https://www.umbro.com/en/our-story",
+    "verified_source_url": "https://www.umbro.com/",
+    "conflicting_source_url": "https://www.umbro.com/en/our-story",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Our Story"
+  },
+  {
+    "conflict_id": "umbro__founding_year__3732402477026658485",
+    "brand_id": "umbro",
+    "field_name": "founding_year",
+    "verified_value": 2025,
+    "conflicting_value": 1924,
+    "verified_source_url": "https://www.umbro.com/en/football/campaigns/out-of-line-aw25-boot-pack/",
+    "conflicting_source_url": "https://www.umbro.com/en/our-story",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Our Story From 1924 to today. Wilmslow to Wembley, Manchester to the Maracanã, Ellis Park to Estadio Azteca and everywhere else. National teams to five aside, Sunday League trophies to the treble, the bottom to the top of the table, tackles to tiki-taka, the tunnel to terrace songs, the Speciali to the sublime, early starts to after extra time, the pies, the tries, the dives, the high fives, the agony of hitting the bar to checking VAR (ok, maybe not that far). Whether it’s football, futsal or r"
+  },
+  {
+    "conflict_id": "umbro__timeline_event__3084601553846227389",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_1930_1960_1930_logo_change",
+      "year": 1930,
+      "event_type": "logo_change",
+      "title": "Logo update: 1930 – 1960",
+      "description": "The filling of the rhombus is now black, while the writing is white. It now features a custom sans serif type. The size of the letters is adjusted to better fill the rhombus.",
+      "related_logo_variant_id": "umbro_1930_1960_1930",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The filling of the rhombus is now black, while the writing is white. It now features a custom sans serif type. The size of the letters is adjusted to better fill the rhombus."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__7745179679730486877",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_1960_1974_1960_logo_change",
+      "year": 1960,
+      "event_type": "logo_change",
+      "title": "Logo update: 1960 – 1974",
+      "description": "The diamond is still black, and the shape of the letters looks the same as in the previous design. The glyphs have grown smaller, though.",
+      "related_logo_variant_id": "umbro_1960_1974_1960",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The diamond is still black, and the shape of the letters looks the same as in the previous design. The glyphs have grown smaller, though."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__2780726806064138399",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_1974_2002_1974_logo_change",
+      "year": 1974,
+      "event_type": "logo_change",
+      "title": "Logo update: 1974 – 2002",
+      "description": "This is the year when the now-iconic “double-diamond” logo was born. Here, there are two white rhombuses with bold black trim. The rhombuses are placed one inside the other.",
+      "related_logo_variant_id": "umbro_1974_2002_1974",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "This is the year when the now-iconic “double-diamond” logo was born. Here, there are two white rhombuses with bold black trim. The rhombuses are placed one inside the other."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__4910579331016085377",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_1980_1996_1980_logo_change",
+      "year": 1980,
+      "event_type": "logo_change",
+      "title": "Logo update: 1980 – 1996",
+      "description": "The word “Umbro” in bold lowercase letters has been added below the double diamond. The glyphs stand pretty close to one another, which slightly damages the legibility.",
+      "related_logo_variant_id": "umbro_1980_1996_1980",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The word “Umbro” in bold lowercase letters has been added below the double diamond. The glyphs stand pretty close to one another, which slightly damages the legibility."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__6365823290460834652",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_1990_2002_1990_logo_change",
+      "year": 1990,
+      "event_type": "logo_change",
+      "title": "Logo update: 1990 – 2002",
+      "description": "The lettering has been capitalized and has grown wider. The space between the characters is now more generous, which makes the logo better legible even at smaller sizes.",
+      "related_logo_variant_id": "umbro_1990_2002_1990",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The lettering has been capitalized and has grown wider. The space between the characters is now more generous, which makes the logo better legible even at smaller sizes."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__2023421546537787489",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_2000_2012_2000_logo_change",
+      "year": 2000,
+      "event_type": "logo_change",
+      "title": "Logo update: 2000 – 2012",
+      "description": "The logo has grown flatter. Also, the letters have grown lighter. As a result, the company name has become hardly legible. The double diamond is still recognizable, though.",
+      "related_logo_variant_id": "umbro_2000_2012_2000",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The logo has grown flatter. Also, the letters have grown lighter. As a result, the company name has become hardly legible. The double diamond is still recognizable, though."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__3167226727124147869",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_2008_2024_2008_logo_change",
+      "year": 2008,
+      "event_type": "logo_change",
+      "title": "Logo update: 2008 – 2024",
+      "description": "Experiments on the logo go on. This time, the design forces behind the brand decided to return the rhombus shape its original proportions. However, to retain the overall height of the logo, they got rid of the company name altogether.",
+      "related_logo_variant_id": "umbro_2008_2024_2008",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Experiments on the logo go on. This time, the design forces behind the brand decided to return the rhombus shape its original proportions. However, to retain the overall height of the logo, they got rid of the company name altogether."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__8453493951358690917",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_2013_2024_2013_logo_change",
+      "year": 2013,
+      "event_type": "logo_change",
+      "title": "Logo update: 2013 – 2024",
+      "description": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo. So, Umbro eventually decided to return the company name. They placed it below the design and chose a lowercase type. The shape of the glyphs reminds that of the 1980 wordmark but is not as bold as in the old version.",
+      "related_logo_variant_id": "umbro_2013_2024_2013",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Although the double diamond logo is widely recognized, in fact, for quite a few people it is not enough to identify the brand standing behind the logo. So, Umbro eventually decided to return the company name. They placed it below the design and chose a lowercase type. The shape of the glyphs reminds that of the 1980 wordmark but is not as bold as in the old version."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__5214592360413349104",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_2024_today_2024_logo_change",
+      "year": 2024,
+      "event_type": "logo_change",
+      "title": "Logo update: 2024 – Today",
+      "description": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red. This addition of color captures attention and may represent passion, energy, and vitality—qualities closely associated with sports and athleticism. The red center also provides a focal point, drawing the eye directly to the heart of the logo. The use of red against the stark contrast of the black and white outer diamonds makes the logo pop, which is effective for branding on sports apparel and equipment where visibility is key. The word “umbro” remains consistent in style with the previously logo, maintaining brand recognition.",
+      "related_logo_variant_id": "umbro_2024_today_2024",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "logo_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "The new logo is a color variant of the previously, adding a splash of color to the central diamond, which is filled with red. This addition of color captures attention and may represent passion, energy, and vitality—qualities closely associated with sports and athleticism. The red center also provides a focal point, drawing the eye directly to the heart of the logo. The use of red against the stark contrast of the black and white outer diamonds makes the logo pop, which is effective for branding on sports apparel and equipment where visibility is key. The word “umbro” remains consistent in style with the previously logo, maintaining brand recognition."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__3352189461406437755",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_beginning_and_expansion_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Beginning and expansion",
+      "description": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ]",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "Inspired by the rapidly growing interest in football witnessed nationwide, the business started at the family's pub, once owned by the parents of Harold Humphreys and his brother Wallace, who founded Humphreys Brothers Limited in 1924, initially working out of a small cupboard in the pub before moving to a workshop in Wilmslow. The company name was changed in the same year to \"Umbro\" and is a quasi- portmanteau inspired by Humphreys Brothers. Umbro's kit debut was in the 1934 FA Cup final, when both teams – Manchester City and Portsmouth – wore kits designed and manufactured by the company. Other notably successful teams supplied by Umbro during the 1930s and 40s were Sheffield United , Preston North End , Manchester United , Tottenham Hotspur and Blackpool . [ citation needed ]"
+  },
+  {
+    "conflict_id": "umbro__timeline_event__7126326816135556748",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_iconix_brand_group_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Iconix Brand Group",
+      "description": "In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012.",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "In October 2012, Nike announced that it had agreed with Iconix Brand Group to sell Umbro for US$225 million. The acquisition was completed in December 2012."
+  },
+  {
+    "conflict_id": "umbro__timeline_event__6912283867984231779",
+    "brand_id": "umbro",
+    "field_name": "timeline_event",
+    "verified_value": {
+      "event_id": "umbro_1924_1930_1924_logo_change",
+      "year": 1924,
+      "event_type": "logo_change",
+      "title": "Logo update: 1924 – 1930",
+      "description": "The original Umbro logo already features the rhombus. Here, it is white with black trim. The word “Umbro” is placed inside. It is given in a retro script and has quotation marks from both sides.",
+      "related_logo_variant_id": "umbro_1924_1930_1924",
+      "source_refs": [
+        "logo_history"
+      ]
+    },
+    "conflicting_value": {
+      "event_id": "umbro_nike_agreement_unknown",
+      "year": null,
+      "event_type": "milestone",
+      "title": "Nike agreement",
+      "description": "On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ]",
+      "related_logo_variant_id": null,
+      "source_refs": [
+        "wikipedia_history"
+      ]
+    },
+    "verified_source_url": "logo_history",
+    "conflicting_source_url": "wikipedia_history",
+    "reason": "conflicts_with_verified",
+    "evidence_text": "On 23 October 2007, it was announced Umbro had agreed to be bought out by Nike in a deal worth £285 million , the equivalent of 193p per share. The Umbro board recommended to its shareholders they vote in favour of the approach, as it offered a very competitive price for the business. Umbro's share price at the time of the offer was close to 130p. The deal was approved by regulators in December 2007 and concluded in February 2008. With the objective of revitalising the brand, Umbro launched the \"Tailored by England\" lines. As of 4 June 2009, Umbro signed a deal with Manchester City to supply kits for the team. Wearing Umbro kits, Manchester City won their first major trophy in 34 years. [ citation needed ]"
+  }
+]
